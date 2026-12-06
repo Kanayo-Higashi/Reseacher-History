@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""image_candidates.json で approve:true にした写真を images/ に保存し、data.json の images に登録する。
+  python3 tools/fetch_images.py
+ライセンス(CC0/PD/CC BY/CC BY-SA)と撮影年がない候補は取り込まない。CC BY-SA は出典表示の際にライセンス名を必ず出す。
+"""
+import json, pathlib, re, sys, urllib.request, subprocess
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from commons_candidates import lic_ok, UA
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def main():
+    cands = json.loads((ROOT / "data" / "image_candidates.json").read_text(encoding="utf-8"))
+    dp = ROOT / "data" / "data.json"
+    data = json.loads(dp.read_text(encoding="utf-8"))
+    have = {im["id"] for im in data["images"]}
+    (ROOT / "images").mkdir(exist_ok=True)
+    n = 0
+    for c in cands:
+        if not c.get("approve") or c["id"] in have:
+            continue
+        if not lic_ok(c.get("license")) or not c.get("year"):
+            print("スキップ(ライセンス/撮影年が不十分):", c["id"]); continue
+        ext = (re.search(r"\.(jpe?g|png|gif|webp)(\?|$)", c["thumb"], re.I) or [None, "jpg"])[1].lower()
+        fn = f"{c['id']}.{ext}"
+        req = urllib.request.Request(c["thumb"], headers={"User-Agent": UA})
+        (ROOT / "images" / fn).write_bytes(urllib.request.urlopen(req, timeout=60).read())
+        w = next((p for p in data["places"] if c["venue"] in p.get("venues", [])), None)
+        data["images"].append({"id": c["id"], "venue": c["venue"], "from": c.get("from", c["year"]), "to": c.get("to", c["year"] + 1), "when": c.get("when", "then"),
+                               "title": c["title"], "year": str(c["year"]), "role": c.get("role"), "holder": "Wikimedia Commons",
+                               "license": c["license"], "rights": c["license"] + "(Wikimedia Commons)",
+                               "page": c["page"], "local": fn, "creator": c.get("creator")})
+        n += 1
+        print("取り込み:", fn)
+    dp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    subprocess.run([sys.executable, str(ROOT / "tools" / "build.py")], check=True)
+    print(f"{n} 件を登録しました")
+
+
+if __name__ == "__main__":
+    main()
