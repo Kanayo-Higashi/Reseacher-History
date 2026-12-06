@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><title>写真候補レビュー</title>
+<style>body{font-family:sans-serif;margin:16px;background:#f6f6f2}h1{font-size:18px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.c{background:#fff;border:2px solid #ddd;border-radius:8px;padding:8px;font-size:12px}.c.on{border-color:#2e7d32;background:#f1fbf2}
+.c img{width:100%;height:190px;object-fit:contain;background:#eee;border-radius:4px}
+.c label{display:block;margin-top:4px}.c input[type=number]{width:70px}button{font-size:14px;padding:8px 14px}
+.m{color:#555;margin:2px 0}.d{background:#fff;padding:8px;border-radius:6px;margin-bottom:10px;font-size:13px}</style>
+<h1>写真候補レビュー</h1>
+<div class="d">「採用」にチェック → 種類(when)と年代を確認 → 一番下の「JSONを書き出す」。<br>
+when: <b>当時</b>=その場所・その年代の写真 / <b>同年代</b>=同じ街の同じ年代 / <b>現在</b>=いまの姿(画面に「当時ではありません」と出ます)。<br>
+ライセンス・作者・撮影日は Commons のページ記載から取ったものです。写真の内容が場面に合うかは、目で見て判断してください。</div>
+<div class="g" id="g"></div><p><button id="dl">JSONを書き出す</button> <span id="n"></span></p>
+<script>
+const C=[{"id": "perth_tram38_1950", "venue": "perth_cbd", "year": 1950, "from": 1942, "to": 1962, "title": "Perth tram 38, Horseshoe Bridge (1950年)", "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Perth_tram_38_-1950.jpg", "page": "https://commons.wikimedia.org/wiki/File:Perth_tram_38_-1950.jpg", "license": "Public domain", "creator": "作者不明(Trams DownUnder Archive 経由)", "approve": true, "when": "era", "role": "birthplace"}, {"id": "perth_station_c1_1956", "venue": "perth_cbd", "year": 1956, "from": 1942, "to": 1962, "title": "Perth railway station(1956年10月)", "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b8/C1%2C_Perth_railway_station%2C_1956.jpg", "page": "https://commons.wikimedia.org/wiki/File:C1,_Perth_railway_station,_1956.jpg", "license": "Public domain", "creator": "Western Australian Government Railways(Rail Heritage WA 経由)", "approve": true, "when": "era", "role": "birthplace"}, {"id": "perth_australind_1951", "venue": "perth_cbd", "year": 1951, "from": 1942, "to": 1962, "title": "Perth railway station と Australind 号(1951年5月)", "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f0/U651_%2B_The_Australind%2C_Perth%2C_1951.jpg", "page": "https://commons.wikimedia.org/wiki/File:U651_%2B_The_Australind,_Perth,_1951.jpg", "license": "Public domain", "creator": "John L. Buckland(National Library of Australia 所蔵)", "approve": true, "when": "era", "role": "birthplace"}, {"id": "perth_station_a21_1951", "venue": "perth_cbd", "year": 1951, "from": 1942, "to": 1962, "title": "Perth railway station(1951年)", "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5e/A21_%2B_W901%2C_Perth_railway_station%2C_1951.jpg", "page": "https://commons.wikimedia.org/wiki/File:A21_%2B_W901,_Perth_railway_station,_1951.jpg", "license": "Public domain", "creator": "John L. Buckland(National Library of Australia 所蔵)", "approve": true, "when": "era", "role": "birthplace"}, {"id": "c1474160", "venue": "stanford", "title": "Stanford Memorial Church facade - Stanford University, Palo Alto, California.jpg", "year": 1975, "dateRaw": "1975date QS:P571,+1975-00-00T00:00:00Z/9", "dateEvidence": "DateTimeOriginal", "license": "Public domain", "licenseUrl": "", "creator": "Jack E. Boucher, photographer, National Park Service.", "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID hhh.ca1003.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.", "desc": "Stanford Memorial Church facade - Stanford University, Stanford, California, USA. Architect Charles A. Coolidge. Historic American Buildings Survey—HABS image.", "page": "https://commons.wikimedia.org/wiki/File:Stanford_Memorial_Church_facade_-_Stanford_University,_Palo_Alto,_California.jpg", "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Stanford_Memorial_Church_facade_-_Stanford_University%2C_Palo_Alto%2C_California.jpg/960px-Stanford_Memorial_Church_facade_-_Stanford_University%2C_Palo_Alto%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "file": "https://upload.wikimedia.org/wikipedia/commons/3/30/Stanford_Memorial_Church_facade_-_Stanford_University%2C_Palo_Alto%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "when": "era", "role": "university", "approve": true, "from": 1971, "to": 1981}], V={"perth_cbd": "パース市街(中心部)", "uwa": "西オーストラリア大学(Crawley)", "monash_clayton": "Monash大学 Clayton キャンパス", "latrobe": "La Trobe大学(Bundoora)", "melb_moratorium": "メルボルン市街(Bourke Street 周辺)", "stanford": "Stanford大学(Main Quad)"}, HAVE=["perth_tram38_1950", "perth_station_c1_1956", "perth_australind_1951", "perth_station_a21_1951", "c1474160"];
+const g=document.getElementById('g');
+const W={then:'当時',era:'同年代',now:'現在'};
+C.forEach((c,i)=>{
+ const d=document.createElement('div');d.className='c'+(c.approve?' on':'');
+ d.innerHTML=`<a href="${c.page}" target="_blank"><img loading="lazy" src="${c.thumb}" alt=""></a>
+ <div><b>${c.title}</b></div><div class="m">${V[c.venue]||c.venue} / 撮影年 ${c.year}${c.dateRaw?'('+c.dateRaw.slice(0,30)+')':''}</div>
+ <div class="m">${c.license} / ${c.creator?c.creator.slice(0,70):'作者不明'}</div>
+ <div class="m">${HAVE.includes(c.id)?'※取り込み済み':''}</div>
+ <label><input type="checkbox" ${c.approve?'checked':''} data-k="approve"> 採用</label>
+ <label>when <select data-k="when">${Object.entries(W).map(([k,v])=>`<option value="${k}" ${c.when===k?'selected':''}>${v}</option>`).join('')}</select></label>
+ <label>表示する年 <input type="number" data-k="from" value="${c.from??c.year}"> 〜 <input type="number" data-k="to" value="${c.to??c.year+1}"></label>
+ <label>用途 <select data-k="role">${['','birthplace','university','event'].map(r=>`<option ${c.role===r?'selected':''}>${r}</option>`).join('')}</select></label>`;
+ d.addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;
+  c[k]=k==='approve'?e.target.checked:(['from','to'].includes(k)?+e.target.value:(e.target.value||null));
+  d.classList.toggle('on',!!c.approve);document.getElementById('n').textContent=C.filter(x=>x.approve).length+' 件を採用';});
+ g.appendChild(d);});
+document.getElementById('n').textContent=C.filter(x=>x.approve).length+' 件を採用';
+document.getElementById('dl').onclick=()=>{const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(C,null,1)],{type:'application/json'}));
+ a.download='image_candidates.json';a.click();};
+</script>

@@ -1,0 +1,317 @@
+{
+ "sarajevo1914": {
+  "page": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+  "title": "Assassination of Archduke Franz Ferdinand",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "Archduke Franz Ferdinand of Austria, heir presumptive to the Austro-Hungarian throne, and his wife, Sophie, Duchess of Hohenberg, were assassinated by Bosnian Serb student Gavrilo Princip in Sarajevo on 28 June 1914. They were shot at close range while being driven through the provincial capital of "
+ },
+ "crash1929": {
+  "page": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+  "title": "Wall Street crash of 1929",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The Wall Street crash of 1929, also known as the Great Crash, was a major stock market crash in the United States which began in October 1929 with a sharp decline in prices on the New York Stock Exchange (NYSE). It triggered a rapid erosion of confidence in the U.S. banking system and marked what wo"
+ },
+ "poland1939": {
+  "page": "https://en.wikipedia.org/wiki/Invasion_of_Poland",
+  "title": "Invasion of Poland",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The invasion of Poland, also known as the September Campaign, Polish Campaign, and Polish Defensive War of 1939, was a joint attack on the Republic of Poland by Nazi Germany, the Slovak Republic, and the Soviet Union, which marked the beginning of World War II. The invasion began on 1 September 1939"
+ },
+ "pearl1941": {
+  "page": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+  "title": "Attack on Pearl Harbor",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "On December 7, 1941, the Empire of Japan launched a surprise military attack on the US Pacific Fleet at its naval base at Pearl Harbor in Oahu, Hawaii. At the time, the US was a neutral country in World War II. The air raid on Pearl Harbor, which was launched from aircraft carriers, prompted the US "
+ },
+ "hiroshima1945": {
+  "page": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+  "title": "Atomic bombings of Hiroshima and Nagasaki",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "On 6 and 9 August 1945, the United States detonated two atomic bombs over the Japanese cities of Hiroshima and Nagasaki, respectively, during the final days of World War II. The aerial bombings killed 150,000 to 246,000 people, most of whom were civilians, and remain the first and only uses of nucle"
+ },
+ "partition1947": {
+  "page": "https://en.wikipedia.org/wiki/Partition_of_India",
+  "title": "Partition of India",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The partition of India in 1947 was the division of British India into two independent dominion states, the Union of India and Dominion of Pakistan. The Union of India is today the Republic of India, and the Dominion of Pakistan is the Islamic Republic of Pakistan and the People's Republic of Banglad"
+ },
+ "israel1948": {
+  "page": "https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence",
+  "title": "Israeli Declaration of Independence",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The Israeli Declaration of Independence, formally the Declaration of the Establishment of the State of Israel, was proclaimed at the Tel Aviv Museum on 14 May 1948, at the end of the civil war phase and beginning of the Arab–Israeli War of the 1948 Palestine war, by the Va'ad Leumi led by David Ben-"
+ },
+ "prc1949": {
+  "page": "https://en.wikipedia.org/wiki/Proclamation_of_the_People's_Republic_of_China",
+  "title": "Proclamation of the People's Republic of China",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The People's Republic of China was proclaimed by Mao Zedong, the chairman of the Chinese Communist Party (CCP), on 1 October 1949, in Tiananmen Square in Beijing. The government of a new state under the CCP, formally called the Central People's Government, was proclaimed by Mao at the ceremony, whic"
+ },
+ "dna1953": {
+  "page": "https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids%3A_A_Structure_for_Deoxyribose_Nucleic_Acid",
+  "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+  "yearInExtract": false,
+  "dateInExtract": false,
+  "extract": "\n\n\"Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid\" was the first article published to describe the discovery of the double helix structure of DNA, using X-ray diffraction and the mathematics of a helix transform. It was published by Francis Crick and James D. Watson i"
+ },
+ "sputnik1957": {
+  "page": "https://en.wikipedia.org/wiki/Sputnik_1",
+  "title": "Sputnik 1",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "Sputnik 1, often referred to as simply Sputnik, was the first artificial Earth satellite. It was launched into an elliptical low Earth orbit by the Soviet Union on 4 October 1957 as part of the Soviet space program. It sent a radio signal back to Earth for three weeks before its three silver-zinc ba"
+ },
+ "gagarin1961": {
+  "page": "https://en.wikipedia.org/wiki/Vostok_1",
+  "title": "Vostok 1",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "Vostok 1 was the first spaceflight of the Vostok programme and the first human orbital spaceflight in history. The Vostok 3KA space capsule was launched from Baikonur Cosmodrome on 12 April 1961, with Soviet cosmonaut Yuri Gagarin aboard, making him the first human to reach orbital velocity around t"
+ },
+ "wall1961": {
+  "page": "https://en.wikipedia.org/wiki/Berlin_Wall",
+  "title": "Berlin Wall",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The Berlin Wall was a guarded concrete barrier that encircled West Berlin from 1961 to 1989, separating it from East Berlin and the German Democratic Republic. Construction of the Berlin Wall was commenced by the government of the GDR on 13 August 1961. It included guard towers placed along large co"
+ },
+ "cuba1962": {
+  "page": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis",
+  "title": "Cuban Missile Crisis",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The Cuban Missile Crisis, also known as the October Crisis in Cuba, or the Caribbean Crisis, was a 13-day confrontation between the governments of the United States and the Soviet Union, when American deployments of nuclear missiles in the United Kingdom, Italy and Turkey were matched by Soviet depl"
+ },
+ "march1963": {
+  "page": "https://en.wikipedia.org/wiki/March_on_Washington",
+  "title": "March on Washington",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The March on Washington for Jobs and Freedom was held in Washington, D.C., on August 28, 1963. The purpose of the march was to advocate for the civil and economic rights of African Americans. At the march, several popular singers of the time, including Mahalia Jackson and Marian Anderson, performed "
+ },
+ "jfk1963": {
+  "page": "https://en.wikipedia.org/wiki/Assassination_of_John_F._Kennedy",
+  "title": "Assassination of John F. Kennedy",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "On Friday, November 22, 1963, John F. Kennedy, the 35th president of the United States, was assassinated while riding in a presidential motorcade through Dallas, Texas. Kennedy was in the vehicle with First Lady Jacqueline Kennedy, Texas governor John Connally, and Connally's wife Nellie, when he wa"
+ },
+ "shinkansen1964": {
+  "page": "https://en.wikipedia.org/wiki/Tokaido_Shinkansen",
+  "title": "Tokaido Shinkansen",
+  "yearInExtract": false,
+  "dateInExtract": false,
+  "extract": "The Tokaido Shinkansen  is a Japanese high-speed rail line and part of the nationwide Shinkansen network. Together with the San'yō Shinkansen, it forms a continuous high-speed corridor through the Taiheiyō Belt, also known as the Tōkaidō corridor."
+ },
+ "tokyo1964": {
+  "page": "https://en.wikipedia.org/wiki/1964_Summer_Olympics",
+  "title": "1964 Summer Olympics",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The 1964 Summer Olympics, officially the Games of the XVIII Olympiad and commonly known as Tokyo 1964, were an international multi-sport event held from 10 to 24 October 1964 in Tokyo, Japan. Tokyo had been awarded the organization of the 1940 Summer Olympics, but this honor was subsequently passed "
+ },
+ "mlk1968": {
+  "page": "https://en.wikipedia.org/wiki/Assassination_of_Martin_Luther_King_Jr.",
+  "title": "Assassination of Martin Luther King Jr.",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "On April 4, 1968, at 6:01 p.m. CST, Martin Luther King Jr., the American civil rights leader, was fatally shot at the Lorraine Motel in Memphis, Tennessee. He was rushed to St. Joseph's Hospital, where he was pronounced dead with mortal injuries at 7:05 p.m. at age 39. The convicted assassin, James "
+ },
+ "may68": {
+  "page": "https://en.wikipedia.org/wiki/May_68",
+  "title": "May 68",
+  "yearInExtract": true,
+  "dateInExtract": false,
+  "extract": "May 68 was a period of protests, riots, strikes, and civil unrest in France, that began in May 1968, and became one of the most significant social uprisings in modern European history. Sparked by student demonstrations against university conditions and government repression, the movement escalated i"
+ },
+ "apollo1969": {
+  "page": "https://en.wikipedia.org/wiki/Apollo_11",
+  "title": "Apollo 11",
+  "yearInExtract": false,
+  "dateInExtract": false,
+  "extract": "Apollo 11 was the American spaceflight that first landed humans on the Moon, and the fifth crewed mission of NASA's Apollo program. The mission was crewed by Commander Neil Armstrong, Command Module Pilot Michael Collins, and Lunar Module Pilot Edwin \"Buzz\" Aldrin, all of whom were on their second a"
+ },
+ "arpanet1969": {
+  "page": "https://en.wikipedia.org/wiki/ARPANET",
+  "title": "ARPANET",
+  "yearInExtract": false,
+  "dateInExtract": false,
+  "extract": "The Advanced Research Projects Agency Network (ARPANET) was the first wide-area packet-switched network with distributed control and one of the first computer networks to implement the TCP/IP protocol suite. Both technologies became the technical foundation of the Internet. The ARPANET was establish"
+ },
+ "nixon1972": {
+  "page": "https://en.wikipedia.org/wiki/1972_visit_by_Richard_Nixon_to_China",
+  "title": "1972 visit by Richard Nixon to China",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "From February 21 to 28, 1972, the president of the United States Richard Nixon visited Beijing, capital of the People's Republic of China (PRC) in the culmination of his administration's efforts to establish relations with the PRC after years of U.S. diplomatic policy that favored the Republic of Ch"
+ },
+ "saigon1975": {
+  "page": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+  "title": "Fall of Saigon",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "Saigon, the capital of South Vietnam, was captured by North Vietnam on 30 April 1975. This caused the evacuation of thousands of civilians and U.S. personnel, and ended the Vietnam War. The aftermath ushered in a transition period under the Provisional Revolutionary Government of the Republic of Sou"
+ },
+ "iran1979": {
+  "page": "https://en.wikipedia.org/wiki/Iranian_Revolution",
+  "title": "Iranian Revolution",
+  "yearInExtract": true,
+  "dateInExtract": false,
+  "extract": "The Iranian Revolution, also known as the Islamic Revolution, culminated in the overthrow of the Pahlavi dynasty in 1979. The revolution led to the replacement of the Imperial State of Iran by the Islamic Republic of Iran, as the monarchical government of Shah Mohammad Reza Pahlavi was superseded by"
+ },
+ "ibmpc1981": {
+  "page": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+  "title": "IBM Personal Computer",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The IBM Personal Computer, often referred to as the IBM PC, is the first microcomputer released in the IBM PC model line and the basis for the IBM PC compatible de facto standard. Released on August 12, 1981, it was created by a team of engineers and designers at International Business Machines (IBM"
+ },
+ "chernobyl1986": {
+  "page": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+  "title": "Chernobyl disaster",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "On 26 April 1986, reactor 4 of the Chernobyl Nuclear Power Plant, located near Pripyat in the Ukrainian SSR of the Soviet Union, exploded. The accident resulted in dozens of direct deaths and a major release of radioactive material into the environment, causing widespread health effects and requirin"
+ },
+ "tiananmen1989": {
+  "page": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+  "title": "1989 Tiananmen Square protests and massacre",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "Protests led by students and workers, known in China as the June Fourth Incident, were held in Tiananmen Square in Beijing, China, from 15 April to 4 June 1989. After weeks of unsuccessful attempts between the demonstrators and the Chinese government to find a peaceful resolution, the Chinese govern"
+ },
+ "fallwall1989": {
+  "page": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+  "title": "Fall of the Berlin Wall",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The fall of the Berlin Wall along with the fall of the inner German border occurred after a Politburo press conference on 9 November 1989 prematurely announced that East Germans could travel without restrictions after, in the decades before, hundreds had been killed by Border Troops of the German De"
+ },
+ "reunif1990": {
+  "page": "https://en.wikipedia.org/wiki/German_reunification",
+  "title": "German reunification",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "German reunification, also known as the expansion of the Federal Republic of Germany (BRD), was the process of re-establishing Germany as a single sovereign state, which began on 9 November 1989 and culminated on 3 October 1990 with the dissolution of the German Democratic Republic and the integrati"
+ },
+ "www1991": {
+  "page": "https://en.wikipedia.org/wiki/World_Wide_Web",
+  "title": "World Wide Web",
+  "yearInExtract": false,
+  "dateInExtract": false,
+  "extract": "The World Wide Web is a global interconnected information system that enables content sharing over the Internet. It facilitates access to documents and other web resources according to specific rules of the Hypertext Transfer Protocol (HTTP)."
+ },
+ "ussr1991": {
+  "page": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+  "title": "Dissolution of the Soviet Union",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "On 26 December 1991, the Soviet Union was formally dissolved and ceased to exist as a sovereign state. It also brought an end to the Soviet Union's federal government and to Soviet leader Mikhail Gorbachev's efforts to reform the Soviet political and economic system in an attempt to stop a period of"
+ },
+ "sa1994": {
+  "page": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
+  "title": "1994 South African general election",
+  "yearInExtract": true,
+  "dateInExtract": false,
+  "extract": "General elections were held in South Africa between 26 and 29 April 1994. The elections were the first in South Africa in which citizens of all races could vote, bringing an end to the herrenvolk democracy that had existed since 1948 and marking the country's first election under universal suffrage."
+ },
+ "rwanda1994": {
+  "page": "https://en.wikipedia.org/wiki/Rwandan_genocide",
+  "title": "Rwandan genocide",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The Rwandan genocide, also known as the genocide against Tutsi, occurred from 7 April to 19 July 1994 during the Rwandan Civil War. Over a span of approximately 100 days, members of the Tutsi ethnic group, as well as some moderate Hutu and Twa, were systematically killed by Hutu militias. While the "
+ },
+ "hanshin1995": {
+  "page": "https://en.wikipedia.org/wiki/Kobe_earthquake",
+  "title": "Kobe earthquake",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The Kobe earthquake, also known as the Great Hanshin Earthquake , occurred on January 17, 1995, at 05:46:53 JST in the southern part of Hyōgo Prefecture, Japan, including the region of Hanshin. It measured 6.9 on the moment magnitude scale and had a maximum intensity of 7 on the JMA Seismic Intensit"
+ },
+ "dolly1997": {
+  "page": "https://en.wikipedia.org/wiki/Dolly_(sheep)",
+  "title": "Dolly (sheep)",
+  "yearInExtract": false,
+  "dateInExtract": false,
+  "extract": "Dolly was a female Finn-Dorset sheep and the first mammal that was cloned from an adult somatic cell. She was cloned by associates of the Roslin Institute in Scotland, using the process of nuclear transfer from a cell taken from a mammary gland. Her cloning proved that a cloned organism could be pro"
+ },
+ "sept11_2001": {
+  "page": "https://en.wikipedia.org/wiki/September_11_attacks",
+  "title": "September 11 attacks",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The September 11 attacks, colloquially known as 9/11, were a coordinated series of suicide attacks perpetrated by the Islamic terrorist organization al-Qaeda against the United States in 2001. A total of 19 hijackers commandeered four commercial passenger airliners. The first two planes were flown i"
+ },
+ "genome2003": {
+  "page": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+  "title": "Human Genome Project",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The Human Genome Project (HGP) was an international scientific research project with the goal of determining the base pairs that make up human DNA, and of identifying, mapping and sequencing all of the genes of the human genome from both a physical and a functional standpoint. It started in 1990 and"
+ },
+ "iphone2007": {
+  "page": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+  "title": "IPhone (1st generation)",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The iPhone is a smartphone developed and marketed by Apple as the first device in the iPhone lineup of smartphones. It features a Samsung S5L8900 SoC (90 nm), a 3.5 in multi-touch display, and a web browser (Safari). After years of rumors and speculation, it was officially announced on January 9, 20"
+ },
+ "lehman2008": {
+  "page": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+  "title": "Bankruptcy of Lehman Brothers",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The bankruptcy of Lehman Brothers, also known as the Crash of '08 and the Lehman Shock, on September 15, 2008, was the climax of the subprime mortgage crisis. After the financial services firm was notified of a pending credit downgrade due to its very heavy position in subprime mortgages, the Federa"
+ },
+ "higgs2012": {
+  "page": "https://en.wikipedia.org/wiki/Higgs_boson",
+  "title": "Higgs boson",
+  "yearInExtract": false,
+  "dateInExtract": false,
+  "extract": "The Higgs boson, sometimes called the Higgs particle, is an elementary particle in the Standard Model of particle physics produced by the quantum excitation of the Higgs field, one of the fields in particle physics theory. In the Standard Model, the Higgs particle is a massive scalar boson that coup"
+ },
+ "paris2015": {
+  "page": "https://en.wikipedia.org/wiki/Paris_Agreement",
+  "title": "Paris Agreement",
+  "yearInExtract": true,
+  "dateInExtract": false,
+  "extract": "The Paris Agreement is an international treaty on climate change that was signed in 2016. The treaty covers climate change mitigation, adaptation, and finance. The Paris Agreement was negotiated by 196 parties at the 2015 United Nations Climate Change Conference in the suburbs of Paris, France. As o"
+ },
+ "brexit2016": {
+  "page": "https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum",
+  "title": "2016 United Kingdom European Union membership referendum",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The 2016 United Kingdom European Union membership referendum, commonly referred to as the EU referendum or the Brexit referendum, was a referendum that took place on Thursday 23 June 2016 in the United Kingdom (UK) and Gibraltar under the provisions of the European Union Referendum Act 2015 to ask t"
+ },
+ "covid2020": {
+  "page": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+  "title": "COVID-19 pandemic",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "The global COVID-19 pandemic, caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), began with an outbreak in Wuhan, China, in December 2019. It spread to other parts of Asia and then worldwide in early 2020. The World Health Organization (WHO) declared the outbreak a public health"
+ },
+ "ukraine2022": {
+  "page": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
+  "title": "Russo-Ukrainian war (2022–present)",
+  "yearInExtract": true,
+  "dateInExtract": true,
+  "extract": "\n\nOn 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualtie"
+ },
+ "chatgpt2022": {
+  "page": "https://en.wikipedia.org/wiki/ChatGPT",
+  "title": "ChatGPT",
+  "yearInExtract": false,
+  "dateInExtract": false,
+  "extract": "ChatGPT is a generative artificial intelligence (AI) chatbot developed by OpenAI. It uses large language models – specifically generative pre-trained transformers (GPTs) – to generate text in response to user prompts. ChatGPT popularized the use of generative AI and accelerated the ongoing AI boom, "
+ }
+}

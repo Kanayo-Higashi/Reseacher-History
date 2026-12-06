@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究者の人生を生きてみる</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>研究者の人生を生きてみる <small>文化進化の研究者たち</small></h1>
+  <div id="legend"></div><button id="gamebtn" class="chip game">🎲 人生ゲーム</button><button id="newsbtn" class="chip news">📰 ニュース: ON</button><span class="hint">人名をクリック=その人の人生 / スライダー=年</span>
+</header>
+<main>
+  <div id="mapwrap">
+    <div id="map"></div><div id="news"></div><div id="mapcap"></div><button id="mapzoom">🔍 この街へ</button>
+    <div id="controls">
+      <button id="play" aria-label="再生">▶</button>
+      <input id="slider" type="range" step="1">
+      <div id="yearlabel"></div>
+    </div>
+  </div>
+  <aside id="panel"></aside>
+</main>
+<footer>
+  実線=確認 / 破線=推測・未確認。白地図: Natural Earth (public domain) / world-atlas。研究者の写真・創作した発言は含まない。<br>© Kanayo Higashi
+</footer>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="data/data.js"></script>
+<script src="data/world.js"></script>
+<script src="app.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
