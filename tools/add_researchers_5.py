@@ -59,167 +59,99 @@ PERSONS, STAYS, LIFE, EVENTS, GAME = [], [], [], [], {}
 # Richard Wrangham(1948–)。タブにリンクがないので、出典はタブそのもの。
 # =====================================================================================
 P = "wrangham"
-W = T(P)
+SOURCES.update({
+    "wr_p91": {"t": "Wrangham, Conklin, Chapman & Hunt (1991) 'The significance of fibrous foods for Kibale Forest chimpanzees' Phil. Trans. R. Soc. B 334: 171-178 — Europe PMC(著者の所属欄: Harvard大学 人類学部・Peabody Museum)", "u": "https://europepmc.org/article/MED/1685575"},
+    "wr_p93": {"t": "Wrangham (1993) 'The evolution of sexuality in chimpanzees and bonobos' Human Nature 4: 47-79 — Europe PMC(著者の所属欄: Peabody Museum, Harvard University)", "u": "https://europepmc.org/article/MED/24214293"},
+    "wr_p97": {"t": "Wrangham (1997) 'Subtle, secret female chimpanzees' Science 277: 774-775 — Europe PMC(著者の所属欄: Harvard大学 人類学部)", "u": "https://europepmc.org/article/MED/9273699"},
+    "wr_p03": {"t": "Wrangham & Conklin-Brittain (2003) 'Cooking as a biological trait' Comp. Biochem. Physiol. A 136: 35-46 — Europe PMC(著者の所属欄: Harvard大学 人類学部)", "u": "https://europepmc.org/article/MED/14527628"},
+    "wr_p09": {"t": "Wrangham, Cheney, Seyfarth & Sarmiento (2009) 'Shallow-water habitats as sources of fallback foods for hominins' Am. J. Phys. Anthropol. 140: 630-642 — Europe PMC(著者の所属欄: Department of Human Evolutionary Biology, Harvard University)", "u": "https://europepmc.org/article/MED/19890871"},
+    "wr_p12": {"t": "Wrangham & Glowacki (2012) 'Intergroup aggression in chimpanzees and war in nomadic hunter-gatherers' Human Nature 23: 5-29 — Europe PMC(著者の所属欄: Department of Human Evolutionary Biology, Harvard University)", "u": "https://europepmc.org/article/MED/22388773"},
+    "wr_p16": {"t": "Emery Thompson ほか(Wrangham を含む, 2016) 'Faster reproductive rates trade off against offspring growth in wild chimpanzees' PNAS 113: 7780-7785 — Europe PMC(著者の所属欄: Kibale Chimpanzee Project, Uganda、Harvard大学)", "u": "https://europepmc.org/article/MED/27354523"},
+})
+W91, W93, W97, W03, W09, W12, W16 = ["wr_p91"], ["wr_p93"], ["wr_p97"], ["wr_p03"], ["wr_p09"], ["wr_p12"], ["wr_p16"]
 PERSONS.append({"id": P, "name": "Richard Wrangham", "short": "Wrangham", "color": "#795548", "group": "霊長類学",
-                "bio": "1948年イギリス生まれの霊長類学者・生物人類学者。オックスフォードで動物学(1967–70)、ケンブリッジでRobert Hindeの指導のもと博士(1975)、研究地はGoodallのゴンベ。ミシガン大学を経て1989年からハーヴァード大学。1987年にウガンダでKibale Chimpanzee Projectを創設。料理仮説、暴力の進化、自己家畜化。",
-                "bioSrc": W})
+                "bio": "霊長類学者・生物人類学者。1991年以降の論文の所属は、Harvard大学の人類学部(Peabody Museum)、のち人類進化生物学部。ウガンダのキバレの野生チンパンジーの食物、性行動、集団間の攻撃、料理と人類進化を論じてきた。生年・学位・それ以前の経歴は、一次資料では確認できていない。",
+                "bioSrc": W91 + W09})
 STAYS += [
-    stay(P, "Leeds", "leeds", 1948.85, 1966.5, "1948年に生まれる。少年期はバードウォッチングから自然に関心を持った。", W, "推測",
-         "出生地リーズ(1948年11月8日)は経歴データベース Prabook だけの記載で、他の資料では確認できていない(単独出典)。大学入学前の居住も資料にない。"),
-    stay(P, "Zambia (Kafue)", "kafue", 1966.5, 1967.75, "高校と大学のあいだのギャップイヤーにザンビアで過ごし、現地の生物学者の助手として働く。カフエ国立公園での1年とする記事もある。", W, "推測",
-         "ギャップイヤーの年は資料にない(オックスフォード入学1967年の前として置いた)。カフエ国立公園の記事は抄録のみ確認。"),
-    stay(P, "Oxford", "oxford", 1967.75, 1970.85, "オックスフォード大学で動物学の学士(1967〜70)。探検クラブで、1968年ケニアのボンゴ探検、1969年ケニア高地の食虫動物の調査に参加。", W, "確認"),
-    stay(P, "Gombe", "gombe", 1970.85, 1975.0, "タンザニアのゴンベで、Jane Goodallのもとチンパンジーの野外研究(1970年11月〜)。ケンブリッジ大学の博士課程(1971–75、指導教員Robert Hinde)の研究地。", W, "推測",
-         "ゴンベで研究を始めた年月(1970年11月)と博士課程の年(1971–75)は確認。ゴンベとケンブリッジの間を行き来した時期は資料にないので、地図ではゴンベに置いた。"),
-    stay(P, "Cambridge UK", "cambridge_uk", 1971.0, 1975.0, "ケンブリッジ大学の博士課程(1971–75)。指導教員はRobert Hinde。博士論文『Behavioural ecology of chimpanzees in Gombe National Park, Tanzania』。", W, "確認",
-         "ゴンベでの野外研究と並行。拠点の移動ではなく所属として表示。", secondary=True),
-    stay(P, "Bristol", "bristol", 1975.0, 1976.0, "ブリストル大学でポスドク(1975)。", W, "確認"),
-    stay(P, "Stanford", "stanford", 1976.0, 1976.5, "スタンフォード大学でポスドク(1976)。", W, "確認", "受け入れ研究者は未確認。半年として置いた(期間は資料にない)。"),
-    stay(P, "Cambridge MA (Harvard)", "cambma", 1976.5, 1977.75, "ハーヴァード大学の客員講師(1976–77)。", W, "確認"),
-    stay(P, "Cambridge UK (King's College)", "cambridge_uk", 1977.75, 1980.6, "ケンブリッジのキングズ・カレッジのリサーチ・フェロー(1977–80)。", W, "確認"),
-    stay(P, "Ann Arbor", "annarbor", 1980.6, 1989.6, "ミシガン大学の助教授(1980〜)、准教授(1984〜、人類学。1985年から生物学も兼任)。1986–87年は進化と人間行動プログラムのコーディネーター。", W, "確認"),
-    stay(P, "Cambridge MA (Harvard)", "cambma", 1989.6, NOW, "ハーヴァード大学の人類学教授(1989〜)。1991–98年は生物人類学部門の主任。現在は Ruth Moore 生物人類学教授の名誉教授。", W, "確認"),
+    stay(P, "Cambridge MA (Harvard)", "cambma", 1991.0, NOW, "Harvard大学の人類学部(Peabody Museum、1991年以降の論文の所属欄)、のち人類進化生物学部(2009年の論文以降)。", W91 + W93 + W09, "推測", "所属の年は論文の所属欄から。着任の年・身分は資料にない。"),
 ]
-LIFE += [
-    life(P, 1980, "1980年", "論文『An Ecological Model of Female-Bonded Primate Groups』。雌どうしの関係を生態的な圧力から説明するモデル。", W),
-    life(P, 1987, "1987年", "MacArthur フェローに選ばれる(39歳)。同じ年、ウガンダで Kibale Chimpanzee Project を創設。『Primate Societies』を Smuts、Cheney、Seyfarth、Struhsaker と共編。", W),
-    life(P, 1994, "1994年", "『Chimpanzee Cultures』を de Waal、McGrew、Heltne らと編む。『文化霊長類学』という分野をつくることを目的とした本。", W),
-    life(P, 1996, "1996年", "Dale Peterson と『Demonic Males』を出す。人間の男性の暴力に至る進化的要因を論じた。", W),
-    life(P, 2009, "2009年", "『Catching Fire』を出す。生食から加熱食への移行を人類進化の鍵とする料理仮説。", W),
-    life(P, 2019, "2019年", "『The Goodness Paradox』を出す。攻撃を反応的攻撃と能動的攻撃に分け、自己家畜化を論じる。", W),
-    life(P, 2021, "2021年", "Boehm の『処刑仮説』を土台に議論する論文を出す。", W),
-]
-EVENTS += [
-    event("e1971wrangham_nishida", 1971, "1971年", "Gombe", "gombe", ["wrangham", "nishida"], "出会い", "Wrangham と西田利貞 — ゴンベで出会う",
-          "西田利貞の追悼文(Primates誌)の共著者の一人として、Wrangham は、1971年にゴンベで西田に会い、マハレへ招かれたと書いている。晩年には類人猿の保全で共に活動した。",
-          T("nishida"), "推測", "追悼文の要約にもとづく(原文は未確認と資料にある)。"),
-    event("e1999chimp_cultures", 1999, "1999年", "(論文)", "gombe", ["wrangham", "nishida"], "論文", "『Cultures in chimpanzees』(Nature)",
-          "Whiten、Goodall、McGrew、西田、Reynolds、杉山幸丸、Tutin、Wrangham、Boesch の共著。各地の共同体ごとに、行動の組み合わせがそれぞれ際立って特徴的であることを示した。2001年には詳細版(Behaviour)も出た。",
-          W + T("nishida"), "確認", "Whiten 側の同じ論文は、Whiten の個人の出来事(life)にある。地図の位置は調査地の一つ(ゴンベ)。"),
-    event("e2004hare_wrangham", 2004, "2004年", "Cambridge MA (Harvard)", "cambma", ["wrangham", "hare"], "学位", "Hare、Wrangham の指導で博士号",
-          "Brian Hare がハーヴァード大学で、Wrangham を指導教員として博士号を取る。Hare の、家畜化の副産物として社会的認知が進化したという仮説は、Wrangham が示唆したとされる。Victoria Wobber も Wrangham の指導下でボノボとチンパンジーの認知発達を研究した。",
-          W, "確認", "『Wrangham が示唆した』は資料の記述(『とされています』)。"),
-]
-GAME[P] = {"born": 1948, "start": 1948, "end": 2021,
-           "jp": {"Leeds": "リーズ(英)", "Zambia": "ザンビア(カフエ国立公園)", "Oxford": "オックスフォード(英)", "Gombe": "ゴンベ(タンザニア)", "Bristol": "ブリストル(英)",
-                  "Stanford": "スタンフォード(米・カリフォルニア州)", "Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)", "Cambridge UK": "ケンブリッジ(英)", "Ann Arbor": "アナーバー(米・ミシガン州)"},
-           "branches": [{"year": 1970, "q": "オックスフォードで動物学の学位を取った。アフリカで働く機会を探してきた。次は?", "opts": [{"id": "uk", "t": "イギリスで研究を続ける"}, {"id": "gombe", "t": "ゴンベの Jane Goodall に手紙を書く"}], "actual": "gombe",
-                         "real": "1970年7月に Goodall に手紙を書き、同年11月にゴンベで研究を始めた。4組のチンパンジーの兄弟姉妹を1年間追う研究を任された。", "src": W, "c": "確認", "note": "『イギリスで研究を続ける』は演出の選択肢。"}],
+GAME[P] = {"born": 1948, "bornEst": True, "bornNote": "生年は一次資料で確認できていない。論文の年からの概算", "start": 1991, "end": 2016,
+           "jp": {"Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)"},
+           "branches": [],
            "stories": {
-               "1948": {"h": "1948年、イギリスに生まれる", "t": "イギリスに生まれる。少年期の自然への関心は、バードウォッチングから始まったと本人は語っている。", "warn": "出生地リーズ(1948年11月8日)は経歴データベース Prabook だけの記載です。", "src": W},
-               "1966": {"h": "ザンビアでのギャップイヤー", "t": "高校と大学のあいだに、ザンビアでギャップイヤーを過ごし、現地の生物学者の助手として働く。これが行動生態学への関心のきっかけになった。カフエ国立公園での1年を伝える記事もある。", "warn": "ギャップイヤーの年は資料にありません(大学入学の前として置きました)。カフエの記事は抄録だけを確認しています。", "src": W},
-               "1967": {"h": "オックスフォードの探検クラブ", "t": "オックスフォード大学で動物学を学び始める。入学初日に探検クラブを訪ね、アフリカで働く機会を探した。1968年はケニアのボンゴ探検、1969年はケニア高地の食虫動物の生態調査に加わる。", "src": W},
-               "1970": {"h": "ゴンベへ", "t": "7月に Jane Goodall に手紙を書き、11月にタンザニアのゴンベで研究を始める。任されたのは、4組のチンパンジーの兄弟姉妹を1年間追う研究だった。その自由な環境が、のちのキャリアの土台になったと本人は述べている。", "src": W},
-               "1971": {"h": "ケンブリッジの博士課程、そして西田との出会い", "t": "ケンブリッジ大学の博士課程に入る。指導教員は Robert Hinde で、Goodall も Hinde の教え子だった。この年、ゴンベで、マハレでチンパンジーを研究していた西田利貞に会い、マハレへ招かれたという。", "warn": "西田との出会いは、西田の追悼文の要約にもとづきます(原文は未確認)。Hinde から受けた具体的な影響は、資料では確認できていません。", "src": W + T("nishida")},
-               "1975": {"h": "博士号、そしてブリストルへ", "t": "博士論文『ゴンベ国立公園のチンパンジーの行動生態学』でケンブリッジの博士号を取り、ブリストル大学でポスドクになる。ゴンベでは1974年までに、雄のチンパンジーが数頭の集団で隣の群れの領域へ攻撃に入る行動が観察されていた。", "warn": "この観察がのちの暴力の研究につながった、というのは資料の筆者の読みです。", "src": W},
-               "1976": {"h": "スタンフォード、そしてハーヴァードへ", "t": "スタンフォード大学でポスドクをしたあと、ハーヴァード大学の客員講師になる(1976–77)。", "warn": "スタンフォードでの受け入れ研究者は未確認です。", "src": W},
-               "1977": {"h": "キングズ・カレッジのフェロー", "t": "ケンブリッジのキングズ・カレッジのリサーチ・フェローになる(1977–80)。", "src": W},
-               "1980": {"h": "ミシガン大学へ、雌の絆のモデル", "t": "ミシガン大学の助教授になる。論文『An Ecological Model of Female-Bonded Primate Groups』で、雌どうしの関係を生態的な圧力から説明した。この論文は、Hamilton や Trivers の理論の流れを受けたものと、後の研究者に位置づけられている。", "warn": "Hamilton・Trivers との関係は他の研究者による位置づけで、Wrangham 本人の言明は確認できていません。", "src": W},
-               "1987": {"h": "MacArthur フェロー、そしてキバレ", "t": "39歳で MacArthur フェローに選ばれる。同じ年、ウガンダで Kibale Chimpanzee Project を創設した。場所の選択について本人は、幼い子どもがいて、家族が比較的安全に暮らせる場所を望んだと語っている。妻の Elizabeth Ross とは Kasiisi Project も共同創設した。『Primate Societies』も共編している。", "src": W},
-               "1989": {"h": "ハーヴァードの教授に", "t": "ハーヴァード大学の人類学教授になる。1991–98年は生物人類学部門の主任を務めた。", "src": W},
-               "1994": {"h": "『Chimpanzee Cultures』", "t": "de Waal、McGrew、Heltne らと『Chimpanzee Cultures』を編む。『文化霊長類学』という分野をつくることを、はっきり目的にした本だった。", "src": W},
-               "1996": {"h": "『Demonic Males』", "t": "Dale Peterson と『Demonic Males』を書き、人間の男性の暴力に至る進化的要因を論じる。批判もあり、人類学者の R. Brian Ferguson は、チンパンジーの『戦争』は人間の戦争とは別物だと論じた。", "src": W},
-               "1999": {"h": "『チンパンジーの文化』", "t": "Whiten、Goodall、McGrew、西田利貞らと、Nature に『Cultures in chimpanzees』を出す。各地の共同体の行動の組み合わせが、それぞれ際立って特徴的であることを示した。本人は、チンパンジーの文化を、動物の行動と人間の行動のあいだの階段の一段と位置づけた。", "src": W},
-               "2004": {"h": "Hare の博士号", "t": "指導してきた Brian Hare が博士号を取る。Hare は学部時代に Tomasello のもとで研究した人で、家畜化の副産物として社会的認知が進化したという仮説は、Wrangham が示唆したとされる。", "src": W},
-               "2009": {"h": "『Catching Fire』— 料理が人をつくった", "t": "生食から加熱食への移行を人類進化の鍵とする『Catching Fire』を出す。料理という文化的実践が、人類の進化を形づくったという議論でもある。時期はホモ・エレクトスが登場した約180万年前を有力とみた。同僚の Ofer Bar-Yosef は、80万年前より前の火の利用の証拠はないと指摘した。", "src": W},
-               "2019": {"h": "『The Goodness Paradox』", "t": "攻撃を反応的攻撃と能動的攻撃に分け、ヒトの自己家畜化を論じる本を出す。ボノボを自己家畜化した類人猿とする議論は、Belyaev の家畜化キツネの実験にもとづく、と書評は整理している。本人は自己家畜化の問題を約20年考えてきたと語る。", "src": W},
-               "2021": {"h": "処刑仮説を土台に", "t": "Christopher Boehm の『処刑仮説』(反社会的な個人を処刑することが、道徳的な集団性の進化を促した)を土台に議論する論文を出す。文化進化の理論家との直接の共同研究は、資料の調査では見つかっていない。同じ学科には Henrich がいる。", "warn": "Henrich との共同研究や相互の引用は確認できていません。", "src": W},
+               "1991": {"h": "キバレの森のチンパンジーと、繊維質の食べもの", "t": "Conklin、Chapman、Hunt と、『The significance of fibrous foods for Kibale Forest chimpanzees』を Philosophical Transactions of the Royal Society B に出す。ウガンダのキバレの森のチンパンジーの食物は、果実、イチジク、草の髄、地表の葉が中心で、果実が少ない時期には髄を多く食べる、という内容。著者の所属は Harvard大学の人類学部(Peabody Museum)。", "warn": "内容は論文の抄録の範囲で書いています。", "src": W91},
+               "1993": {"h": "チンパンジーとボノボの性", "t": "『The evolution of sexuality in chimpanzees and bonobos』を Human Nature に出す。子をなさない性行動の進化を、機能の面から論じ、ボノボでは性が社会関係の伝達に使われる、と整理する。", "warn": "内容は論文の抄録の範囲で書いています。", "src": W93},
+               "1997": {"h": "ひそやかな雌のチンパンジー", "t": "『Subtle, secret female chimpanzees』を Science に出す(2ページの解説論文)。著者の所属は Harvard大学の人類学部。", "warn": "抄録がないため、題と書誌だけを載せています。", "src": W97},
+               "2003": {"h": "料理は、生物学的な特性か", "t": "Nancy Conklin-Brittain と、『Cooking as a biological trait』を出す。人は料理をしない暮らしが記録されておらず、生食だけの食生活ではエネルギーが足りなくなるかもしれない、と論じる。", "warn": "内容は論文の抄録の範囲で書いています。", "src": W03},
+               "2009": {"h": "浅い水辺の、いざというときの食物", "t": "Cheney、Seyfarth、Sarmiento と、『Shallow-water habitats as sources of fallback foods for hominins』を出す。初期人類のいざというときの食物として、水辺の地下貯蔵器官を考える論文。著者の所属は Harvard大学の人類進化生物学部。", "warn": "内容は論文の抄録の範囲で書いています。", "src": W09},
+               "2012": {"h": "チンパンジーの集団間の攻撃と、狩猟採集民の戦い", "t": "Luke Glowacki と、『Intergroup aggression in chimpanzees and war in nomadic hunter-gatherers』を Human Nature に出す。チンパンジーと遊動する狩猟採集民の集団間の攻撃が、同じ原理で進化したかどうかを評価する。", "warn": "内容は論文の抄録の範囲で書いています。", "src": W12},
+               "2016": {"h": "キバレのチンパンジー・プロジェクト", "t": "Emery Thompson、Muller らと、野生チンパンジーで、繁殖が速いほど子の成長が遅れる、という論文を PNAS に出す(Wrangham は共著者)。著者の所属欄に、ウガンダの Kibale Chimpanzee Project と Harvard大学が並ぶ。", "warn": "筆頭著者は Emery Thompson。内容は論文の題と所属欄の範囲で書いています。", "src": W16},
            }}
 
 # =====================================================================================
 # Julia M. Rodriguez Buritica(生年は資料にない)。タブにリンクがないので、出典はタブそのもの。
 # =====================================================================================
 P = "rodriguez"
-J = T(P)
-PERSONS.append({"id": P, "name": "Julia M. Rodriguez Buritica", "short": "Rodriguez Buritica", "color": "#ad5d8c", "group": "発達・社会学習(独・蘭)",
-                "bio": "心理学者・認知神経科学者。自分の経験と他者の経験から学ぶ過程を、発達の観点から、行動・計算モデル・脳活動(EEG、fMRI)で調べる。フンボルト大学ベルリンでディプロマ(2011)、ベルリン自由大学で博士(2017)。2022年からグライフスヴァルト大学。",
-                "bioSrc": J})
+SOURCES.update({
+    "rod_p16": {"t": "Rodriguez Buritica et al. (2016) Developmental Science 19: 699-709 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/26074422"},
+    "rod_p18": {"t": "Rodriguez Buritica et al. (2018) Neuropsychologia 119: 12-23 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/30036542"},
+    "rod_p19": {"t": "Rodriguez Buritica, Heekeren & van den Bos (2019) J Exp Child Psychol 180: 39-54 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/30611112"},
+    "rod_p24": {"t": "Rodriguez Buritica et al. (2024) npj Science of Learning 9: 18 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/38480747"},
+})
+R16, R18, R19, R24 = ["rod_p16"], ["rod_p18"], ["rod_p19"], ["rod_p24"]
+PERSONS.append({"id": P, "name": "Julia M. Rodriguez Buritica", "short": "Rodriguez", "color": "#c2185b", "group": "発達・社会的学習",
+                "bio": "心理学者・認知神経科学者。子どもや青年が、他者の経験から学ぶ過程を、行動・EEG・fMRI・計算モデルで調べる。2016年の論文の所属はベルリンのマックス・プランク人間発達研究所、2018〜2019年はベルリン自由大学、2024年の論文の所属はグライフスヴァルト大学の心理学研究所。",
+                "bioSrc": R24})
 STAYS += [
-    stay(P, "Berlin (HU)", "berlin_hu", 2009.0, 2011.75, "フンボルト大学ベルリンで心理学を学び、2011年にディプロマ。", J, "推測", "入学の年は資料にない。2009年のグラスゴー留学の時期から置いた。"),
-    stay(P, "Glasgow", "glasgow", 2009.0, 2009.5, "ERASMUS でグラスゴー大学に交換留学(2009)。", J, "推測", "年(2009)は確認。期間は資料にない。", visit=True),
-    stay(P, "Berlin (FU・Mind and Brain)", "berlin_fu", 2011.75, 2022.0, "Berlin School of Mind and Brain の博士課程奨学生(2011〜15)。2017年にベルリン自由大学で博士号(Dr. rer. nat.、心理学)、同大学でポスドク(2017〜22)。", J, "確認",
-         "2013〜14年は育児休業。地図の位置は自由大学に置いた。"),
-    stay(P, "Leiden", "leiden", 2016.0, 2016.5, "DAAD 奨学金でライデン大学に滞在(2016)。", J, "確認", "期間は資料にない。半年として置いた。", visit=True),
-    stay(P, "Greifswald", "greifswald", 2022.0, NOW, "グライフスヴァルト大学 心理学研究所の発達心理学・教育心理学部門でポスドク(2022〜)、2023年からアカデミック・カウンシル(Akademische Rätin)。フンボルト大学ベルリンの Social Intelligence Lab のゲスト・ポスドクも兼ねる。", J, "確認"),
+    stay(P, "Berlin (FU・Mind and Brain)", "berlin_fu", 2016.0, 2024.0, "ベルリンのマックス・プランク人間発達研究所(2016年の論文の所属欄)と、ベルリン自由大学の教育心理学部・Berlin School of Mind and Brain(2018〜2019年の論文の所属欄)で研究する。", R16 + R18 + R19, "推測", "着任・離任の年は資料にない。論文の所属欄から分かる範囲だけ。"),
+    stay(P, "Greifswald", "greifswald", 2024.0, NOW, "グライフスヴァルト大学の心理学研究所(2024年の論文の所属欄)。", R24, "確認", "着任の年は、論文の所属欄から分かる範囲では2024年より前かもしれない。"),
 ]
-LIFE += [
-    life(P, 2013, "2013年", "育児休業(2013〜2014年)。", J),
-    life(P, 2018, "2018年", "Neuropsychologia に『Developmental differences in the neural dynamics of observational learning』。", J),
-    life(P, 2023, "2023年", "グライフスヴァルト大学のアカデミック・カウンシルに。SCIoI の助成(Brass、Hafner と共同)。", J),
-    life(P, 2024, "2024年", "npj Science of Learning に、モデルにもとづく fMRI で子どもと若い成人の観察学習と個人学習を比べた論文。SCIoI のプロジェクト『Observational learning developing humans and artificial agents』(2024〜2026年)の主任研究者の一人。", J),
-]
-EVENTS += [
-    event("e2019advice_adolescents", 2019, "2019年", "Berlin (FU)", "berlin_fu", ["rodriguez", "vandenbos"], "論文", "Rodriguez Buritica, Heekeren & van den Bos — 青年が助言に従う計算論的基盤",
-          "『The computational basis of following advice in adolescents』(Journal of Experimental Child Psychology)。8〜10歳、13〜15歳、18〜22歳を比べ、成人は課題を通じて助言に従い続けたが、青年は自分の経験により大きな重みを置いた。社会的影響は、青年の最初の期待(事前信念)に最も強く働いた。",
-          J + T("vandenbos"), "確認", "地図の位置は筆頭著者の所属(ベルリン自由大学)。"),
-]
-GAME[P] = {"born": 1986, "bornEst": True, "bornNote": "生年は資料にない。ディプロマ(2011)を取る年齢からの概算", "start": 2009, "end": 2024,
-           "jp": {"Berlin (HU)": "ベルリン(フンボルト大学)", "Berlin": "ベルリン(独)", "Glasgow": "グラスゴー(英・スコットランド)", "Leiden": "ライデン(蘭)", "Greifswald": "グライフスヴァルト(独)"},
-           "branches": [{"year": 2022, "q": "ベルリン自由大学でポスドクを5年続けてきた。次は?", "opts": [{"id": "stay", "t": "ベルリンに残る"}, {"id": "greifswald", "t": "グライフスヴァルト大学に移る"}], "actual": "greifswald",
-                         "real": "2022年からグライフスヴァルト大学でポスドク(フンボルト大学のゲスト・ポスドクも兼ねる)、2023年からアカデミック・カウンシル。", "src": J, "c": "確認", "note": "『ベルリンに残る』は演出の選択肢。"}],
+GAME[P] = {"born": 1986, "bornEst": True, "bornNote": "生年は資料にない。論文の年からの概算", "start": 2016, "end": 2024,
+           "jp": {"Berlin (FU・Mind and Brain)": "ベルリン(自由大学・マックス・プランク研)", "Greifswald": "グライフスヴァルト(独)"},
+           "branches": [],
            "stories": {
-               "2009": {"h": "グラスゴーへ交換留学", "t": "ERASMUS でグラスゴー大学に交換留学する。本拠はフンボルト大学ベルリンの心理学。", "warn": "生年は資料にありません。年齢の表示は、ディプロマ(2011)を取る年齢からの概算です。出身や、心理学を選んだ動機も資料にありません。", "src": J},
-               "2011": {"h": "ディプロマ、そして Mind and Brain へ", "t": "フンボルト大学ベルリンで心理学のディプロマを取り、Berlin School of Mind and Brain の博士課程奨学生になる(〜2015)。共著論文のほぼすべてにベルリン自由大学の Hauke Heekeren が入っており、主な指導者だった可能性がある。", "warn": "博士論文の指導教員は資料で確認できていません。Heekeren が指導者だったというのは推測です。", "src": J},
-               "2013": {"h": "育児休業", "t": "2013〜2014年は育児休業をとる。", "src": J},
-               "2016": {"h": "ライデンに滞在、子どもの観察学習の脳波", "t": "DAAD 奨学金でライデン大学に滞在する。この年、8〜10歳の子どもが確率的な報酬を観察して学ぶ課題で、他者の行動結果に対する脳波を調べた論文を Developmental Science に出す(Eppinger、Schuck、Heekeren、Li と共著)。", "warn": "ライデンの滞在と、のちのライデンの研究者との共著(2024年)の関係は資料にありません。", "src": J},
-               "2017": {"h": "博士号『社会的学習の発達差』", "t": "ベルリン自由大学で博士号を取る。博士論文の題は『Developmental differences in social learning』。同じ大学でポスドクになる(〜2022)。", "src": J},
-               "2018": {"h": "観察学習の神経ダイナミクス", "t": "Neuropsychologia に、観察学習の神経ダイナミクスの発達差の論文を出す。経験した結果と観察した結果の処理に、発達的な変化があることを示した研究として引用されている。", "src": J},
-               "2019": {"h": "青年は、助言にどう従うか", "t": "Heekeren、Wouter van den Bos と、青年が助言に従う計算論的な基盤を調べた論文を出す。成人は課題を通じて助言に従い続けたが、青年は自分の経験により大きな重みを置き、探索も多かった。青年は仲間の影響を『受けやすい』とも『受けにくい』ともいわれる、一見矛盾した知見を整理する結果だった。", "src": J},
-               "2022": {"h": "グライフスヴァルトへ", "t": "グライフスヴァルト大学の心理学研究所(発達心理学・教育心理学部門)に移る。フンボルト大学ベルリンの Social Intelligence Lab のゲスト・ポスドクも兼ねた。", "src": J},
-               "2023": {"h": "アカデミック・カウンシルに", "t": "グライフスヴァルト大学のアカデミック・カウンシル(Akademische Rätin)になる。Marcel Brass、Verena Hafner と SCIoI の助成も得た。", "src": J},
-               "2024": {"h": "子どもと人工エージェントの観察学習", "t": "モデルにもとづく fMRI で、子どもと若い成人の観察学習と個人学習の違いを調べた論文を出す(Crone、van Duijvenvoorde らと)。SCIoI のプロジェクトでは、子どもと人工エージェントの観察学習を、仮想現実の採餌課題で比べる。目的は、観察学習が試行錯誤のコストを避けて新しい行動を素早く習得させ、文化的な伝達にもつながる仕組みを明らかにすること。", "warn": "プロジェクトの目的は要約からで、原文の逐語確認はしていないと資料にあります。文化進化の理論家との直接の共同研究は確認できていません。", "src": J},
+               "2016": {"h": "子どもの観察学習の脳波", "t": "Eppinger、Schuck、Heekeren、Li と、8〜10歳の子どもの観察学習を調べた脳波の研究を Developmental Science に出す。確率的に報酬が出る課題で、自分で選ぶときと、他人の選ぶ様子を見て学ぶときを比べた。見られる情報の量や、見る相手が同年齢の子どもか大人かも操作した。所属欄はマックス・プランク人間発達研究所。",
+                        "warn": "内容は論文の抄録の要約です。年齢の表示は概算です。", "src": R16},
+               "2018": {"h": "観察学習の、神経のダイナミクス", "t": "Heekeren、Li、Eppinger と、『Developmental differences in the neural dynamics of observational learning』を Neuropsychologia に出す。子ども(8〜10歳)と若い成人で、自分の経験から学ぶときと、他者の経験から学ぶときの行動と脳波を比べた。成人のほうが、社会的な情報から速く学んだ。所属欄はベルリン自由大学。",
+                        "warn": "内容は論文の抄録の要約です。", "src": R18},
+               "2019": {"h": "青年は、助言にどう従うか", "t": "Heekeren、Wouter van den Bos と、『The computational basis of following advice in adolescents』を出す(Journal of Experimental Child Psychology)。子ども(8〜10歳)、青年(13〜15歳)、成人(18〜22歳)を比べ、青年は、はじめは仲間の助言に流されやすいが、子どもと同じくらい速く、ほかの選択肢を探りに切り替え、成人より自分の経験を重く見た。",
+                        "warn": "内容は論文の抄録の要約です。", "src": R19},
+               "2024": {"h": "グライフスヴァルト大学で、子どもの観察学習", "t": "Eppinger、Heekeren、Crone、van Duijvenvoorde と、モデルにもとづく fMRI で、子どもと若い成人の観察学習と個人学習の違いを調べた論文を npj Science of Learning に出す。所属欄はグライフスヴァルト大学の心理学部。",
+                        "warn": "内容は論文の抄録の要約です。", "src": R24},
            }}
 
 # =====================================================================================
 # Wouter van den Bos(生年は資料にない)。タブにリンクがないので、出典はタブそのもの。
 # =====================================================================================
 P = "vandenbos"
-B = T(P)
-PERSONS.append({"id": P, "name": "Wouter van den Bos", "short": "van den Bos", "color": "#00897b", "group": "発達・社会学習(独・蘭)",
-                "bio": "アムステルダム生まれ。アムステルダム大学で哲学と認知神経科学の修士、2011年にライデン大学で博士(指導者に Crone、van Dijk、Westenberg)。スタンフォードの McClure 研でポスドク、MPI人間発達研究所(Hertwig の適応的合理性センター)を経て、アムステルダム大学の准教授。青年期の社会的学習。",
-                "bioSrc": B})
+SOURCES.update({
+    "vdb_p12": {"t": "van den Bos, Cohen, Kahnt & Crone (2012) Cerebral Cortex 22: 1247-1255 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/21817091"},
+    "vdb_p13": {"t": "van den Bos, Talwar & McClure (2013) J Neurosci 33: 2137-2146 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/23365249"},
+    "vdb_p15": {"t": "van den Bos, Rodriguez, Schweitzer & McClure (2015) PNAS 112: E3765-74 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/26100897"},
+    "vdb_p19": {"t": "Molleman, Kanngiesser & van den Bos (2019) PLoS ONE 14: e0225498 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/31751413"},
+})
+V12, V13, V15, V19 = ["vdb_p12"], ["vdb_p13"], ["vdb_p15"], ["vdb_p19"]
+PERSONS.append({"id": P, "name": "Wouter van den Bos", "short": "van den Bos", "color": "#00838f", "group": "発達・社会的学習",
+                "bio": "青年期の社会的意思決定と学習を、神経科学と計算モデルで研究する。2012年の論文の所属はライデン大学、2013年はスタンフォード大学、2015年はベルリンのマックス・プランク人間発達研究所(Center for Adaptive Rationality)、2019年の論文の所属はアムステルダム大学。",
+                "bioSrc": V19})
 STAYS += [
-    stay(P, "Amsterdam (UvA)", "amsterdam_uva", 2004.5, 2006.75, "2004年にアムステルダム大学で哲学の修士号を取った直後に、研究修士課程(Brain and Cognitive Sciences の前身)へ進む。", B, "推測",
-         "哲学の修士号の年(2004)は確認。研究修士課程の期間は資料にない。"),
-    stay(P, "Princeton", "princeton", 2005.5, 2006.25, "プリンストンの Jonathan Cohen の研究室で9か月研究する。2本の論文が生まれ、うち1本は修士論文にあたる。", B, "未確認",
-         "修士時代のインターン(9か月)だが、年は資料にない。仮置き。", visit=True),
-    stay(P, "Leiden", "leiden", 2006.75, 2011.5, "ライデン大学の Brain and Development Lab で博士課程。博士論文『The Neurocognitive Development of Social Decision-Making』(審査2011年4月12日)。", B, "推測",
-         "博士課程の開始年は資料にない。仮置き。"),
-    stay(P, "Stanford", "stanford", 2011.5, 2013.75, "スタンフォード大学の Sam McClure の研究室でポスドク(2011〜2013)。", B, "確認"),
-    stay(P, "Berlin (MPI)", "berlin_mpib", 2013.75, 2018.0, "マックス・プランク人間発達研究所(ベルリン)の Center for Adaptive Rationality(所長 Ralph Hertwig)の研究員。", B, "未確認",
-         "MPI に入った年は資料に明記がない。スタンフォードの後として置いた。アムステルダム大学に移った年も、2018年の肩書きからの推測。"),
-    stay(P, "Amsterdam (UvA)", "amsterdam_uva", 2018.0, NOW, "アムステルダム大学の助教授(2018年時点)、のち発達心理学の准教授。Connected Minds Lab のディレクター。ERC Starting Grant『Social Smart』で研究室を設立。", B, "推測",
-         "2018〜2020年の Jacobs Foundation のフェローの肩書きがアムステルダム大学の助教授だったことは確認。着任年そのものは資料にない。"),
+    stay(P, "Leiden", "leiden", 2012.0, 2013.0, "ライデン大学の心理学研究所(2012年の論文の所属欄)。", V12, "推測", "着任・離任の年は資料にない。"),
+    stay(P, "Stanford", "stanford", 2013.0, 2015.0, "スタンフォード大学の心理学部(2013年の論文の所属欄)。Samuel McClure と共同研究。", V13, "推測", "着任・離任の年は資料にない。"),
+    stay(P, "Berlin (MPI)", "berlin_mpib", 2015.0, 2019.0, "マックス・プランク人間発達研究所(ベルリン)の Center for Adaptive Rationality(2015年の論文の所属欄)。", V15, "推測", "着任・離任の年は資料にない。"),
+    stay(P, "Amsterdam (UvA)", "amsterdam_uva", 2019.0, NOW, "アムステルダム大学(2019年の論文の所属欄)。", V19, "推測", "着任の年は、2019年の論文の所属欄から分かる範囲では、それより前かもしれない。"),
 ]
-LIFE += [
-    life(P, 2009, "2009年", "信頼ゲームの返礼を動機づける神経相関の論文。", B),
-    life(P, 2012, "2012年", "強化学習の発達変化を、線条体と内側前頭前野の結合から予測する論文(Cerebral Cortex、M. X. Cohen、Kahnt、Crone と共著)。", B),
-    life(P, 2017, "2017年", "Hertwig と、青年は曖昧さと不確実性への耐性が特徴的であることを示した論文(Scientific Reports)。", B),
-    life(P, 2022, "2022年", "Hofmans & van den Bos『Social learning across adolescence: A Bayesian neurocognitive perspective』。", B),
-    life(P, 2023, "2023年", "Lew-Levy らの『Peer learning and cultural evolution』(Child Development Perspectives)の共著者になる。", B),
-]
-EVENTS += [
-    event("e2011vandenbos_phd", 2011, "2011年4月12日", "Leiden", "leiden", ["vandenbos", "westenberg"], "学位", "van den Bos、ライデンで博士号",
-          "博士論文『The Neurocognitive Development of Social Decision-Making』の審査。ライデン大学の資料には、指導者(Supervisor)として E.A. Crone、E. van Dijk、P.M. Westenberg の3名が並記されている。研究は Crone の VIDI 助成で支援された。",
-          B + S("westenberg", 7), "確認", "正式な promotor と co-promotor の区別は、取得できたページに書かれていない(両方のタブ)。"),
-]
-GAME[P] = {"born": 1979, "bornEst": True, "bornNote": "生年は資料にない。哲学の修士号(2004)を取る年齢からの概算", "start": 2004, "end": 2023,
-           "jp": {"Amsterdam": "アムステルダム(蘭)", "Princeton": "プリンストン(米・ニュージャージー州)", "Leiden": "ライデン(蘭)", "Stanford": "スタンフォード(米・カリフォルニア州)", "Berlin": "ベルリン(独)"},
-           "branches": [{"year": 2011, "q": "ライデンで博士号を取った。次は?", "opts": [{"id": "stay", "t": "オランダで研究を続ける"}, {"id": "stanford", "t": "プリンストン時代からの共同研究者 McClure のいるスタンフォードへ"}], "actual": "stanford",
-                         "real": "2011〜2013年、スタンフォード大学の Sam McClure の研究室でポスドク。McClure とはプリンストン時代から主要な共同研究者だった。", "src": B, "c": "確認", "note": "『オランダで研究を続ける』は演出の選択肢。"}],
+GAME[P] = {"born": 1979, "bornEst": True, "bornNote": "生年は資料にない。論文の年からの概算", "start": 2012, "end": 2019,
+           "jp": {"Leiden": "ライデン(蘭)", "Stanford": "スタンフォード(米・カリフォルニア州)", "Berlin (MPI)": "ベルリン(マックス・プランク人間発達研究所)", "Amsterdam (UvA)": "アムステルダム(蘭)"},
+           "branches": [],
            "stories": {
-               "2004": {"h": "哲学から神経科学へ", "t": "アムステルダム大学で哲学の修士号を取った直後に、研究修士課程(Brain and Cognitive Sciences の前身)に進む。哲学専攻のまま、人工知能や認知心理学の科目も受けていた。", "warn": "生年は資料にありません。年齢の表示は、哲学の修士号(2004)を取る年齢からの概算です。出身はアムステルダム(博士論文の表紙)。", "src": B},
-               "2005": {"h": "プリンストンの Cohen 研究室", "t": "プリンストンの Jonathan Cohen の研究室で9か月研究する。2本の論文が生まれ、1本は修士論文になった。この時期、ポスドクだった Sam McClure と主要な共同研究者になった。", "warn": "プリンストンにいた年は資料にありません(仮置き)。", "src": B},
-               "2006": {"h": "ライデンの博士課程へ", "t": "ライデン大学の Brain and Development Lab(Eveline Crone が2005年に設立)で博士課程に入る。Crone の博士の指導教員は Maurits van der Molen(アムステルダム大学)で、van der Molen から Crone、van den Bos へと続く系譜がある。", "warn": "博士課程に入った年は資料にありません(仮置き)。", "src": B},
-               "2009": {"h": "信頼ゲームと、脳", "t": "信頼ゲームで返礼を動機づける神経相関の論文を出す。博士期の研究は、青年期の社会的意思決定(信頼、公平性、互恵)を fMRI で調べるものだった。", "src": B},
-               "2011": {"h": "博士号、そしてスタンフォードへ", "t": "4月12日、ライデンで博士論文『社会的意思決定の神経認知的発達』の審査。指導者として、Crone、E. van Dijk、P. M. Westenberg の名が並ぶ。同じ年、Psychological Science に『Changing Brains, Changing Perspectives』を出し、スタンフォードの McClure の研究室に移る。", "src": B},
-               "2012": {"h": "強化学習の発達", "t": "強化学習の発達的変化を、線条体と内側前頭前野の結合から予測する論文を Cerebral Cortex に出す。McClure とは『時間割引の一般モデルに向けて』も共著している。", "src": B},
-               "2013": {"h": "ベルリンの MPI へ(年は不明)", "t": "マックス・プランク人間発達研究所の Center for Adaptive Rationality(所長 Ralph Hertwig)の研究員になる。Hertwig は Gigerenzer の研究グループの出身。", "warn": "MPI に入った年は資料に明記がありません(スタンフォードの後として置きました)。プリンストン(NCC lab)と UC バークレーの発達研究所の客員研究員も務めていますが、年は資料にありません。", "src": B},
-               "2017": {"h": "曖昧さに強い青年", "t": "Hertwig と、青年は曖昧さと不確実性への耐性が特徴的であることを示した論文を Scientific Reports に出す。", "src": B},
-               "2018": {"h": "アムステルダム大学へ、Jacobs フェロー", "t": "Jacobs Foundation の Research Fellow になる(〜2020)。肩書きはアムステルダム大学の助教授。教室での社会的学習の発達(6〜18歳)を調べ、教室の社会的結束と、個人学習より社会的学習を好む傾向との関係を仮説とした。", "warn": "アムステルダム大学に着任した年は資料にありません。", "src": B},
-               "2019": {"h": "大人の意見に引かれる青年", "t": "Molleman、Kanngiesser と、11〜15歳の青年256人で、社会的情報の影響が強く、とくに情報源が大人のときに強いことを示す。他者の推定値をそのまま写す例も意外に多かった。論文の導入は、社会的学習を累積文化の進化の基礎と位置づけている。同じ年、Rodriguez Buritica と、青年が助言に従う計算論的基盤の論文も出した。", "src": B},
-               "2022": {"h": "青年期の社会的学習のレビュー", "t": "Hofmans と、青年期の社会的学習をベイズ的な神経認知の観点からまとめたレビューを出す。情報的影響と規範的影響を報酬にもとづく意思決定の枠組みで扱い、仲間の悪い影響と良い影響の両方を説明する。ERC の『Social Smart』では、青年は受け身の受け手ではなく、積極的に情報を探し、信頼する相手を戦略的に選ぶと述べている。", "warn": "ERC グラントの開始年は資料にありません。", "src": B},
-               "2023": {"h": "仲間からの学習と文化進化", "t": "Lew-Levy らの『Peer learning and cultural evolution』の共著者になる。模倣、随伴的な教示、選択的なコピーが、仲間どうしの知識の伝達を支えると論じた。引用には Richerson & Boyd、Cavalli-Sforza & Feldman、Aoki らの文化進化の研究が並ぶ。", "warn": "これは論文の引用で、van den Bos 自身の思想的影響を示すものではありません。要約は原文の逐語確認をしていません。", "src": B},
+               "2012": {"h": "ライデンで、強化学習の発達", "t": "Michael Cohen、Kahnt、Crone と、『Striatum-medial prefrontal cortex connectivity predicts developmental changes in reinforcement learning』を Cerebral Cortex に出す。8〜22歳の67人が確率的な学習課題をしている間の脳活動を、強化学習モデルで分析した。所属欄はライデン大学の心理学研究所。",
+                        "warn": "内容は論文の抄録の要約です。", "src": V12},
+               "2013": {"h": "スタンフォードで、競争入札と社会的選好", "t": "Talwar、McClure と、競争入札での強化学習と社会的選好の神経相関を J Neurosci に出す。この年は、青年期の社会的な視点の切り替えについての短い論文も同じ雑誌に出す。所属欄はスタンフォード大学の心理学部。",
+                        "warn": "内容は論文の題と所属欄だけから書いています。", "src": V13},
+               "2015": {"h": "青年期のせっかちさと、前頭線条体", "t": "Rodriguez、Schweitzer、McClure と、『Adolescent impatience decreases with increased frontostriatal connectivity』を PNAS に出す。青年期に衝動性が高まることを、せっかちさ(将来の報酬を軽く見るか、目の前の報酬に敏感か)に絞って、構造的・機能的な結合から調べた。所属欄は、マックス・プランク人間発達研究所(ベルリン)とスタンフォード大学。",
+                        "warn": "内容は論文の抄録の要約です。", "src": V15},
+               "2019": {"h": "青年は、大人・仲間の情報を、どう使うか", "t": "Molleman、Kanngiesser と、11〜15歳の青年256人で、社会的情報の影響が強く、とくに情報の出どころが大人のときに強いことを PLoS ONE に報告する。家庭の構成(大家族か核家族か)による違いは見られなかった。所属欄はアムステルダム大学(Amsterdam Brain and Cognition)。",
+                        "warn": "内容は論文の抄録の要約です。", "src": V19},
            }}
 
 # =====================================================================================
@@ -327,43 +259,27 @@ GAME[P] = {"born": 1907, "start": 1907, "end": 1974,
 # Richard Dawkins(1941–)
 # =====================================================================================
 P = "dawkins"
+SOURCES.update({
+    "dk_p90": {"t": "Dawkins (1990) 'Parasites, desiderata lists and the paradox of the organism' Parasitology 100 Suppl: S63-73 — Europe PMC(著者の所属欄: Department of Zoology, University of Oxford)", "u": "https://europepmc.org/article/MED/2235064"},
+    "dk_p94": {"t": "Dawkins (1994) 'Evolutionary biology. The eye in a twinkling' Nature 368: 690-691 — Europe PMC", "u": "https://europepmc.org/article/MED/8152479"},
+    "dk_p07": {"t": "Krauss & Dawkins (2007) 'Should science speak to faith?' Scientific American 297: 88-91 — Europe PMC", "u": "https://europepmc.org/article/MED/17695847"},
+    "dk_p10": {"t": "Dawkins (2010) 'Retrospective. George C. Williams (1926-2010)' Science 330: 49 — Europe PMC(著者の所属欄: Department of Zoology, University of Oxford)", "u": "https://europepmc.org/article/MED/20929802"},
+})
+DK90, DK94, DK07, DK10 = ["dk_p90"], ["dk_p94"], ["dk_p07"], ["dk_p10"]
 PERSONS.append({"id": P, "name": "Richard Dawkins", "short": "Dawkins", "color": "#c75b12", "group": "動物行動学・進化生物学(英)",
-                "bio": "1941年ナイロビ生まれのイギリスの進化生物学者。オックスフォードの Balliol で動物学、Tinbergen のもとで博士。バークレーの助教授(1967–69)を経てオックスフォードへ戻る。1976年の『The Selfish Gene』で遺伝子中心の見方を広め、『ミーム』という語を作った。1995–2008年、科学の公衆理解のための Simonyi 教授。",
-                "bioSrc": S(P, 0, 1)})
+                "bio": "イギリスの進化生物学者。1990年と2010年の論文の所属は、オックスフォード大学の動物学教室。遺伝子中心の見方で知られる。生い立ち・学位・それ以前の経歴は、一次資料では確認できていない。",
+                "bioSrc": DK90 + DK10})
 STAYS += [
-    stay(P, "Nairobi", "nairobi", 1941.23, 1943.0, "ケニアのナイロビで生まれる(1941年3月26日)。", S(P, 0, 1), "確認"),
-    stay(P, "Nyasaland", "nyasaland", 1943.0, 1949.0, "1943年以降は、ニヤサランド(現マラウイ)で育ったと本人のエッセイにある。", S(P, 2), "推測", "エッセイの要約による。都市は資料にないので、地図はマラウイの中央。"),
-    stay(P, "Oundle", "oundle", 1949.0, 1959.75, "家族は1949年にイギリスへ戻る。Oundle School で、生物の教師 I. F. Thomas の影響を受けた。", S(P, 0, 2), "推測", "帰国の年は確認。Oundle School にいた年は資料にない。"),
-    stay(P, "Oxford", "oxford", 1959.75, 1967.5, "オックスフォードの Balliol College で動物学(1959入学、1962年に学士)。Tinbergen のもとで博士号(1966または1967)。その後1年、研究助手。", S(P, 0, 1), "確認"),
-    stay(P, "Berkeley", "berkeley", 1967.5, 1969.95, "カリフォルニア大学バークレーの動物学の助教授(1967〜69)。", S(P, 0, 1), "確認"),
-    stay(P, "Oxford", "oxford", 1970.0, NOW, "オックスフォードに戻り、動物学の講師、New College のフェロー(1970〜)。科学の公衆理解のための Simonyi 教授(1995〜2008)。", S(P, 0, 1), "確認"),
+    stay(P, "Oxford", "oxford", 1990.0, NOW, "オックスフォード大学の動物学教室(1990年、2010年の論文の所属欄)。", DK90 + DK10, "推測", "所属は論文の所属欄だけ。着任の年・身分は資料にない。"),
 ]
-LIFE += [
-    life(P, 1962, "1962年", "オックスフォードで動物学の学士(第二級)。", S(P, 0, 1)),
-    life(P, 1976, "1976年", "『The Selfish Gene』。遺伝子中心の見方を広め、文化の単位として『ミーム』という語を作る。", S(P, 0, 1, 3)),
-    life(P, 1982, "1982年", "『The Extended Phenotype』。", S(P, 0)),
-    life(P, 1989, "1989年", "『The Selfish Gene』1989年版の第11章と注には、Cavalli-Sforza(1971年の論文、Feldman との1981年の共著)、Cloak、Humphrey、Popper が出てくる。Boyd と Richerson は出てこない。", S(P, 3)),
-    life(P, 1995, "1995年", "科学の公衆理解のための Simonyi 教授に(〜2008)。", S(P, 0)),
-    life(P, 2008, "2008年", "Simonyi 教授の任期を終える。", S(P, 0)),
-]
-GAME[P] = {"born": 1941, "start": 1941, "end": 2008,
-           "jp": {"Nairobi": "ナイロビ(ケニア)", "Nyasaland": "ニヤサランド(現マラウイ)", "Oundle": "アウンドル(英)", "Oxford": "オックスフォード(英)", "Berkeley": "バークレー(米・カリフォルニア州)"},
-           "branches": [{"year": 1970, "q": "バークレーで助教授を2年。Tinbergen から、オックスフォードの講師職に応募しないかと勧められた。", "opts": [{"id": "stay", "t": "バークレーに残る"}, {"id": "oxford", "t": "オックスフォードの講師職に応募する"}], "actual": "oxford",
-                         "real": "1970年にオックスフォードに戻り、動物学の講師、New College のフェローになった。", "src": S(P, 0, 2), "c": "確認", "note": "『バークレーに残る』は演出の選択肢。Tinbergen の勧めは要約による。"}],
+GAME[P] = {"born": 1941, "bornEst": True, "bornNote": "生年は一次資料で確認できていない。論文の年からの概算", "start": 1990, "end": 2010,
+           "jp": {"Oxford": "オックスフォード(英)"},
+           "branches": [],
            "stories": {
-               "1941": {"h": "ナイロビに生まれる", "t": "3月26日、ケニアのナイロビで生まれ、幼少期をアフリカで過ごす。本人は、自然観察より本から生物学に入ったと振り返っている。", "src": S(P, 0, 1, 2)},
-               "1943": {"h": "ニヤサランドへ", "t": "1943年以降は、ニヤサランド(現在のマラウイ)で育った、と本人のエッセイにある。", "warn": "エッセイの要約によります。", "src": S(P, 2)},
-               "1949": {"h": "イギリスへ", "t": "家族がイギリスに戻る。Oundle School では、生物の教師 I. F. Thomas の影響を受けた。学校で生物学を学び始めると、『生命の意味は何か』といった、大人が哲学的と呼ぶ問いに惹かれた。", "warn": "Oundle School に入った年は資料にありません。Thomas の影響はエッセイの要約によります。", "src": S(P, 0, 2)},
-               "1959": {"h": "オックスフォードの Balliol へ", "t": "オックスフォードの Balliol College に入り、動物学を学ぶ。最大の影響として、本人はチュートリアル制度を挙げている。Tinbergen は、軟体動物の講師として Dawkins の前に現れた。", "src": S(P, 0, 2)},
-               "1962": {"h": "動物学の学士", "t": "動物学の学士を取る(第二級)。Tinbergen のもとで大学院に進む。日常の指導の多くは Mike Cullen が担ったと読める。", "warn": "Cullen の役割は、本人のエッセイの要約からの読みです。", "src": S(P, 0, 2)},
-               "1966": {"h": "『遺伝子はある意味で不滅だ』", "t": "Tinbergen のもとで博士号を取る。博士論文は、ニワトリのひなのついばみの選択。この年、Tinbergen に頼まれて代わりに講義をすることになり、Hamilton に触発されたノートに『遺伝子はある意味で不滅だ』と書いた。", "warn": "博士号の年は資料によって1966年と1967年に分かれます。", "src": S(P, 0, 4)},
-               "1967": {"h": "バークレーの助教授に", "t": "カリフォルニア大学バークレーの動物学の助教授になる。George Barlow の招きで動物行動学の講義を分担し、Hamilton の包括適応度にもとづく『遺伝子の視点』を中心にした。ベトナム反戦運動にも関わった。動物行動学者の妻 Marian Stamp Dawkins も同行した。", "warn": "Barlow の招きと講義の中身は要約によります。", "src": S(P, 0, 1, 2)},
-               "1970": {"h": "オックスフォードに戻る", "t": "Tinbergen の勧めで講師職に応募し、オックスフォードに戻る。動物学の講師、New College のフェローになった。", "src": S(P, 0, 1, 2)},
-               "1976": {"h": "『The Selfish Gene』、そしてミーム", "t": "『The Selfish Gene』を出す。George C. Williams の『適応と自然選択』を土台に、Hamilton、Trivers、Maynard Smith らの仕事を広めた本だった。最終章では、遺伝子に対応する文化進化の単位として『ミーム』という語を導入した。本人は、この章を文化の話に切り替わる『尻尾の刺し』と語っている。", "src": S(P, 0, 1, 3)},
-               "1982": {"h": "『The Extended Phenotype』", "t": "『The Extended Phenotype』を出す。", "src": S(P, 0)},
-               "1989": {"h": "ミームと、二重継承理論", "t": "『The Selfish Gene』1989年版の第11章と注には、Cavalli-Sforza(1971年、Feldman との1981年の共著)、Cloak、Humphrey、Popper が出てくるが、Boyd と Richerson は出てこない。二重継承理論は、ミーム学と同じく1970年代に生まれたが、ミームが複製子だという考えを退ける。", "warn": "1981年の共著への参照が後の版で加わったというのは資料の筆者の推測です(初版は未確認)。Dawkins 自身が二重継承理論の研究者に直接反応した発言は、確認できていません。", "src": S(P, 3, 5, 6)},
-               "1995": {"h": "Simonyi 教授", "t": "科学の公衆理解のための Simonyi 教授になる。", "src": S(P, 0)},
-               "2008": {"h": "Simonyi 教授を退く", "t": "Simonyi 教授の任期(1995〜2008)を終える。のちの回想録『An Appetite for Wonder』は、Selfish Gene の着想が出版の10年前にあったと書いている。", "warn": "回想録の本文は確認していません(紹介記事によります)。", "src": S(P, 0, 4)},
+               "1990": {"h": "寄生者と、『生物体のパラドックス』", "t": "『Parasites, desiderata lists and the paradox of the organism』を Parasitology に出す。著者の所属は、オックスフォード大学の動物学教室。", "warn": "抄録がないため、題と書誌だけを載せています。", "src": DK90},
+               "1994": {"h": "ネイチャーの書評『瞬きする間に目が』", "t": "『Evolutionary biology. The eye in a twinkling』を Nature に出す(2ページの解説・書評)。", "warn": "抄録がないため、題と書誌だけを載せています。", "src": DK94},
+               "2007": {"h": "科学は、信仰に語るべきか", "t": "Lawrence Krauss と、『Should science speak to faith?』を Scientific American に出す。", "warn": "抄録がないため、題と書誌だけを載せています。", "src": DK07},
+               "2010": {"h": "George C. Williams を悼む", "t": "『Retrospective. George C. Williams (1926-2010)』を Science に出す(1ページ)。著者の所属は、オックスフォード大学の動物学教室。", "warn": "抄録がないため、題と書誌だけを載せています。", "src": DK10},
            }}
 
 # =====================================================================================
@@ -538,58 +454,32 @@ GAME[P] = {"born": 1920, "start": 1920, "end": 2004,
 # 青木健一(生年は資料にない)
 # =====================================================================================
 P = "aoki"
-A = T(P)
+SOURCES.update({
+    "aoki_kk": {"t": "KAKEN 研究者情報: 青木 健一(東京大学 理学部 助教授 1989年度〜 → 教授 1997年度〜 → 名誉教授 2012年度 → 明治大学 客員教授 2013年度・教授 2014年度)", "u": "https://nrid.nii.ac.jp/ja/nrid/1000030150056"},
+    "aoki_p87": {"t": "Aoki & Feldman (1987) 'Toward a theory for the evolution of cultural communication' PNAS 84: 7164-7168 — Europe PMC(著者の所属欄: 国立遺伝学研究所)", "u": "https://europepmc.org/article/MED/3478689"},
+    "aoki_p91": {"t": "Aoki & Feldman (1991) 'Recessive hereditary deafness, assortative mating, and persistence of a sign language' Theor. Popul. Biol. 39: 358-372 — Europe PMC(著者の所属欄: 東京大学 理学部 人類学教室)", "u": "https://europepmc.org/article/MED/1896949"},
+    "aoki_p97": {"t": "Aoki & Feldman (1997) 'A gene-culture coevolutionary model for brother-sister mating' PNAS 94: 13046-13050 — Europe PMC(著者の所属欄: 東京大学 生物科学)", "u": "https://europepmc.org/article/MED/9371797"},
+    "aoki_p14": {"t": "Aoki & Feldman (2014) 'Evolution of learning strategies in temporally and spatially variable environments: a review of theory' Theor. Popul. Biol. 91: 3-19 — Europe PMC(著者の所属欄: 明治大学)", "u": "https://europepmc.org/article/MED/24211681"},
+})
+AK, A87, A91, A97, A14 = ["aoki_kk"], ["aoki_p87"], ["aoki_p91"], ["aoki_p97"], ["aoki_p14"]
 PERSONS.append({"id": P, "name": "青木健一 (Kenichi Aoki)", "short": "青木健一", "color": "#4e6e58", "group": "日本・数理生物系",
-                "bio": "理論集団遺伝学の出身で、文化進化の数理理論を研究してきた東京大学名誉教授。国立遺伝学研究所 集団遺伝部の研究員(1980–88、木村資生の部門)、東京大学 理学部 人類学教室の助教授(1988)、教授(1994–2012)。遺伝子と文化の共進化、学習戦略の進化(Rogers のパラドックス)、累積的文化。Marcus Feldman と長く共同研究。",
-                "bioSrc": A})
+                "bio": "理論集団遺伝学の出身で、文化進化の数理理論を研究してきた。1987〜89年の論文の所属は国立遺伝学研究所、KAKENでは1989年度から東京大学 理学部の助教授、1997年度から教授、2012年度に名誉教授、2013年度から明治大学。Marcus Feldmanと、文化的コミュニケーションの進化(1987)、きょうだい婚の遺伝子・文化共進化(1997)、学習戦略の進化の総説(2014)など。生年・学位などの経歴は、一次資料では確認できていない。",
+                "bioSrc": AK})
 STAYS += [
-    stay(P, "Madison", "madison", 1975.0, 1980.5, "1970年代に、ウィスコンシン大学の James F. Crow の研究環境にいたと考えられる。", A, "未確認",
-         "推測。Crow の追悼ページに寄稿したこと、Jim Bull がウィスコンシン時代に助けてくれた人として名を挙げたこと、1982年の Crow との共著からの推測。年・身分・学位の大学と指導教員は資料にない。"),
-    stay(P, "Mishima", "mishima", 1980.75, 1988.92, "国立遺伝学研究所 集団遺伝部の研究員(1980年10月〜1988年11月)。部門の長は木村資生。", A, "確認",
-         "所在地(三島)は遺伝研の所在地。斎藤成也の木村資生追悼文(1995)に、1981年秋に遺伝研を訪ねた際、木村の部門にいた青木を紹介されたとある。"),
-    stay(P, "Tokyo", "tokyo", 1988.92, 2012.25, "東京大学 理学部 人類学教室の助教授(1988年12月〜)、大学院理学系研究科 人類学専攻の教授(1994年4月〜)、生物科学専攻の教授(1995年4月〜2012年3月)。", A, "確認",
-         "1989〜91年は国立遺伝学研究所の客員助教授(併任)、1998〜2001年は国際日本文化研究センターの教授(併任)。"),
-    stay(P, "Tokyo (明治大学ほか)", "tokyo", 2012.25, NOW, "東京大学名誉教授(2012〜)。その後、明治大学研究知財戦略機構の客員教授、教授。", A, "推測", "明治大学に移った年は資料にない。"),
+    stay(P, "Mishima", "mishima", 1987.0, 1989.0, "国立遺伝学研究所(静岡県三島、1987年・1989年の論文の所属欄)。", A87, "推測", "所属の年は論文の所属欄から。着任・離任の年は資料にない。所在地(三島)は研究所の所在地。"),
+    stay(P, "Tokyo", "tokyo", 1989.0, 2013.0, "東京大学 理学部 人類学教室の助教授(KAKENでは1989年度〜)、のち大学院理学系研究科の教授(1997年度〜)。1991年の論文の所属は理学部、1997年は生物科学。2012年度に名誉教授。", AK + A91 + A97, "確認", "KAKENは年度単位の記録。月は不明。"),
+    stay(P, "Tokyo (明治大学)", "tokyo", 2013.0, NOW, "明治大学(KAKENでは、2013年度から客員教授、2014年度に研究知財戦略センターの教授)。", AK + A14, "確認", "KAKENは年度単位の記録。月は不明。"),
 ]
-LIFE += [
-    life(P, 1982, "1982年", "James F. Crow と PNAS に共著(多数の集団に分かれた集団での、多遺伝子性の行動形質に対する群淘汰のモデル)。", A),
-    life(P, 1986, "1986年", "Aoki (1986, PNAS): 成人の乳糖吸収能力の進化を、『文化史仮説』をもとにした確率モデルで扱う。", A),
-    life(P, 1991, "1991年", "科研費『遺伝子・文化の共進化に関する理論集団遺伝学的研究』(1991〜1993年)。", A),
-    life(P, 1994, "1994年", "東京大学 大学院理学系研究科 人類学専攻の教授に。", A),
-    life(P, 1996, "1996年", "Feldman, Aoki & Kumm (1996): 変動する環境での個体学習と社会学習。", A),
-    life(P, 1997, "1997年", "Aoki & Feldman (1997, PNAS): きょうだい婚の遺伝子と文化の共進化モデル。", A),
-    life(P, 1998, "1998年", "国際日本文化研究センターの教授を併任(〜2001年)。", A),
-    life(P, 2008, "2008年", "Aoki & Nakahashi (2008, TPB)。", A),
-    life(P, 2010, "2010年", "Aoki (2010, Evolution): 社会学習者・探索者(social-learner-explorer)戦略。新学術領域『ネアンデルタールとサピエンス交替劇の真相』(2010〜2014年)で、理論班の計画研究の代表に。", A),
-    life(P, 2011, "2011年", "Aoki, Lehmann & Feldman (2011, TPB): 文化変化の速度と累積のパターン。", A),
-    life(P, 2012, "2012年", "東京大学を退き名誉教授に。Kobayashi & Aoki (2012, TPB)『革新性、人口規模、累積的文化進化』、Aoki, Wakano & Lehmann (2012) 進化的に安定な学習スケジュールと累積的文化。", A),
-    life(P, 2014, "2014年", "総説 Aoki & Feldman (2014, TPB)。1985〜2014年の、変動環境での学習戦略の進化理論をまとめる。", A),
-]
-EVENTS += [
-    event("e1987aoki_feldman", 1987, "1987年", "(論文)", "stanford", ["aoki", "feldman"], "論文", "Aoki & Feldman — 文化的コミュニケーションの進化(PNAS)",
-          "信号の送り手と受け手の共進化のモデル。Feldman との共同研究は1987年ごろから2010年代まで続き、1989年には言語能力の進化のモデル(話し言葉は親から子へ適応的な文化形質を伝える経路として進化した、という仮説)も出した。",
-          A, "確認", "地図の位置は Feldman の所属(スタンフォード)。"),
-]
-GAME[P] = {"born": 1950, "bornEst": True, "bornNote": "生年は資料にない。最初の常勤職(1980)からの概算。資料では Feldman(1942年生)とほぼ同じ世代と推測されている", "start": 1980, "end": 2014,
-           "jp": {"Madison": "マディソン(米・ウィスコンシン州)", "Mishima": "三島(静岡県)", "Tokyo": "東京"},
-           "branches": [{"year": 1988, "q": "国立遺伝学研究所の集団遺伝部で研究員を8年。次は?", "opts": [{"id": "stay", "t": "遺伝研に残る"}, {"id": "utokyo", "t": "東京大学 理学部 人類学教室の助教授になる"}], "actual": "utokyo",
-                         "real": "1988年12月、東京大学 理学部 人類学教室の助教授になった(1989〜91年は遺伝研の客員助教授を併任)。", "src": A, "c": "確認", "note": "『遺伝研に残る』は演出の選択肢。"}],
+GAME[P] = {"born": 1952, "bornEst": True, "bornNote": "生年は一次資料で確認できていない。論文の年からの概算", "start": 1987, "end": 2014,
+           "jp": {"Mishima": "三島(静岡県)", "Tokyo": "東京", "Tokyo (明治大学)": "東京(明治大学)"},
+           "branches": [],
            "stories": {
-               "1980": {"h": "遺伝研の、木村資生の部門へ", "t": "10月、国立遺伝学研究所 集団遺伝部の研究員になる。部門を率いていたのは、中立説の木村資生だった。翌1981年秋に遺伝研を訪ねた斎藤成也は、木村から『当時木村先生の集団遺伝研究部門におられた青木健一博士』を紹介された、と追悼文に書いている。", "warn": "生年・出身大学・学位の大学と指導教員は資料にありません。1970年代にウィスコンシン大学の Crow の研究環境にいたというのは推測です。年齢の表示は概算です。", "src": A},
-               "1982": {"h": "Crow との共著", "t": "James F. Crow と PNAS に論文を出す。多数の集団に分かれた集団での、多遺伝子性の行動形質に対する群淘汰のモデルだった。Crow は木村資生の博士の指導教員でもある。", "warn": "青木が Crow の博士課程の学生だったかは確認できていません。", "src": A},
-               "1986": {"h": "乳糖耐性と文化", "t": "成人の乳糖吸収能力の進化を、『文化史仮説』(牧畜の文化が乳糖耐性の遺伝子を広めた)をもとにした確率モデルで扱う(PNAS)。遺伝子と文化の共進化が、1980〜90年代の中心になる。", "warn": "括弧内の説明は仮説の一般的な意味で、資料の記述は『文化史仮説をもとにした確率モデル』までです。", "src": A},
-               "1987": {"h": "Feldman との共同研究", "t": "Marcus Feldman と、文化的コミュニケーションの進化(信号の送り手と受け手の共進化)のモデルを PNAS に出す。Feldman は Cavalli-Sforza とともに文化進化の数量理論を始めた人で、二人の共著は2010年代まで続く。", "src": A},
-               "1988": {"h": "東京大学の人類学教室へ", "t": "12月、東京大学 理学部 人類学教室の助教授になる。翌年には、Feldman と言語能力の進化のモデルも出した。", "src": A},
-               "1991": {"h": "遺伝子・文化の共進化", "t": "科研費『遺伝子・文化の共進化に関する理論集団遺伝学的研究』(〜1993年)の代表になる。研究分野は遺伝学。実験はしない理論家だった。", "src": A},
-               "1994": {"h": "教授に", "t": "東京大学 大学院理学系研究科 人類学専攻の教授になる。翌1995年からは生物科学専攻の教授。", "src": A},
-               "1996": {"h": "変動する環境での学習", "t": "Feldman、Kumm と、変動する環境での個体学習と社会学習の論文を出す。Rogers のパラドックス(社会学習が集団の適応度を上げない)をめぐる研究の流れに入る。", "src": A},
-               "1997": {"h": "きょうだい婚の回避", "t": "Feldman と、きょうだい婚の遺伝子と文化の共進化モデルを PNAS に出す。遺伝子と文化の共進化のモデルでは、『遺伝による決定はふつう文化による決定に勝る』という Cavalli-Sforza と Feldman の提案と整合する、と書いている。", "src": A},
-               "1998": {"h": "日文研を併任", "t": "国際日本文化研究センターの教授を併任する(〜2001年)。", "src": A},
-               "2008": {"h": "学習戦略の理論", "t": "中橋渉と、学習戦略の進化の論文を TPB に出す。2000〜2010年代は、学習戦略と累積的文化の理論が中心になる。", "src": A},
-               "2010": {"h": "交替劇プロジェクト", "t": "新学術領域研究『ネアンデルタールとサピエンス交替劇の真相』(領域代表 赤澤威、〜2014年)で、理論班の計画研究『ヒトの学習能力の進化モデルの研究』の代表になる。交替劇の原因を、旧人と新人の学習能力の違いに求める『学習仮説』の領域だった。この年、社会学習者・探索者戦略の論文も Evolution に出した。", "src": A},
-               "2011": {"h": "文化変化の速度", "t": "ローザンヌの Laurent Lehmann、Feldman と、文化変化の速度と累積のパターンの論文を出す。", "src": A},
-               "2012": {"h": "名誉教授に、累積的文化と人口規模", "t": "3月に東京大学を退き、名誉教授になる。この年、小林豊と『革新性、人口規模、累積的文化進化』、若野友一郎・Lehmann と進化的に安定な学習スケジュールの論文を出す。のちに明治大学の客員教授、教授になった。", "warn": "明治大学に移った年は資料にありません。小林・若野が青木研の出身かどうかは、確認されていません。", "src": A},
-               "2014": {"h": "学習戦略の理論をまとめる", "t": "Feldman と、1985年から2014年までの変動環境での学習戦略の進化理論をまとめた総説を TPB に出す。環境が速く変わるとき、空間的に不均一で移住が多いときは、偏りのない社会学習より個体学習が有利になる。混合学習戦略や学習スケジュールのモデルでは、Rogers のパラドックスは見られない。", "src": A},
+               "1987": {"h": "文化的コミュニケーションの進化", "t": "Marcus Feldman と、『Toward a theory for the evolution of cultural communication: coevolution of signal transmission and reception』を PNAS に出す。著者の所属は国立遺伝学研究所。", "warn": "所属は論文の所属欄から。それ以前の経歴は、資料にありません。", "src": A87},
+               "1989": {"h": "東京大学の助教授に", "t": "東京大学 理学部の助教授になる(KAKENの所属履歴は1989年度から)。この年、Feldman と『Pleiotropy and preadaptation in the evolution of human language capacity』(所属欄は国立遺伝学研究所)も出す。", "warn": "KAKENは年度単位の記録です。月は不明です。", "src": AK + ["aoki_p87"]},
+               "1991": {"h": "手話の文化伝達", "t": "Feldman と、『Recessive hereditary deafness, assortative mating, and persistence of a sign language』を出す。劣性遺伝の聴覚障害と、同類婚が、手話の存続にどうかかわるかを扱う。著者の所属は東京大学 理学部 人類学教室。", "warn": "内容は論文の題の範囲で書いています。", "src": A91},
+               "1997": {"h": "きょうだい婚の回避", "t": "Feldman と、『A gene-culture coevolutionary model for brother-sister mating』を PNAS に出す。この年度から、東京大学の教授(KAKEN)。著者の所属は生物科学。", "warn": "KAKENは年度単位の記録です。", "src": A97 + AK},
+               "2012": {"h": "名誉教授に", "t": "東京大学の名誉教授になる(KAKENの所属履歴は2012年度)。", "warn": "KAKENは年度単位の記録です。", "src": AK},
+               "2014": {"h": "明治大学で、学習戦略の総説", "t": "Feldman と、『Evolution of learning strategies in temporally and spatially variable environments: a review of theory』を Theoretical Population Biology に出す。著者の所属は明治大学。KAKENでは2013年度に明治大学の客員教授、2014年度に教授。", "warn": "内容は論文の題の範囲で書いています。", "src": A14 + AK},
            }}
 
 # =====================================================================================
@@ -719,60 +609,33 @@ GAME[P] = {"born": 1964, "bornEst": True, "bornNote": "生年は資料にない�
 # 西田利貞(1941–2011)。タブにリンクがないので、出典はタブそのもの。
 # =====================================================================================
 P = "nishida"
-N = T(P)
+SOURCES.update({
+    "nis_kk": {"t": "KAKEN 研究者情報: 西田 利貞(東京大学 理学部 助教授 1987年度 → 京都大学 理学部・大学院理学研究科 教授 1988〜2003年度 → 日本モンキーセンター 所長 2004〜2010年度)", "u": "https://nrid.nii.ac.jp/ja/nrid/1000040011647"},
+    "nis_p72": {"t": "Nishida (1972) 'Preliminary information of the pygmy chimpanzees (Pan paniscus) of the Congo basin' Primates 13: 415-425 — Europe PMC(著者の所属欄: 東京大学 理学部 人類学教室)", "u": "https://europepmc.org/article/MED/27520646"},
+    "nis_p00": {"t": "Nakamura, McGrew, Marchant & Nishida (2000) 'Social scratch: Another custom in wild chimpanzees?' Primates 41: 237-248 — Europe PMC(著者の所属欄: 京都大学 大学院理学研究科 動物学教室)", "u": "https://europepmc.org/article/MED/30545176"},
+    "nis_p03": {"t": "Nishida & Wallauer (2003) 'Leaf-pile pulling: an unusual play pattern in wild chimpanzees' Am. J. Primatology 60: 167-173 — Europe PMC(著者の所属欄: 京都大学 大学院理学研究科)", "u": "https://europepmc.org/article/MED/12910468"},
+    "nis_p09": {"t": "Nishida & Inaba (2009) 'Pirouettes: the rotational play of wild chimpanzees' Primates 50: 333-341 — Europe PMC(著者の所属欄: 日本モンキーセンター)", "u": "https://europepmc.org/article/MED/19562436"},
+})
+NK, N72, N00, N03, N09 = ["nis_kk"], ["nis_p72"], ["nis_p00"], ["nis_p03"], ["nis_p09"]
 PERSONS.append({"id": P, "name": "西田利貞 (Toshisada Nishida)", "short": "西田利貞", "color": "#bf360c", "group": "霊長類学",
-                "bio": "1941–2011年。霊長類学者。京都大学で伊谷純一郎に師事(今西錦司の流れを汲む京都学派)、1965年にタンザニアのマハレ山塊でチンパンジーの長期研究を始めた。チンパンジーの父系社会と雌の移籍を示す。東京大学(1969–88)、京都大学教授(1988–2004)、日本モンキーセンター所長。1999年の Nature『Cultures in chimpanzees』の共著者。",
-                "bioSrc": N})
+                "bio": "霊長類学者。タンザニアのマハレ山塊の野生チンパンジーの研究で知られる。1972年の論文の所属は東京大学の人類学教室、KAKENでは1987年度に東京大学の助教授、1988〜2003年度に京都大学の教授、2004〜2010年度に日本モンキーセンターの所長。生年・学位などの経歴は、一次資料では確認できていない。",
+                "bioSrc": NK})
 STAYS += [
-    stay(P, "日本(出生地は未確認)", "japan", 1941.17, 1959.25, "1941年3月3日に生まれる。", N, "未確認",
-         "出生地は千葉県市川市とされるが、日本語版 Wikipedia と時事通信の死去記事は京都府出身としており、食い違う。京大入学までの居住は資料にない。地図は日本の中央に仮置き。"),
-    stay(P, "Kyoto", "kyoto", 1959.25, 1969.95, "京都大学 理学部(1963年卒業)、大学院(1965年 修士、1969年 博士、自然人類学)。指導教員は伊谷純一郎。1963〜65年は今西錦司のもとでニホンザルを研究。", N, "推測",
-         "入学年は資料にない(1963年卒業から逆算)。学位審査を1968年とする資料(英語版 Wikipedia)もある。"),
-    stay(P, "Mahale", "mahale", 1965.5, 1967.5, "タンザニアのマハレ山塊でチンパンジーの調査を始める(1965)。1966年に餌付けに成功し、その後18か月間データを集めた。", N, "推測",
-         "開始年(1965)と餌付け(1966)は確認。滞在の期間は追悼文の要約(約6か月待ってから18か月)からの推測。以後も長くマハレで調査したが、各回の時期は資料にない。", visit=True),
-    stay(P, "Tokyo", "tokyo", 1969.95, 1988.25, "東京大学 理学部 人類学教室の助手(1969年12月〜)、講師、助教授(〜1988年3月)。", N, "確認"),
-    stay(P, "Kyoto", "kyoto", 1988.25, 2004.25, "京都大学 理学部の教授(1988年4月〜2004年3月)。", N, "確認"),
-    stay(P, "Inuyama", "inuyama", 2004.25, 2011.44, "京都大学名誉教授、日本モンキーセンター所長(2004年4月〜)。2011年6月7日に亡くなる。", N, "推測", "日本モンキーセンターの所在地(犬山)は資料に書かれていない。"),
+    stay(P, "Tokyo", "tokyo", 1972.0, 1988.0, "東京大学 理学部 人類学教室(1972年の論文の所属欄)。KAKENでは1987年度に助教授。", N72 + NK, "確認", "所属の年は論文の所属欄とKAKENの年度から。着任の年は資料にない。"),
+    stay(P, "Kyoto", "kyoto", 1988.0, 2004.0, "京都大学の教授(KAKENでは理学部、のち大学院理学研究科、1988〜2003年度)。", NK + N00 + N03, "確認", "KAKENは年度単位の記録。月は不明。"),
+    stay(P, "Inuyama", "inuyama", 2004.0, 2011.0, "日本モンキーセンター(愛知県犬山市)の所長(KAKENでは2004〜2010年度)。2009年の論文の所属欄も日本モンキーセンター。", NK + N09, "確認", "KAKENは年度単位の記録。所在地(犬山)は2009年の論文の所属欄にある住所。"),
 ]
-LIFE += [
-    life(P, 1963, "1963年", "京都大学 理学部を卒業。日本ザルの分布北限の調査。", N),
-    life(P, 1966, "1966年", "マハレで餌付けに成功する(サトウキビを置いて約6か月待った)。", N, "推測", "餌付けの方法と期間は追悼文の要約から(原文は未確認)。"),
-    life(P, 1968, "1968年", "最初のマハレの論文を発表する。", N, "推測", "追悼文の要約から。"),
-    life(P, 1974, "1974年", "Wenner-Gren の類人猿会議に出席(1994年の会議にも)。両方に出席した霊長類学者は、Goodall、西田、追悼文の筆者の3人だけだった。", N),
-    life(P, 1990, "1990年", "ジェーン・グドール賞を受ける。", N),
-    life(P, 1992, "1992年", "西田、McGrew、Marler、Pickford、de Waal の共編で『Topics in Primatology』第1巻。", N),
-    life(P, 1994, "1994年", "マハレ野生動物保護協会の会長に。", N),
-    life(P, 1996, "1996年", "国際霊長類学会の会長に(〜2000年)。", N),
-    life(P, 2001, "2001年", "日本霊長類学会の会長に(〜2005年)。師の伊谷純一郎が亡くなる。", N),
-    life(P, 2002, "2002年", "ユネスコ・ユネップの大型類人猿保全計画(GRASP)のパトロンに。", N),
-    life(P, 2008, "2008年", "Goodall と共同でリーキー賞を受ける。", N),
-    life(P, 2011, "2011年6月7日", "直腸癌のため70歳で亡くなる。", N),
-]
-GAME[P] = {"born": 1941, "start": 1941, "end": 2011,
-           "jp": {"日本": "日本(出生地は未確認)", "Kyoto": "京都", "Mahale": "マハレ山塊(タンザニア)", "Tokyo": "東京", "Inuyama": "犬山(愛知県、日本モンキーセンター)"},
-           "branches": [{"year": 1965, "q": "今西錦司のもとでニホンザルを研究してきた。師の伊谷純一郎は、タンザニアのマハレを勧めている。", "opts": [{"id": "japan", "t": "日本でニホンザルの研究を続ける"}, {"id": "mahale", "t": "マハレでチンパンジーの調査を始める"}], "actual": "mahale",
-                         "real": "伊谷の助言に従ってマハレへ行き、1965年に調査を始め、1966年に餌付けに成功した。", "src": N, "c": "確認", "note": "『日本で続ける』は演出の選択肢。"}],
+GAME[P] = {"born": 1941, "bornEst": True, "bornNote": "生年は一次資料で確認できていない。論文の年からの概算", "start": 1972, "end": 2010,
+           "jp": {"Tokyo": "東京", "Kyoto": "京都", "Inuyama": "犬山(愛知県、日本モンキーセンター)"},
+           "branches": [],
            "stories": {
-               "1941": {"h": "1941年に生まれる", "t": "3月3日に生まれる。", "warn": "出生地は千葉県市川市とされますが、日本語版 Wikipedia と時事通信の死去記事は京都府出身としていて、食い違います。少年期や動物学を選んだ動機は資料にありません。", "src": N},
-               "1959": {"h": "京都大学へ(年は不明)", "t": "京都大学 理学部に入る。学部のころから今西錦司に影響を受けた。", "warn": "入学年は資料にありません(1963年卒業からの仮置き)。", "src": N},
-               "1963": {"h": "卒業、そしてニホンザル", "t": "京都大学 理学部を卒業し、大学院へ。日本ザルの分布北限の調査をし、1964〜65年には修士論文でニホンザルを研究する。指導教員は、今西錦司の後継者とされる伊谷純一郎。", "src": N},
-               "1965": {"h": "マハレへ", "t": "伊谷の助言に従ってタンザニアのマハレ山塊へ行き、24歳でチンパンジーの長期研究を始める。マハレは、Goodall のゴンベと並ぶ、1960年代の2つのチンパンジー野外研究地の一つになる。修士号もこの年に取る。", "src": N},
-               "1966": {"h": "餌付けに成功", "t": "マハレで餌付けに成功する。サトウキビを置いて約6か月待ったという。その後18か月間、データを集めた。", "warn": "追悼文の要約によります(原文は未確認)。", "src": N},
-               "1968": {"h": "最初のマハレの論文", "t": "最初のマハレの論文を発表する。個体識別をもとに、チンパンジーが父系社会であること、雌が集団間を移動することを、世界に先駆けて明らかにしていく(川中健二とともに)。個体識別による長期観察は、今西から引き継いだ手法だった。", "warn": "論文の年と今西からの継承は、追悼文の要約によります。", "src": N},
-               "1969": {"h": "博士号、そして東京大学へ", "t": "京都大学で博士号(自然人類学)を取り、12月に東京大学 理学部 人類学教室の助手になる。東大には18年余り在籍し、講師、助教授になった。", "warn": "学位審査を1968年とする資料(英語版 Wikipedia)もあります。", "src": N},
-               "1971": {"h": "ゴンベで Wrangham と出会う", "t": "伊谷らとタンガニーカ湖畔の村々を訪ねる2回の調査旅行をする。この年、ゴンベで若い Richard Wrangham に会い、マハレへ招いたという。", "warn": "Wrangham との出会いは、Wrangham が共著者の一人である追悼文の要約によります(原文は未確認)。", "src": N},
-               "1974": {"h": "Wenner-Gren の類人猿会議", "t": "Wenner-Gren の類人猿会議に出席する。1974年と1994年の両方の会議に出席した霊長類学者は、Goodall、西田、追悼文の筆者の3人だけだった。", "src": N},
-               "1988": {"h": "京都大学の教授に", "t": "4月、京都大学 理学部の教授になる。", "src": N},
-               "1990": {"h": "ジェーン・グドール賞", "t": "ジェーン・グドール賞を受ける。マハレ山塊国立公園の設立に中心的な役割を果たし、伊谷とともに1,800万円を集めて保護を進め、日本政府への手紙運動も始めた。", "warn": "国立公園の設立と募金の年は資料にありません。", "src": N},
-               "1992": {"h": "『Topics in Primatology』", "t": "McGrew、Marler、Pickford、de Waal との共編で『Topics in Primatology』第1巻を出す。de Waal は京都に3か月滞在したこともあり、社会的認知への関心を共有していた。", "src": N},
-               "1994": {"h": "マハレ野生動物保護協会", "t": "マハレ野生動物保護協会の会長になる。Wenner-Gren の類人猿会議にも、ふたたび出席した。", "src": N},
-               "1996": {"h": "国際霊長類学会の会長", "t": "国際霊長類学会の会長になる(〜2000年)。", "src": N},
-               "1999": {"h": "『チンパンジーの文化』", "t": "Whiten、Goodall、McGrew、Wrangham らと、Nature に『Cultures in chimpanzees』を出す。海外のチンパンジー研究者と相互に調査地を訪ねて地域間比較の基盤をつくったことが、霊長類の文化研究の基盤になったとされる。マハレ固有の『手をつないで行う毛づくろい』も、文化的伝承の研究につながった。", "warn": "毛づくろいの話は de Waal の追悼文の要約によります。", "src": N},
-               "2001": {"h": "日本霊長類学会の会長", "t": "日本霊長類学会の会長になる(〜2005年)。師の伊谷純一郎が亡くなる。", "src": N},
-               "2002": {"h": "GRASP のパトロン", "t": "ユネスコ・ユネップの大型類人猿保全計画(GRASP)のパトロンになる。", "src": N},
-               "2004": {"h": "日本モンキーセンター所長に", "t": "3月に京都大学を定年退官し、4月に名誉教授、日本モンキーセンター所長になる。", "src": N},
-               "2008": {"h": "Goodall とリーキー賞", "t": "Jane Goodall と共同でリーキー賞を受ける。", "src": N},
-               "2011": {"h": "2011年、亡くなる", "t": "6月7日、直腸癌のため70歳で亡くなる。追悼文には Goodall、de Waal、Wrangham らが筆を執った。", "warn": "Pan Africa News の追悼特集に Goodall の追悼文があること、Primates 誌の追悼文の共著者に Wrangham がいることは資料で確認できます。", "src": N},
+               "1972": {"h": "コンゴ盆地のピグミーチンパンジー", "t": "『Preliminary information of the pygmy chimpanzees (Pan paniscus) of the Congo basin』を Primates に出す。ザイール(当時)のトゥンバ湖地方で、ボノボの生態を現地の聞き取りで調べた予備報告。著者の所属は東京大学 理学部 人類学教室。", "warn": "内容は論文の抄録の範囲で書いています。マハレでの研究の始まりは、一次資料で確認できていません。", "src": N72},
+               "1987": {"h": "東京大学の助教授に", "t": "KAKENの所属履歴では、1987年度は東京大学 理学部の助教授。", "warn": "KAKENは年度単位の記録です。それ以前の経歴は、資料にありません。", "src": NK},
+               "1988": {"h": "京都大学の教授に", "t": "京都大学 理学部の教授になる(KAKENの所属履歴は1988年度から)。1995年度からは大学院理学研究科の教授。", "warn": "KAKENは年度単位の記録です。", "src": NK},
+               "2000": {"h": "社会的な毛づくろいの『ひっかき』", "t": "中村美知夫、McGrew、Marchant と、『Social scratch: Another custom in wild chimpanzees?』を Primates に出す。マハレのチンパンジーは、毛づくろいの最中に相手の体をひっかくが、ゴンベではこの行動が見られない、という地域差を報告する。著者の所属は京都大学 大学院理学研究科。", "warn": "内容は論文の抄録の範囲で書いています。", "src": N00},
+               "2003": {"h": "落ち葉の山を引く遊び", "t": "Wallauer と、『Leaf-pile pulling: an unusual play pattern in wild chimpanzees』を American Journal of Primatology に出す。動物の遊びに地域差があるかを調べ、マハレの野生チンパンジーの、地域に特有な遊びを報告する。", "warn": "内容は論文の抄録の範囲で書いています。", "src": N03},
+               "2004": {"h": "日本モンキーセンターの所長に", "t": "日本モンキーセンター(愛知県犬山市)の所長になる(KAKENの所属履歴は2004年度から、2010年度まで)。", "warn": "KAKENは年度単位の記録です。", "src": NK},
+               "2009": {"h": "新しい行動の出現と伝わり方", "t": "松阪崇久、McGrew と、『Emergence, propagation or disappearance of novel behavioral patterns in the habituated chimpanzees of Mahale: a review』を Primates に出す。新しい行動がどう生まれ、広がり、消えるかを、マハレの餌付けされたチンパンジーで整理する総説。この年、稲葉と、チンパンジーの『ピルエット』という回転遊びの論文も出す。著者の所属は日本モンキーセンター。", "warn": "内容は論文の抄録の範囲で書いています。", "src": N09},
            }}
 
 # ===== (人物の追加はここより上に書く) =====

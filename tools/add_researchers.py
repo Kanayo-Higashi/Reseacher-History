@@ -580,53 +580,29 @@ GAME[P] = {"born": 1941, "start": 1941, "end": 2018,
 # Henry Plotkin(1940–2021)
 # =====================================================================================
 P = "plotkin"
+SOURCES.update({
+    "plotkin_p95": {"t": "Plotkin (1995) 'Non-genetic transmission of information: Candidate cognitive processes and the evolution of culture' Behavioural Processes 35: 207-213 — Europe PMC(著者の所属欄: University College London)", "u": "https://europepmc.org/article/MED/24896032"},
+    "plotkin_p00": {"t": "Plotkin (2000) 'People do more than imitate' Scientific American 283: 72 — Europe PMC(著者の所属欄: University College London)", "u": "https://europepmc.org/article/MED/11011387"},
+    "plotkin_p03": {"t": "Plotkin (2003) 'We-intentionality: an essential element in understanding human culture?' Perspectives in Biology and Medicine 46: 283-296 — Europe PMC(著者の所属欄: Department of Psychology, University College London)", "u": "https://europepmc.org/article/MED/12721526"},
+    "plotkin_p07": {"t": "Madsen, Tunney, Fieldman, Plotkin, Dunbar, Richardson & McFarland (2007) 'Kinship and altruism: a cross-cultural experimental study' British J. Psychology 98: 339-359 — Europe PMC", "u": "https://europepmc.org/article/MED/17456276"},
+    "plotkin_p11": {"t": "Plotkin (2011) 'Human nature, cultural diversity and evolutionary theory' Phil. Trans. R. Soc. B 366: 454-463 — Europe PMC(著者の所属欄: Division of Psychology and Language Sciences, University College London)", "u": "https://europepmc.org/article/MED/21199849"},
+})
+PK95, PK00, PK03, PK07, PK11 = ["plotkin_p95"], ["plotkin_p00"], ["plotkin_p03"], ["plotkin_p07"], ["plotkin_p11"]
 PERSONS.append({"id": P, "name": "Henry Plotkin", "short": "Plotkin", "color": "#880e4f", "group": "UCL系",
-                "bio": "1940年南アフリカのヨハネスブルグ生まれ、2021年没。ウィットウォーターズランド大学を出て1964年に英国へ、1968年にUCLで博士号。スタンフォードでポスドクの後、UCLの講師、教授、心理学科長。LalandとHeyesの師。進化論的認識論の研究者。",
-                "bioSrc": S(P, 0, 1)})
+                "bio": "UCL(ユニヴァーシティ・カレッジ・ロンドン)の心理学者。1995年から2011年の論文の所属は UCL。学習と文化を進化の延長として論じた。1995年の『Non-genetic transmission of information』、2003年の『We-intentionality』、2011年の『Human nature, cultural diversity and evolutionary theory』など。生年・学位・経歴は、一次資料では確認できていない。",
+                "bioSrc": PK95 + PK11})
 STAYS += [
-    stay(P, "Johannesburg", "johannesburg", 1940.9, 1964.0, "南アフリカのヨハネスブルグに生まれる(1940-12-11)。ウィットウォーターズランド大学で学部を終える。", S(P, 0), "推測", "出生地と出身大学のみ確認。学んだ年と居住は未確認。"),
-    stay(P, "London (UCL)", "london", 1964.0, 1970.0, "1964年に英国に移り、1968年にUCLで生理心理学の博士号。1965〜1972年は医学研究評議会(MRC)の研究員。", S(P, 0), "確認", "MRCの研究員としての所在地は資料にない。UCLの博士号が1968年。地図はUCLに置いた(推測)。"),
-    stay(P, "Stanford", "stanford", 1970.0, 1972.0, "スタンフォード大学でポスドク(1970〜1972)。", S(P, 0), "確認", "受け入れ研究者は資料にない。1977年にKarl Pribramと共著論文があることから、Pribramの研究室にいた可能性が高い(推測)。"),
-    stay(P, "London (UCL)", "london", 1972.0, 2021.96, "UCLの講師、1988年にリーダー、1993年に教授。1993〜1998年は心理学科長。2005年に名誉教授。2021年12月15日没。", S(P, 0, 1), "推測", "講師になった年は資料にない(スタンフォードの後、という順序のみ)。1972年は仮置き。"),
+    stay(P, "London (UCL)", "london", 1995.0, NOW, "UCL(ロンドン、1995年〜2011年の論文の所属欄)。2003年は心理学部、2011年は Division of Psychology and Language Sciences。", PK95 + PK03 + PK11, "推測", "所属は論文の所属欄から。着任の年・身分は資料にない。"),
 ]
-LIFE += [
-    life(P, 1968, "1968年", "UCLで生理心理学の博士号を取る。", S(P, 0)),
-    life(P, 1979, "1979年", "John Odling-Smeeと『学習、変化、進化:学習の目的論的性質についての探究』を書く。2年後の1981年にも、同じ共著者でBBSに『進化の多層モデルと社会生物学への含意』を書いた。", S(P, 0), "確認", "1981年の論文の趣旨は、題名からの資料の筆者の推測。"),
-    life(P, 1988, "1988年", "UCLのリーダーになる。論集『進化における行動の役割』を編む。", S(P, 0)),
-    life(P, 1993, "1993年", "UCLの教授になる(〜1998年は心理学科長)。", S(P, 0, 1)),
-    life(P, 1994, "1994年", "『ダーウィン・マシンと知識の本性』を出す。心を、変異・選択・保持によって知識を蓄積する『ダーウィン・マシン』としてモデル化する提案。", S(P, 0, 3, 4)),
-    life(P, 1997, "1997年", "『心の中の進化:進化心理学入門』を出す。UCLの心理学研究室の創設100周年の記事で、進化論的認識論の権威と紹介される。", S(P, 1, 2, 0)),
-    life(P, 2002, "2002年", "『現実となった想像の世界:文化の自然科学に向けて』を出す。", S(P, 0)),
-    life(P, 2005, "2005年", "名誉教授になる。", S(P, 0)),
-]
-EVENTS += [
-    event("e1989plotkin_heyes", 1989, "1989年", "London (UCL)", "london", ["plotkin", "heyes"], "論文", "Heyes & Plotkin — 文化進化における複製子と相互作用子",
-          "生物学の哲学者David Hullへの献呈論集に、弟子のHeyesと共著で、文化進化における複製子と相互作用子についての論文を書く。",
-          S(P, 0), "確認", "掲載の書名は確認していない。"),
-    event("e1990plotkin_laland", 1990, "1990年", "London (UCL)", "london", ["plotkin", "laland"], "師事", "Laland がPlotkinのもとで博士号",
-          "LalandがUCLで博士号を取る。指導教員はPlotkin(Lalandのウィキペディアの記載)。博士研究のテーマは、HeyesもLalandも動物の社会学習だった。",
-          S(P, 9) + S("laland", 0), "確認", "ウィキペディア上でPlotkinの学生とされる点には『要出典』のタグがついている。"),
-]
-GAME[P] = {"born": 1940, "start": 1940, "end": 2021,
-           "jp": {"Johannesburg": "ヨハネスブルグ(南ア)", "London": "ロンドン(英)", "Stanford": "スタンフォード(米・カリフォルニア州)"},
-           "branches": [{"year": 1964, "q": "ウィットウォーターズランド大学で学部を終えた。次は?", "opts": [{"id": "stay", "t": "南アフリカに残る"}, {"id": "uk", "t": "イギリスに移る"}], "actual": "uk",
-                         "real": "1964年にイギリスに移り、1968年にUCLで生理心理学の博士号を取った。", "src": S(P, 0), "c": "確認", "note": "移った理由は資料にない。『残る』は演出の選択肢。"}],
+GAME[P] = {"born": 1940, "bornEst": True, "bornNote": "生年は一次資料で確認できていない。論文の年からの概算", "start": 1995, "end": 2011,
+           "jp": {"London": "ロンドン(英)"},
+           "branches": [],
            "stories": {
-               "1940": {"h": "ヨハネスブルグに生まれる", "t": "1940年12月11日、南アフリカのヨハネスブルグに生まれる。ウィットウォーターズランド大学で学部を終えた。", "warn": "学んだ年は資料にありません。", "src": S(P, 0)},
-               "1964": {"h": "イギリスへ", "t": "1964年、イギリスに移る。ここから、脳と学習の生理心理学の研究者としての道が始まる。", "src": S(P, 0)},
-               "1968": {"h": "UCLで博士号", "t": "UCLで生理心理学の博士号を取る。1965年から72年まで、医学研究評議会(MRC)の研究員でもあった。出発点は進化論でも文化でもなく、脳と学習の生理心理学だった。", "warn": "博士課程の指導教員と博士論文の題は確認できていません。", "src": S(P, 0)},
-               "1970": {"h": "スタンフォードで、サルの脳を", "t": "スタンフォード大学でポスドクを2年務める(〜1972)。受け入れ研究者は資料にないが、1977年に神経科学者Karl Pribramと、正常なサルと前頭葉を損傷したサルの遅延交替課題の論文を共著しているので、Pribramの研究室にいた可能性が高い。同じころのスタンフォードには、文化伝達の数理を始めつつあったCavalli-SforzaとFeldmanがいたが、Plotkinとの接点を示す資料は見つかっていない。", "warn": "受け入れ研究者がPribramというのは資料の筆者の推測です。", "src": S(P, 0)},
-               "1972": {"h": "UCLに戻る", "t": "イギリスに戻り、UCLの講師になる。UCLは、イギリスで最初の心理学研究室を作った大学。この学科で、のちに進化論的認識論の権威になっていく。", "warn": "講師になった年は資料にありません(スタンフォードの後、という順序のみ)。1972年は仮置きです。", "src": S(P, 0, 1)},
-               "1979": {"h": "学習、変化、進化", "t": "John Odling-Smeeと『学習、変化、進化』を書く。2年後には『進化の多層モデルと社会生物学への含意』も。題名から、遺伝的な進化、個体の学習、社会文化的な伝達を、異なる時間スケールで働く複数の情報獲得の層として統合しようとする試みだったと、資料の筆者は見ている。", "warn": "内容は題名からの推測で、本文は確認していません。", "src": S(P, 0)},
-               "1988": {"h": "『進化における行動の役割』", "t": "UCLのリーダーになり、論集『進化における行動の役割』を編む。行動は進化の結果にとどまらず、進化の軌道を形づくる駆動力だ、と強調する本。のちの『ニッチ構築』に影響を与えたと、ウィキペディアは書いている。Odling-Smeeがニッチ構築を最初に形式化しようとした1988年の論文は、この論集に収められていた。", "src": S(P, 0)},
-               "1989": {"h": "弟子のHeyesと、複製子と相互作用子", "t": "弟子のCecilia Heyesと、『文化進化における複製子と相互作用子』を共著する。生物学の哲学者David Hullへの献呈論集に収められた。", "src": S(P, 0)},
-               "1990": {"h": "もう一人の弟子、Lalandが博士号を", "t": "Kevin LalandがUCLで博士号を取る。指導教員はPlotkin。HeyesもLalandも、博士研究のテーマは動物の社会学習だった。", "warn": "ウィキペディアでは、二人がPlotkinの学生であるという記述に『要出典』のタグがついています。", "src": S(P, 9) + S("laland", 0)},
-               "1993": {"h": "教授、そして学科長に", "t": "UCLの教授になり、1998年まで心理学科長を務める。教授就任のとき、肩書きとして『心理生物学教授』を自分で選んだ。学科長として、学科の最も重要な仕事の一つに、自閉症などへの心の理論の応用を挙げた。", "warn": "『自閉症への応用』はUta Frithらの研究を指すと思われますが、資料の筆者の推測です。", "src": S(P, 0, 1)},
-               "1994": {"h": "『ダーウィン・マシンと知識の本性』", "t": "心を、変異・選択・保持という進化の過程によって知識を蓄積する『ダーウィン・マシン』として扱う本を出す。知識はすべて適応であり、すべての適応はある特定の形の知識だ、という主張。遺伝子による進化を『一次発見法』、個体の一生の学習や知性を『二次発見法』とする入れ子の階層が骨格で、文化は『三次発見法』と位置づけられていたと、資料の筆者は記憶している。", "warn": "文化を『三次発見法』とする部分は資料の筆者の記憶で、確認していません。", "src": S(P, 0, 3, 4, 5)},
-               "1997": {"h": "『心の中の進化』", "t": "『心の中の進化:進化心理学入門』を出す。心理学が進化論から距離を置いてきた歴史を描き、その原因に、20世紀初頭の行動主義と文化人類学による進化思想の追放を挙げた。同じ年、UCLの心理学研究室の創設100周年の記事で、進化論的認識論の権威と紹介された。", "src": S(P, 1, 2, 0)},
-               "2002": {"h": "『現実となった想像の世界』", "t": "『現実となった想像の世界:文化の自然科学に向けて』を出す。文化を、ダーウィン的な仕組みで進化するものとして分析した。", "src": S(P, 0)},
-               "2005": {"h": "名誉教授に", "t": "UCLの名誉教授になる。", "src": S(P, 0)},
-               "2021": {"h": "2021年12月15日、亡くなる", "t": "81歳で亡くなる。詳しい追悼記事は見つからなかった、と資料の筆者は書いている。博士課程の学生として、Kevin LalandとCecilia Heyesが挙げられている。資料の筆者は、Plotkinを、進化論的認識論と現代の文化進化研究を結ぶ、ほとんど注目されていない結節点だと考えている(筆者の整理)。", "warn": "結節点という位置づけは資料の筆者の整理です。", "src": S(P, 0, 8, 9)},
+               "1995": {"h": "文化は、遺伝によらない情報の伝達", "t": "『Non-genetic transmission of information: Candidate cognitive processes and the evolution of culture』を Behavioural Processes に出す。人間の文化の進化を、遺伝と文化の二重の継承系の進化として扱い、文化の変化を『文化進化』として理解する立場をとる、と述べる。著者の所属は UCL。", "warn": "内容は論文の抄録の範囲で書いています。", "src": PK95},
+               "2000": {"h": "人間は、まねるだけではない", "t": "『People do more than imitate』を Scientific American に出す(1ページの寄稿)。", "warn": "抄録がないため、題と書誌だけを載せています。", "src": PK00},
+               "2003": {"h": "『We-intentionality』", "t": "『We-intentionality: an essential element in understanding human culture?』を Perspectives in Biology and Medicine に出す。文化は人間の行動の強力な原因なのに、生物科学と社会科学を結びつけようとする試みは少ない、と述べ、社会的な現実をつくる人間に特有の能力を支える心理的な仕組みを論じる。著者の所属は UCL の心理学部。", "warn": "内容は論文の抄録の範囲で書いています。", "src": PK03},
+               "2007": {"h": "血縁と利他性の実験", "t": "Madsen、Tunney、Dunbar らと、『Kinship and altruism: a cross-cultural experimental study』を British Journal of Psychology に出す(Plotkin は共著者)。血縁が人間の利他行動に影響するかを、実験で調べた論文。", "warn": "筆頭著者は Madsen。内容は論文の抄録の範囲で書いています。", "src": PK07},
+               "2011": {"h": "人間の本性と文化の多様性", "t": "『Human nature, cultural diversity and evolutionary theory』を Philosophical Transactions of the Royal Society B に出す。文化を進化論に組み込めば、人間の多様性の一般的な説明ができる、と論じる。著者の所属は UCL の Division of Psychology and Language Sciences。", "warn": "内容は論文の抄録の範囲で書いています。", "src": PK11},
            }}
 
 # =====================================================================================

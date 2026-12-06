@@ -177,6 +177,7 @@ GAME[P] = {"born": 1982, "bornEst": True, "bornNote": "生年は資料にない�
 # Lewis G. Dean
 # =====================================================================================
 P = "dean"
+SOURCES["dean_p15"] = {"t": "Dean & Kendal (2015) Behavioral and Brain Sciences 38: e38 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/26786505"}
 PERSONS.append({"id": P, "name": "Lewis G. Dean", "short": "Dean", "color": "#558b2f", "group": "セント・アンドリューズ系",
                 "bio": "セント・アンドリューズ大学生物学部でLalandの指導のもと博士号(年は2011年頃と推測)。論文『累積的文化の能力の根底にある認知的・社会的要因の比較研究』。オマキザル・チンパンジー・幼児に3段階のパズル箱を与えた2012年のScience論文の筆頭著者。2014年以降の所属は確認できていない。",
                 "bioSrc": S(P, 0, 1, 9)})
@@ -198,6 +199,7 @@ GAME[P] = {"born": 1984, "bornEst": True, "bornNote": "生年は資料にない�
            "branches": [{"year": 2012, "q": "チンパンジー、オマキザル、幼児を比べる実験の結果がまとまった。何が累積的文化の鍵だと結論する?", "opts": [{"id": "indiv", "t": "個体の認知能力の差だと結論する"}, {"id": "package", "t": "教え・模倣・向社会性などの『社会的・認知的過程のパッケージ』だと結論する"}], "actual": "package",
                          "real": "論文の結論は、子どもが高い段階の解に到達できたことは、言葉による教え、模倣、向社会性を含む『社会的・認知的過程のパッケージ』と強く結びついていて、それらは子どもにしか見られず、成績と共変していた、というものだった。", "src": S(P, 1, 2, 3), "c": "確認", "note": "『個体の認知能力』は演出の選択肢。報道では、社会的な側面と関係のない説明を支持する証拠は見つからなかった、とされている。"}],
            "stories": {
+               "2015": {"h": "教えることの枠組みへのコメント", "t": "Rachel Kendal と、Behavioral and Brain Sciences に、Kline の教示の枠組みへのコメントを出す。枠組みは教える側の行動に偏り、結果や費用を見ていないと指摘した。著者の所属欄は、セント・アンドリューズ大学(Dean)とダラム大学(Kendal)。", "warn": "内容は論文の抄録の要約です。", "src": ["dean_p15"]},
                "2011": {"h": "セント・アンドリューズで、博士論文", "t": "セント・アンドリューズ大学の生物学部で、Kevin Lalandの指導のもと、博士論文『累積的文化の能力の根底にある認知的・社会的要因の比較研究』を仕上げる。オマキザル、チンパンジー、ヒトの子どもの集団に、3段階で解ける実験用のパズル箱を与える設計だった。目的は、累積的文化の根底にあるかもしれない9つの仮説を、比較によって評価すること。", "warn": "博士号の年は資料にありません。リポジトリの番号からの推測(2011年頃)で、確認していません。生年も資料にないため、年齢の表示は概算です。", "src": S(P, 0)},
                "2012": {"h": "子ども、チンパンジー、オマキザル", "t": "Science に論文を出す。3段階のパズル箱で、30時間後、チンパンジーは33頭のうち1頭だけが第3段階に到達し、オマキザルは53時間後でも0頭だった。子どもは約2時間半で、8つの集団のうち5つで少なくとも2人が第3段階に到達した。子どもは互いに23回、パズル箱について教えていた(『そのボタンを押して』など)。エモリー大学のVictoria Hornerは、チンパンジーに累積的文化がないことを意味するわけではない、とコメントした。", "warn": "実験の数字は報道(National Geographicなど)によります。子どもは3〜4歳でした。3〜4歳の子どもと他の種とでは、動機づけや実験者との関係が大きく違いえて、成績の差がどこまで能力の差かは解釈の余地があります。", "src": S(P, 1, 2, 3, 4, 5)},
                "2014": {"h": "総説と、講演", "t": "『ヒトの累積的文化:比較の視点』を、Biological Reviewsに出す。人間の累積的文化は、文化的な知識の高忠実度の伝達と有益な改変を組み合わせて『技術の複雑さのラチェット』を生む、と整理した。この年の10月、スターリング大学で、霊長類の累積パズルの成績の比較を紹介する講演をした。このあとの所属は、資料では確認できていない。", "warn": "2014年10月より後の所属・現在の職は確認できていません。総説の掲載の年は、資料によって2013年(連絡先がGmail)と2014年の記載があります。", "src": S(P, 7, 8, 9)},
@@ -745,250 +747,284 @@ GAME[P] = {"born": 1985, "bornEst": True, "bornNote": "生年は資料にない�
 
 # --- Christine Caldwell(系譜図のみ) ---
 P = "caldwell"
+SOURCES.update({
+    "cald_stir": {"t": "Stirling 大学 Research Hub: Professor Christine Anna Caldwell(本人のプロフィール)", "u": "https://www.stir.ac.uk/research/hub/person/256092"},
+    "cald_p04": {"t": "Caldwell & Whiten (2004) Animal Cognition 7: 77-85 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/15069606"},
+    "cald_p08": {"t": "Caldwell & Millen (2008) Phil Trans R Soc B 363: 3529-3539 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/18799419"},
+    "cald_p09": {"t": "Caldwell & Millen (2009) Psychological Science 20: 1478-1483 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/19891752"},
+    "cald_p10": {"t": "Caldwell & Millen (2010) Learning & Behavior 38: 310-318 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/20628168"},
+    "cald_p12": {"t": "Caldwell & Smith (2012) PLoS ONE 7: e43807 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/22928039"},
+    "cald_p16": {"t": "Caldwell, Atkinson & Renner (2016) Current Directions in Psychological Science 25: 191-195 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/27397972"},
+})
+CS, C04, C08, C09, C10, C12, C16 = ["cald_stir"], ["cald_p04"], ["cald_p08"], ["cald_p09"], ["cald_p10"], ["cald_p12"], ["cald_p16"]
 PERSONS.append({"id": P, "name": "Christine Caldwell", "short": "Caldwell", "color": "#00796b", "group": "セント・アンドリューズ系",
-                "bio": "セント・アンドリューズ大学で心理学の博士(2003)。累積的文化の実験室モデル(Caldwell & Millen)。エクセター大学を経て、2015年からスターリング大学の教授。指導教員は履歴書に記載がなく未確認。Whitenとのマーモセット論文(2003)から、指導関係は推測の段階。",
-                "bioSrc": L})
+                "bio": "社会学習と文化進化の心理学者。エディンバラ大学で心理学の学士、マンチェスター大学で認知科学の修士、セント・アンドリューズ大学で博士(霊長類の社会学習)。2004年からスターリング大学で、累積的文化の実験室モデル(Caldwell & Millen)などを研究する。",
+                "bioSrc": CS})
 STAYS += [
-    stay(P, "St Andrews", "standrews", 2003.0, 2004.0, "セント・アンドリューズ大学で心理学の博士号(2003)。", L, "確認", "博士号の年(2003)だけが確認できる。入学の年は資料にない。"),
-    stay(P, "Exeter", "exeter", 2004.0, 2015.0, "エクセター大学(系譜図の『Exeter → Stirling 教授』の順序から)。", L, "未確認", "エクセターにいた年は資料にない。博士(2003)とスターリングの教授(2015)のあいだに置いた仮置き。"),
-    stay(P, "Stirling", "stirling", 2015.0, NOW, "2015年からスターリング大学の教授。", L, "確認"),
+    stay(P, "Stirling", "stirling", 2004.0, NOW, "スターリング大学の心理学で研究する(2004年から)。のち同大学の教授、名誉教授。", CS, "確認", "月は不明。博士号を取った年は、本人のページにない(セント・アンドリューズで取得とだけある)。"),
 ]
-LIFE += [
-    life(P, 2008, "2008年", "Millenと、累積的文化の実験室モデルの論文(Caldwell & Millen)を出す。世代交代する参加者(ミクロ社会)が、紙飛行機やスパゲッティの塔を作る実験。", L, "確認", "系譜図は2008年とする。別の資料の記憶では2009年とされ、年に食い違いがある。"),
-]
-GAME[P] = {"born": 1975, "bornEst": True, "bornNote": "生年は資料にない。博士号(2003)を取る年齢からの概算", "start": 2003, "end": 2015,
-           "jp": {"St Andrews": "セント・アンドリューズ(英・スコットランド)", "Exeter": "エクセター(英)", "Stirling": "スターリング(英・スコットランド)"},
-           "branches": [{"year": 2004, "q": "博士号を取った。研究室の外で、霊長類の社会学習の論文も出した。次は?", "opts": [{"id": "stay", "t": "セント・アンドリューズに残る"}, {"id": "exeter", "t": "ほかの大学に移る(のちにエクセター)"}], "actual": "exeter",
-                         "real": "系譜図は『Exeter → Stirling 教授』の順序を記す。エクセターに移った年は資料にない。", "src": L, "c": "未確認", "note": "『エクセター』を選んだ年は資料にない。選択肢は演出。"}],
+GAME[P] = {"born": 1975, "bornEst": True, "bornNote": "生年は資料にない。学位の順序からの概算", "start": 2004, "end": 2016,
+           "jp": {"Stirling": "スターリング(英・スコットランド)"},
+           "branches": [{"year": 2004, "q": "セント・アンドリューズで、霊長類の社会学習の博士研究をしてきた。次は?", "opts": [{"id": "stay", "t": "セント・アンドリューズにとどまる"}, {"id": "stirling", "t": "スターリング大学に移る"}], "actual": "stirling",
+                         "real": "2004年から、スターリング大学で働いている(本人のページ)。", "src": CS, "c": "確認", "note": "『とどまる』は演出の選択肢。"}],
            "stories": {
-               "2003": {"h": "セント・アンドリューズで博士号", "t": "セント・アンドリューズ大学で、心理学の博士号を取る。同じ年に、Whitenとのマーモセットの社会学習の論文もある。Whitenが指導教員だったという記録はなく、Caldwellの履歴書にも指導教員の名前はない(指導関係は推測の段階)。", "warn": "生年は資料にありません。年齢の表示は、博士号(2003)を取る年齢からの概算です。", "src": L},
-               "2004": {"h": "エクセターへ(年は不明)", "t": "のちに、エクセター大学で研究する。", "warn": "エクセターにいた年は資料にありません。2004年は、博士(2003)の後の仮置きです。", "src": L},
-               "2008": {"h": "ミクロ社会で、累積的文化を", "t": "Millenと、累積的文化の実験室モデルを論文にする。参加者が世代交代するミクロ社会で、紙飛行機やスパゲッティの塔を作らせる実験。", "warn": "系譜図は2008年とするが、別の資料の記憶では2009年とされ、年に食い違いがあります。", "src": L},
-               "2015": {"h": "スターリング大学の教授に", "t": "スターリング大学の教授になる。", "src": L},
+               "2004": {"h": "スターリング大学へ", "t": "エディンバラ大学で心理学の学士、マンチェスター大学で認知科学の修士、セント・アンドリューズ大学で霊長類の社会学習の研究で博士を取った(本人のページ)。2004年からスターリング大学で研究する。この年には、Whiten と、コモンマーモセットが人工の果実を開ける課題を見て学ぶかを調べた論文を Animal Cognition に出した(所属欄はセント・アンドリューズ大学)。",
+                        "warn": "博士号を取った年や指導教員は、本人のページにありません。論文の所属欄が示すのは、論文を書いた時点の所属です。", "src": CS + C04},
+               "2008": {"h": "累積的文化を、実験室で", "t": "Ailsa Millen と、『Studying cumulative cultural evolution in the laboratory』を Phil Trans B に出す(所属欄はスターリング大学の心理学部)。累積的文化進化を実験で調べる動機と、それまでの実験の結果をまとめた総説。実験では、適応的な複雑さを持つ行動も、環境に合わない行動も、累積的に生まれうることを示した、とある。",
+                        "warn": "内容は論文の抄録の要約です。", "src": C08},
+               "2009": {"h": "ミクロ社会で、紙飛行機", "t": "Millen と、Psychological Science に『Social learning mechanisms and cumulative cultural evolution. Is imitation necessary?』を出す。700人を70の小さな社会に分けて紙飛行機を作らせ、模倣、結果の再現(エミュレーション)、教示のどれかがあれば、それぞれ単独で累積的な学習が起きた、という実験。",
+                        "warn": "内容は論文の抄録の要約です。", "src": C09},
+               "2010": {"h": "ミクロ集団の大きさ", "t": "Millen と、Learning & Behavior に、『Human cumulative culture in the laboratory: Effects of (micro) population size』を出す。実験者が手本を示さない集団で、学習者の世代をまたいで伝わる様子を追い、集団の大きさの効果も調べた。",
+                        "warn": "内容は論文の抄録の要約です。", "src": C10},
+               "2012": {"h": "実験の集団で、記号が約束事になる", "t": "Kenny Smith と、PLoS ONE に、実験のミクロ社会で任意の伝達用の記号が文化的に進化し、保たれていく様子を報告する。メンバーが入れ替わる集団で、図形の記号は急速に記号らしくなり、連鎖ごとに違う意味を持つようになった。",
+                        "warn": "内容は論文の抄録の要約です。", "src": C12},
+               "2016": {"h": "累積的文化進化の実験", "t": "Atkinson、Renner と、『Experimental approaches to studying cumulative cultural evolution』を出す(Current Directions in Psychological Science)。累積的文化の実験で、どの学習のしくみが関わるか、集団の構造などがどう影響するか、という問いごとに、研究を整理した。",
+                        "warn": "内容は論文の抄録の要約です。", "src": C16},
            }}
 
-# --- Robert D. Hawkins(系譜図 + Goodman のタブ) ---
 P = "hawkins"
+SOURCES.update({
+    "hawk_stan": {"t": "Stanford Profiles: Robert Hawkins(Assistant Professor of Linguistics; 学歴 BS Indiana 2014、PhD Stanford 2019)", "u": "https://profiles.stanford.edu/robert-hawkins"},
+    "hawk_p15": {"t": "Hawkins (2015) Behavior Research Methods 47: 966-976 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/25271089"},
+    "hawk_p16": {"t": "Hawkins, Houpt, Eidels & Townsend (2016) Vision Research — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/25986994"},
+    "hawk_p19": {"t": "Hawkins, Goodman & Goldstone (2019) Trends in Cognitive Sciences 23: 158-169 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/30522867"},
+})
+HS, H15, H16, H19, GC = ["hawk_stan"], ["hawk_p15"], ["hawk_p16"], ["hawk_p19"], S("goodman", 0, 1)
 PERSONS.append({"id": P, "name": "Robert D. Hawkins", "short": "Hawkins", "color": "#283593", "group": "意思決定・計算系",
-                "bio": "インディアナ大学で認知科学・数学の学士(2014)、Stanfordで心理学の博士(2019)。Noah Goodmanのもと(2014–19)。言語使用と慣習の形成をベイズ的に扱う計算認知科学者。その後Princeton、Wisconsin、Stanfordと移る(年は資料により食い違い)。",
-                "bioSrc": S("goodman", 0, 1) + L})
+                "bio": "インディアナ大学で認知科学・数学の学士(2014)、Stanfordで心理学の博士(2019)。Noah Goodmanの研究室で、慣習(コンベンション)の形成を、実験と計算モデルで研究する。のちStanfordの言語学の助教授で、SoIL Labを率いる。",
+                "bioSrc": HS})
 STAYS += [
-    stay(P, "Bloomington IN", "bloomington", 2010.0, 2014.5, "インディアナ大学で、認知科学・数学の学士(2014)。", L, "推測", "学位の年(2014)だけが資料にある。入学の年は推測。"),
-    stay(P, "Stanford", "stanford", 2014.5, 2020.0, "Stanfordの博士課程(心理学)。2014〜2019年に、Noah Goodmanの研究室。博士号は2019年。", S("goodman", 0, 1) + L, "確認", "博士号のあとのPrinceton、Wisconsin、Stanfordの年は、資料により食い違い、確認できていない。"),
+    stay(P, "Bloomington IN", "bloomington", 2014.0, 2014.5, "インディアナ大学で、認知科学・数学の学士(2014)。同大学の認知科学プログラムの所属で、ウェブ上でのリアルタイム多人数実験の方法の論文を書く。", HS + H15, "推測", "学位の年(2014)だけが資料にある。入学の年と、学部生としての年数は資料にない。"),
+    stay(P, "Stanford", "stanford", 2014.5, NOW, "Stanfordの心理学の博士課程(博士号2019)。のちStanfordの言語学の助教授。", HS + GC, "確認", "博士号のあと助教授になるまでの所属は、一次資料で読めていないので載せていない。"),
 ]
-LIFE += [
-    life(P, 2016, "2016年", "CogSci 2016のシンポジウム『The Emergence of Conventions(慣習の創発)』に、Kenny Smith、Griffiths、Goodmanらと参加する。", L, "確認", "シンポジウムの発表者の詳細は、系譜図の記述のみ。"),
-]
-EVENTS += [
-    event("e2016hawkins_cogsci", 2016, "2016年", "Stanford", "stanford", ["hawkins", "smith", "goodman"], "シンポジウム", "CogSci 2016 シンポジウム『The Emergence of Conventions』",
-          "Hawkins、Goodman、Griffiths、Kenny Smith(とOlga Fehér)が参加した、慣習の創発についてのシンポジウム。", L, "確認", "系譜図の記述にもとづく。開催地は資料にないため、Hawkinsの所属(Stanford)の位置に置いた。"),
-]
-GAME[P] = {"born": 1992, "bornEst": True, "bornNote": "生年は資料にない。学士号(2014)を取る年齢からの概算", "start": 2010, "end": 2019,
+GAME[P] = {"born": 1992, "bornEst": True, "bornNote": "生年は資料にない。学士号(2014)を取る年齢からの概算", "start": 2014, "end": 2019,
            "jp": {"Bloomington": "ブルーミントン(米・インディアナ州)", "Stanford": "スタンフォード(米・カリフォルニア州)"},
-           "branches": [{"year": 2014, "q": "インディアナ大学で認知科学と数学の学士号を取った。次は?", "opts": [{"id": "other", "t": "ほかの大学院に進む"}, {"id": "stanford", "t": "Stanfordの心理学の博士課程で、Noah Goodmanの研究室に入る"}], "actual": "stanford",
-                         "real": "2014〜2019年、Stanfordで、Noah Goodmanのもとで研究した(Goodmanの履歴書の元学生欄)。博士号は2019年。", "src": S("goodman", 0, 1) + L, "c": "確認", "note": "『ほかの大学院』は演出の選択肢。指導教員がGoodmanだったことは共著からの推測と系譜図は書くが、Goodmanの履歴書の元学生欄に名前がある。"}],
+           "branches": [{"year": 2014, "q": "インディアナ大学で認知科学と数学の学士号を取った。次は?", "opts": [{"id": "other", "t": "ほかの大学院に進む"}, {"id": "stanford", "t": "Stanfordの心理学の博士課程に進む"}], "actual": "stanford",
+                         "real": "Stanfordの心理学の博士課程に進み、2019年に博士号を取った。Goodmanの研究室の元学生として、Goodmanの履歴書にも名前がある。", "src": HS + GC, "c": "確認", "note": "『ほかの大学院』は演出の選択肢。"}],
            "stories": {
-               "2010": {"h": "インディアナ大学で、認知科学と数学", "t": "インディアナ大学で、認知科学と数学を学ぶ。学士号は2014年。", "warn": "生年は資料にありません。年齢の表示は、学士号(2014)を取る年齢からの概算です。入学の年は推測です。", "src": L},
-               "2014": {"h": "Stanfordで、Goodmanの研究室に", "t": "Stanfordの心理学の博士課程に進み、Noah Goodmanの研究室で、言語使用と慣習の形成をベイズ的に扱う研究を始める(〜2019)。", "src": S("goodman", 0, 1) + L},
-               "2016": {"h": "慣習の創発", "t": "CogSci 2016のシンポジウム『The Emergence of Conventions』に、Griffiths、Goodman、Kenny Smithらと参加する。", "warn": "開催地は資料にありません。地図の位置はStanfordに仮置きです。", "src": L},
-               "2019": {"h": "博士号", "t": "Stanfordで、心理学の博士号を取る。のちにPrinceton、Wisconsin、Stanfordと移り、現在は言語学の助教授。", "warn": "博士号のあとの所属は、年が資料により食い違い、確定していません。系譜図は『Princeton → Wisconsin → Stanford』、Goodmanのタブは『現Wisconsin』と書きます。", "src": L + S("goodman", 0)},
+               "2014": {"h": "インディアナ大学を出て、Stanfordへ", "t": "インディアナ大学で、認知科学と数学の学士号を取り、Stanfordの心理学の博士課程に進む。Noah Goodmanの研究室の元学生として、Goodmanの履歴書にも名前が載る。", "warn": "入学の年や月は資料にありません。年齢の表示は概算です。", "src": HS + GC},
+               "2015": {"h": "ウェブ上で、多人数のリアルタイム実験", "t": "『Conducting real-time multiplayer experiments on the web』を Behavior Research Methods に出す。ウェブ技術を組み合わせて、多数の参加者がリアルタイムで互いに作用する行動実験を、ウェブ上で行う方法を示した。所属欄はインディアナ大学の認知科学プログラム。", "warn": "内容は論文の抄録の要約です。", "src": H15},
+               "2016": {"h": "2つの点は、ゲシュタルトをつくるか", "t": "Houpt、Eidels、Townsend と、『Can two dots form a Gestalt? Measuring emergent features with the capacity coefficient』を出す(Vision Research)。所属欄はインディアナ大学で、連絡先のメールは Stanford のもの。", "warn": "この論文の内容(結論)は、一次資料では読んでいないので書いていません。", "src": H16},
+               "2019": {"h": "博士号、そして『社会規範と慣習の創発』", "t": "Stanfordで、心理学の博士号を取る。この年、Goodman、Goldstone と、『The Emergence of Social Norms and Conventions』を Trends in Cognitive Sciences に出す。規範や慣習の内容と広がりに影響する要因を、対面の2人から集団・ネットワークまで、いくつかの水準で整理した総説。のち Stanford の言語学の助教授になる。",
+                        "warn": "博士号のあと助教授になるまでの所属は、一次資料で読めていないので、載せていません。", "src": HS + H19},
            }}
 
 # --- Amitai Shenhav(系譜図のみ) ---
 P = "shenhav"
+SOURCES.update({
+    "shen_p10": {"t": "Shenhav & Greene (2010) Neuron 67: 667-677 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/20797542"},
+    "shen_p13": {"t": "Shenhav, Botvinick & Cohen (2013) Neuron 79: 217-240 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/23889930"},
+    "shen_brn": {"t": "Brown University News(2016年9月6日): 新任教員の一覧(Amitai Shenhav は認知・言語・心理科学の助教)", "u": "https://www.brown.edu/index.php/news/2016-09-06/newfaculty"},
+    "shen_p17": {"t": "Shenhav, Musslick, Lieder, Kool, Griffiths & Cohen (2017) Annual Review of Neuroscience 40: 99-124 — Europe PMC(書誌・抄録・著者の所属欄)", "u": "https://europepmc.org/article/MED/28375769"},
+})
+SH10, SH13, SHB, SH17 = ["shen_p10"], ["shen_p13"], ["shen_brn"], ["shen_p17"]
 PERSONS.append({"id": P, "name": "Amitai Shenhav", "short": "Shenhav", "color": "#6a1b9a", "group": "意思決定・計算系",
-                "bio": "UCバークレーで学士(2005)、Harvardで心理学の博士(2012)、PrincetonのC.V. Starrポスドクを経て、2016年からBrown大学。努力(認知制御)の配分をめぐる意思決定の計算・神経メカニズム。FeldmanHallと、社会的な不確実性を減らす3つの過程の枠組み(2019)。博士の指導教員は未確認。",
-                "bioSrc": L})
+                "bio": "認知制御と意思決定の研究者。2010年の論文の所属はHarvard大学の心理学部、2013年の論文の所属はPrinceton大学、2016年にBrown大学の認知・言語・心理科学の助教になる。努力(認知制御)の配分をめぐる意思決定の、計算とニューラルのしくみを研究する。",
+                "bioSrc": SHB})
 STAYS += [
-    stay(P, "Berkeley", "berkeley", 2001.0, 2005.5, "UCバークレーで学士号(2005)。", L, "推測", "学位の年(2005)だけが資料にある。入学の年は推測。"),
-    stay(P, "Cambridge MA (Harvard)", "cambma", 2005.5, 2012.5, "Harvardで心理学の博士号(2012)。", L, "推測", "博士号の年(2012)だけが資料にある。入学の年は推測。"),
-    stay(P, "Princeton", "princeton", 2012.5, 2016.0, "PrincetonのC.V. Starr ポスドク。受入れ者はCohenとBotvinick(『Cohen & Botvinick』のノード)。", L, "推測", "ポスドクの始まりと終わりの年は資料にない。Brownが2016年からなので、2016年まで。"),
-    stay(P, "Providence", "providence", 2016.0, NOW, "2016年からBrown大学。", L, "確認"),
+    stay(P, "Cambridge MA (Harvard)", "cambma", 2010.0, 2013.0, "Harvard大学の心理学部(2010年の論文の所属欄)。道徳判断の脳の働きを、Joshua Greene と調べる。", SH10, "推測", "着任・卒業の年は資料にない。論文の所属欄から分かる範囲だけ。"),
+    stay(P, "Princeton", "princeton", 2013.0, 2016.0, "Princeton Neuroscience Institute と心理学部(2013年の論文の所属欄)。", SH13, "推測", "着任の年と、肩書き(ポスドクなど)は資料にない。2016年までは、Brown の着任から。"),
+    stay(P, "Providence", "providence", 2016.0, NOW, "Brown大学の認知・言語・心理科学の助教(2016年〜)。", SHB, "確認", "月は不明。"),
 ]
-LIFE += [
-    life(P, 2019, "2019年", "FeldmanHallと、社会的な不確実性を減らす3つの過程(自動的推論・制御的推論・社会学習)の枠組みを提案する。", L, "確認"),
-]
-GAME[P] = {"born": 1983, "bornEst": True, "bornNote": "生年は資料にない。学士号(2005)を取る年齢からの概算", "start": 2001, "end": 2019,
-           "jp": {"Berkeley": "バークレー(米・カリフォルニア州)", "Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)", "Princeton": "プリンストン(米・ニュージャージー州)", "Providence": "プロビデンス(米・ロードアイランド州)"},
-           "branches": [{"year": 2016, "q": "Princetonでのポスドクが終わる。次は?", "opts": [{"id": "stay", "t": "Princetonに残る"}, {"id": "brown", "t": "Brown大学で、自分の研究室を持つ"}], "actual": "brown",
-                         "real": "2016年から、Brown大学。努力(認知制御)の配分をめぐる意思決定の計算・神経メカニズムを研究している。", "src": L, "c": "確認", "note": "『残る』は演出の選択肢。"}],
+GAME[P] = {"born": 1983, "bornEst": True, "bornNote": "生年は資料にない。論文の年からの概算", "start": 2010, "end": 2017,
+           "jp": {"Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)", "Princeton": "プリンストン(米・ニュージャージー州)", "Providence": "プロビデンス(米・ロードアイランド州)"},
+           "branches": [{"year": 2016, "q": "Princetonでの研究が続いている。次は?", "opts": [{"id": "stay", "t": "Princetonに残る"}, {"id": "brown", "t": "Brown大学で、助教になる"}], "actual": "brown",
+                         "real": "2016年に、Brown大学の認知・言語・心理科学の助教になった。", "src": SHB, "c": "確認", "note": "『残る』は演出の選択肢。"}],
            "stories": {
-               "2001": {"h": "バークレーの学部生", "t": "UCバークレーで学ぶ。学士号は2005年。", "warn": "生年は資料にありません。年齢の表示は、学士号(2005)を取る年齢からの概算です。入学の年は推測です。", "src": L},
-               "2005": {"h": "学士号、そしてHarvardの大学院へ", "t": "UCバークレーで学士号を取り、Harvardの心理学の大学院に進む。", "warn": "入学の年は資料にありません。", "src": L},
-               "2012": {"h": "Harvardで博士号、Princetonへ", "t": "Harvardで心理学の博士号を取る。PrincetonのC.V. Starr ポスドクになる。ポスドクの受入れ者は、Jonathan CohenとMatthew Botvinick(認知制御の計算神経科学)。", "warn": "博士の指導教員は確認できていません。ポスドクの始まりの年は資料にありません。", "src": L},
-               "2016": {"h": "Brown大学へ", "t": "Brown大学に移る。努力(認知制御)の配分をめぐる意思決定の、計算・神経のメカニズムを研究する。", "src": L},
-               "2019": {"h": "社会的な不確実性を、どう減らすか", "t": "Brown大学のOriel FeldmanHall(Cambridgeで博士、Brownの准教授)と、社会的な不確実性を減らす3つの過程(自動的推論・制御的推論・社会学習)の枠組みを提案する。", "src": L},
+               "2010": {"h": "Harvardで、道徳判断と価値", "t": "Joshua Greene と、『Moral judgments recruit domain-general valuation mechanisms to integrate representations of probability and magnitude』を Neuron に出す(所属欄はHarvard大学の心理学部)。1人を犠牲にして多くを救う判断の道徳的な受け入れやすさを、fMRI で調べ、腹内側前頭前野と腹側線条体が、経済的な意思決定と同じように、『期待される道徳的な価値』に反応した。",
+                        "warn": "内容は論文の抄録の要約です。年齢の表示は概算です。", "src": SH10},
+               "2013": {"h": "Princetonで、『制御の期待価値』", "t": "Matthew Botvinick、Jonathan Cohen と、『The expected value of control』を Neuron に出す(所属は Princeton Neuroscience Institute)。背側前部帯状皮質の多様な働きを、制御をどれだけ配分するかの『期待価値』の評価という、ひとつの働きで説明する理論。",
+                        "warn": "内容は論文の抄録の要約です。", "src": SH13},
+               "2016": {"h": "Brown大学の助教に", "t": "Brown大学の認知・言語・心理科学の助教になる(2016年9月の新任教員の紹介)。",
+                        "warn": "着任の月や、それまでの肩書きは、資料にありません。", "src": SHB},
+               "2017": {"h": "『精神的な努力』の総説", "t": "Musslick、Lieder、Kool、Griffiths、Cohen と、『Toward a Rational and Mechanistic Account of Mental Effort』を Annual Review of Neuroscience に出す(所属欄はBrown大学)。精神的な努力が嫌なものに感じられ、制御に限りがある理由を、計算モデルと実験で整理した総説。",
+                        "warn": "内容は論文の抄録の要約です。", "src": SH17},
            }}
 
-# --- 日本の数理生物学・文化進化(系譜図のみ) ---
-# 小林豊
 P = "kobayashi"
+SOURCES.update({
+    "kob_rm": {"t": "researchmap: 小林 豊(受賞: 日本数理生物学会研究奨励賞 2011年、Marcus Feldman Prize 2019年12月〈Theoretical Population Biology 誌〉)", "u": "https://researchmap.jp/yutaka_kobayashi"},
+    "kob_kk": {"t": "KAKEN 研究者情報: 小林 豊(高知工科大学 准教授 2014〜2022年度、教授 2021年度〜)", "u": "https://nrid.nii.ac.jp/ja/nrid/1000070517169"},
+    "kob_p12": {"t": "Kobayashi & Wakano (2012) Evolution 66: 1624-1635 — Europe PMC(書誌・著者の所属欄: 東京大学 生物科学)", "u": "https://europepmc.org/article/MED/22519795"},
+    "kob_p15": {"t": "Kobayashi, Wakano & Ohtsuki (2015) 'A paradox of cumulative culture' J. Theor. Biol. 379: 79-88 — Europe PMC(書誌・著者の所属欄: 高知工科大学)", "u": "https://europepmc.org/article/MED/25979371"},
+    "kob_p16": {"t": "Kobayashi, Ohtsuki & Wakano (2016) 'Population size vs. social connectedness' Theor. Popul. Biol. 111: 87-95 — Europe PMC", "u": "https://europepmc.org/article/MED/27402203"},
+})
+KR, KK, K12, K15, K16 = ["kob_rm"], ["kob_kk"], ["kob_p12"], ["kob_p15"], ["kob_p16"]
 PERSONS.append({"id": P, "name": "小林豊 (Yutaka Kobayashi)", "short": "小林豊", "color": "#2e7d32", "group": "日本・数理生物系",
-                "bio": "1976年生まれ。数理生物学から文化進化へ。京都大学で博士(2004)、東京大学特任研究員(2010–13)、明治大学(2013–14)、のち高知工科大学。技術の累積的文化進化と人口規模・社会的つながり、累積的文化の『パラドックス』、文化形質の系譜。博士の指導教員は未確認。",
-                "bioSrc": L})
+                "bio": "数理生物学から文化進化へ。2012年の論文の所属は東京大学の生物科学。2014年度から高知工科大学(准教授、2021年度から教授)。累積的文化進化と、人口規模・社会的つながりの関係を数理モデルで扱う。2011年に日本数理生物学会研究奨励賞、2019年12月に Marcus Feldman Prize(Theoretical Population Biology 誌)。生年・博士号などの経歴は、一次資料では確認できていない。",
+                "bioSrc": KR + KK})
 STAYS += [
-    stay(P, "日本(居住地は未確認)", "japan", 1976.0, 2004.0, "1976年生まれ。", L, "未確認", "生まれた場所と、幼少期〜学生時代の居住地は資料にない。地図の位置は日本の中央に仮置き。"),
-    stay(P, "Kyoto", "kyoto", 2004.0, 2010.0, "京都大学で博士号(2004)。", L, "未確認", "博士号の年(2004)だけが確認できる。2004年〜2010年の所属は資料にない。京都に置いたのは、博士号の大学としての仮置き。"),
-    stay(P, "Tokyo", "tokyo", 2010.0, 2013.0, "東京大学の特任研究員(2010〜13)。青木健一の『交替劇』理論班の時期と一致するが、班との関係は推測。", L, "確認"),
-    stay(P, "Tokyo (Meiji)", "tokyo", 2013.0, 2014.5, "明治大学(2013〜14)。", L, "確認", "終わりの月は資料にない。"),
-    stay(P, "Kochi", "kochi", 2014.5, NOW, "のち、高知工科大学。", L, "未確認", "移った年は資料にない(明治大学の後として置いた)。"),
+    stay(P, "Tokyo", "tokyo", 2012.0, 2014.0, "東京大学 生物科学(2012年の論文の所属欄)。", K12, "推測", "所属年は論文の所属欄だけから置いた。着任・離任の年は資料にない。"),
+    stay(P, "Kochi", "kochi", 2014.0, NOW, "高知工科大学の准教授(2014年度〜)、のち教授(2021年度〜)。", KK, "確認", "KAKENの所属履歴は年度単位。月は不明。"),
 ]
 LIFE += [
-    life(P, 2012, "2012年", "青木健一と、Kobayashi & Aoki (2012) を共著する。", L, "確認", "論文の題は系譜図に書かれていない。"),
-    life(P, 2020, "2020年", "Wakanoと、Feldman Prize(2020)を受ける。", L, "確認", "賞の内容は系譜図の記述のみ。"),
+    life(P, 2019, "2019年", "Marcus Feldman Prize(Theoretical Population Biology 誌)を受ける(researchmapの受賞欄に2019年12月)。", KR, "確認", "賞の選考理由は資料にない。"),
 ]
-GAME[P] = {"born": 1976, "start": 1976, "end": 2020,
-           "jp": {"日本": "日本(居住地は未確認)", "Kyoto": "京都", "Tokyo": "東京", "Kochi": "高知"},
-           "branches": [{"year": 2013, "q": "東京大学の特任研究員が終わる。次は?", "opts": [{"id": "stay", "t": "東京大学に残る"}, {"id": "meiji", "t": "明治大学に移る"}], "actual": "meiji",
-                         "real": "2013〜2014年、明治大学。その後、高知工科大学に移った。", "src": L, "c": "確認", "note": "『残る』は演出の選択肢。『明治大学』に移った理由は資料にない。"}],
+GAME[P] = {"born": 1983, "bornEst": True, "bornNote": "生年は一次資料で確認できていない。論文の年からの概算", "start": 2012, "end": 2019,
+           "jp": {"Tokyo": "東京", "Kochi": "高知"},
+           "branches": [],
            "stories": {
-               "1976": {"h": "1976年生まれ", "t": "1976年に生まれる。のちに、数理生物学から文化進化の研究に入る。", "warn": "生まれた場所は資料にありません。", "src": L},
-               "2004": {"h": "京都大学で博士号", "t": "京都大学で、博士号を取る。", "warn": "博士の指導教員は、確認できていません。2004年から2010年のあいだの所属は、資料にありません。", "src": L},
-               "2010": {"h": "東京大学の特任研究員に", "t": "東京大学の特任研究員になる(〜2013)。この時期は、青木健一の『交替劇』理論班の時期と一致する(推測)。", "src": L},
-               "2012": {"h": "青木健一と共著", "t": "青木健一と、Kobayashi & Aoki (2012) を共著する。技術の累積的文化進化と、人口規模・社会的つながりの関係を扱ってきた。", "warn": "論文の題は系譜図に書かれていません。", "src": L},
-               "2013": {"h": "明治大学へ", "t": "明治大学に移る(〜2014)。のちに、高知工科大学へ。", "src": L},
-               "2014": {"h": "高知工科大学へ(年は不明)", "t": "のちに、高知工科大学に移る。", "warn": "移った年は資料にありません。2014年は仮置きです。", "src": L},
-               "2015": {"h": "若野・大槻と、累積的文化", "t": "若野友一郎、大槻久と、Kobayashi, Wakano & Ohtsukiの論文(2015、2018、2019)を出していく。累積的文化の『パラドックス』や文化形質の系譜を扱う。", "warn": "各年の論文の題は系譜図に書かれていません。", "src": L},
-               "2020": {"h": "Feldman Prize", "t": "若野友一郎とともに、Feldman Prize(2020)を受ける。", "src": L},
+               "2012": {"h": "社会学習と個人学習の進化", "t": "若野友一郎と、『Evolution of social versus individual learning in an infinite island model』(Evolution 66)を出す。著者の所属は東京大学 生物科学。社会学習と個人学習のどちらが進化するかを、島モデルで調べる。", "warn": "所属は論文の所属欄から。東京にいた年の範囲は、資料にありません。", "src": K12},
+               "2014": {"h": "高知工科大学の准教授に", "t": "高知工科大学の准教授になる(KAKENの所属履歴では、2014年度は『マネジメント学部』、2016年度以降は『経済・マネジメント学群』)。", "warn": "KAKENは年度単位の記録です。月は不明です。", "src": KK},
+               "2015": {"h": "累積的文化の『パラドックス』", "t": "若野友一郎、大槻久と、『A paradox of cumulative culture』を Journal of Theoretical Biology に出す。著者の所属は高知工科大学。", "warn": "内容は論文の題と所属欄の範囲で書いています。", "src": K15},
+               "2016": {"h": "人口規模と社会的つながり", "t": "大槻久、若野友一郎と、『Population size vs. social connectedness — A gene-culture coevolutionary approach to cumulative cultural evolution』を Theoretical Population Biology に出す。累積的文化進化で、人口の大きさと、人どうしのつながりの強さの役割を、遺伝子と文化の共進化モデルで比べる。", "warn": "内容は論文の題の範囲で書いています。", "src": K16 + KK},
+               "2019": {"h": "Marcus Feldman Prize", "t": "Theoretical Population Biology 誌の Marcus Feldman Prize を受ける(researchmapの受賞欄は2019年12月)。2011年には日本数理生物学会の研究奨励賞も受けている。", "warn": "受賞の対象となった論文は、資料にありません。", "src": KR},
+               "2021": {"h": "教授に", "t": "高知工科大学の教授になる(KAKENの所属履歴は2021年度から)。", "warn": "KAKENは年度単位の記録です。", "src": KK},
            }}
 
 # 若野友一郎
 P = "wakano"
+SOURCES.update({
+    "wak_kk": {"t": "KAKEN 研究者情報: 若野 友一郎(東京大学 研究拠点形成特任研究員 2005年度 → 明治大学 准教授 2008年度〜、教授 2017年度〜)", "u": "https://nrid.nii.ac.jp/ja/nrid/1000010376551"},
+    "wak_p03": {"t": "Wakano, Maenosono, Komoto, Eiha & Yamaguchi (2003) Phys. Rev. Lett. 90: 258102 — Europe PMC(書誌・著者の所属欄: 東京大学)", "u": "https://europepmc.org/article/MED/12857171"},
+    "wak_p04": {"t": "Wakano, Aoki & Feldman (2004) 'Evolution of social learning: a mathematical analysis' Theor. Popul. Biol. 66: 249-258 — Europe PMC", "u": "https://europepmc.org/article/MED/15465125"},
+    "wak_p07": {"t": "Wakano & Aoki (2007) 'Do social learning and conformist bias coevolve? Henrich and Boyd revisited' Theor. Popul. Biol. 72: 504-512 — Europe PMC", "u": "https://europepmc.org/article/MED/17561216"},
+    "wak_p09": {"t": "Wakano, Nowak & Hauert (2009) 'Spatial dynamics of ecological public goods' PNAS 106: 7910-7914 — Europe PMC(著者の所属欄: 明治大学 先端数理科学インスティテュート)", "u": "https://europepmc.org/article/MED/19416839"},
+    "wak_p15": {"t": "Kobayashi, Wakano & Ohtsuki (2015) 'A paradox of cumulative culture' J. Theor. Biol. 379: 79-88 — Europe PMC(著者の所属欄: 明治大学)", "u": "https://europepmc.org/article/MED/25979371"},
+})
+WK, W03, W04, W07, W09, W15 = ["wak_kk"], ["wak_p03"], ["wak_p04"], ["wak_p07"], ["wak_p09"], ["wak_p15"]
 PERSONS.append({"id": P, "name": "若野友一郎 (Joe Yuichiro Wakano)", "short": "若野", "color": "#00695c", "group": "日本・数理生物系",
-                "bio": "進化ゲーム理論・社会学習の進化・文化進化・パターン形成。京都大学で博士(2001、主指導 山村則男)。東京大学生物科学のCOE研究員・学振PD(青木研と推測)を経て、明治大学教授。Aoki・Feldmanと社会学習の進化(2004)、Henrichと同調・利得バイアス(2012)、Nowak・Hauertと生態学的公共財(PNAS 2009)。パレオアジアB02代表。",
-                "bioSrc": L})
+                "bio": "進化ゲーム理論・社会学習の進化・文化進化・パターン形成。2003〜07年の論文の所属は東京大学。KAKENでは2005年度に東京大学の研究拠点形成特任研究員、2008年度から明治大学(准教授、2017年度から教授)。青木健一・Feldmanと社会学習の進化(2004)、Nowak・Hauertと生態学的公共財(PNAS 2009)、小林豊・大槻久と累積的文化のパラドックス(2015)。博士号などの経歴は一次資料では確認できていない。",
+                "bioSrc": WK})
 STAYS += [
-    stay(P, "Kyoto", "kyoto", 1998.0, 2001.5, "京都大学の大学院。博士号(2001)。主指導教官は山村則男(本人の履歴ページ)。", L, "推測", "博士号の年(2001)だけが確認できる。入学の年は推測。"),
-    stay(P, "Tokyo", "tokyo", 2001.5, 2010.0, "東京大学 生物科学で、COE研究員・学振PD(青木研と推測)。", L, "未確認", "東大にいた年は資料にない(『Wakano, Aoki & Feldman (2004)』などの共著からの推測)。明治大学の教授になる前までとして置いた。"),
-    stay(P, "Tokyo (Meiji)", "tokyo", 2010.0, NOW, "明治大学の教授。", L, "未確認", "明治大学に移った年は資料にない。2010年は仮置き。"),
-    stay(P, "Cambridge MA (Harvard)", "cambma", 2006.3, 2006.6, "Nowakの研究室(Harvard PED)を訪問(2006)。", L, "推測", "訪問の年(2006、2007)だけが資料にある。月は推測。", visit=True),
-    stay(P, "Cambridge MA (Harvard)", "cambma", 2007.3, 2007.6, "Nowakの研究室(Harvard PED)を、ふたたび訪問(2007)。", L, "推測", "月は推測。", visit=True),
+    stay(P, "Tokyo", "tokyo", 2003.0, 2008.0, "東京大学(2003〜07年の論文の所属欄。KAKENでは2005年度に研究拠点形成特任研究員)。", W03 + WK, "推測", "所属の年は論文とKAKENの年度から。着任・離任の月は資料にない。"),
+    stay(P, "Tokyo (Meiji)", "tokyo", 2008.0, NOW, "明治大学(2008年度に准教授、2017年度から教授)。2009〜11年の論文の所属欄は川崎市多摩区(明治大学 先端数理科学インスティテュート)、のちに中野キャンパス。", WK + W09, "確認", "KAKENは年度単位の記録。月は不明。キャンパスの場所は、東京の位置にまとめて置いた。"),
 ]
 LIFE += [
-    life(P, 2004, "2004年", "Aoki、Feldmanと、社会学習の進化の論文(Wakano, Aoki & Feldman 2004)を出す。", L, "確認"),
-    life(P, 2007, "2007年", "Henrich & Boydの論文の再検討を、論文にする。", L, "確認", "論文の題は系譜図に書かれていない。"),
-    life(P, 2009, "2009年", "Nowak、Hauertと、生態学的公共財の論文(PNAS 2009)を出す。", L, "確認"),
-    life(P, 2012, "2012年", "Nakahashi、Henrichと、同調・利得バイアスの論文(Human Nature、Nakahashi, Wakano & Henrich 2012)を出す。", L, "確認"),
+    life(P, 2009, "2009年", "Nowak、Hauertと、生態学的公共財の空間的な動態の論文(PNAS)を出す。", W09, "確認"),
 ]
-GAME[P] = {"born": 1973, "bornEst": True, "bornNote": "生年は資料にない。博士号(2001)を取る年齢からの概算", "start": 1998, "end": 2020,
-           "jp": {"Kyoto": "京都", "Tokyo": "東京", "Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)"},
-           "branches": [{"year": 2001, "q": "京都大学で博士号を取った。次は?", "opts": [{"id": "kyoto", "t": "京都に残る"}, {"id": "tokyo", "t": "東京大学の生物科学で、COE研究員・学振PDになる"}], "actual": "tokyo",
-                         "real": "東京大学 生物科学で、COE研究員・学振PD(青木研と推測)。Wakano, Aoki & Feldman (2004) などの共著が続く。", "src": L, "c": "未確認", "note": "『京都に残る』は演出の選択肢。東大にいた年は資料にない。"}],
+GAME[P] = {"born": 1975, "bornEst": True, "bornNote": "生年は資料にない。論文の年からの概算", "start": 2003, "end": 2017,
+           "jp": {"Tokyo": "東京", "Tokyo (Meiji)": "東京(明治大学)"},
+           "branches": [],
            "stories": {
-               "1998": {"h": "京都大学の大学院へ", "t": "京都大学の大学院に進み、山村則男(数理生態学者、ゲーム理論を生態学に応用)のもとで、進化ゲーム理論を学ぶ。", "warn": "生年は資料にありません。年齢の表示は、博士号(2001)を取る年齢からの概算です。入学の年は推測です。", "src": L},
-               "2001": {"h": "博士号、そして東京へ", "t": "京都大学で博士号を取る。主指導は山村則男。東京大学の生物科学で、COE研究員・学振PDになる(青木研と推測)。", "warn": "東大にいた年と、青木健一の研究室だったことは、資料にありません(共著からの推測)。", "src": L},
-               "2004": {"h": "社会学習の進化", "t": "Aoki、Feldmanと、社会学習の進化の論文(Wakano, Aoki & Feldman)を出す。Aoki & Feldmanの共著は、1987年から2014年までたくさんある。", "src": L},
-               "2006": {"h": "ハーヴァードの、進化動力学プログラムへ", "t": "Martin NowakのHarvard PED(進化動力学プログラム)を訪問する(2006、2007)。大槻久も、2006〜08年にPEDの研究員・ポスドクだった。", "warn": "訪問の月は資料にありません。", "src": L},
-               "2007": {"h": "Henrich & Boydの、再検討", "t": "Henrich & Boydの論文を再検討する論文を出す。この年にも、PEDを訪れた。", "warn": "論文の題は、系譜図に書かれていません。", "src": L},
-               "2009": {"h": "生態学的公共財", "t": "Nowak、Hauertと、生態学的公共財の論文をPNASに出す。", "src": L},
-               "2010": {"h": "明治大学へ(年は不明)", "t": "のちに、明治大学の教授になる。", "warn": "移った年は資料にありません。2010年は仮置きです。", "src": L},
-               "2012": {"h": "Henrichと、同調と利得バイアス", "t": "Nakahashi、Henrichと、同調バイアスと利得バイアスの論文(Human Nature)を出す。", "src": L},
-               "2020": {"h": "Feldman Prize、パレオアジア", "t": "小林豊と、Feldman Prize(2020)を受ける。『交替劇』の研究プロジェクト(パレオアジア)のB02の代表も務める。", "warn": "パレオアジアB02代表の年は資料にありません。", "src": L},
+               "2003": {"h": "細菌コロニーのパターン形成", "t": "『Self-organized pattern formation of a bacteria colony modeled by a reaction diffusion system and nucleation theory』を Physical Review Letters に出す(前野ほかとの共著)。著者の所属は東京大学。", "warn": "所属は論文の所属欄から。博士号の年などは、資料にありません。", "src": W03},
+               "2004": {"h": "社会学習の進化", "t": "青木健一、Marcus Feldman と、『Evolution of social learning: a mathematical analysis』(Theoretical Population Biology)を出す。", "src": W04},
+               "2005": {"h": "東京大学の特任研究員に", "t": "KAKENの所属履歴で、2005年度は東京大学 大学院理学系研究科の研究拠点形成特任研究員。この年、性比と、雄の子育ての進化の論文も出す(所属は東京大学 生物科学)。", "warn": "KAKENは年度単位の記録です。", "src": WK},
+               "2007": {"h": "同調バイアスと社会学習", "t": "青木健一と、『Do social learning and conformist bias coevolve? Henrich and Boyd revisited』(Theoretical Population Biology)を出す。社会学習と同調バイアスが一緒に進化するかを、Henrich & Boyd のモデルを見直して調べる。", "warn": "内容は論文の題の範囲で書いています。", "src": W07},
+               "2008": {"h": "明治大学へ", "t": "明治大学の准教授になる(KAKENの所属履歴は2008年度から。当時は研究・知財戦略機構)。", "warn": "KAKENは年度単位の記録です。月は不明です。", "src": WK},
+               "2009": {"h": "生態学的公共財", "t": "Martin Nowak、Christoph Hauert と、『Spatial dynamics of ecological public goods』を PNAS に出す。著者の所属は明治大学 先端数理科学インスティテュート。", "src": W09},
+               "2015": {"h": "累積的文化の『パラドックス』", "t": "小林豊、大槻久と、『A paradox of cumulative culture』を出す。著者の所属は明治大学 先端数理科学インスティテュート。", "src": W15},
+               "2017": {"h": "教授に", "t": "明治大学の教授になる(KAKENの所属履歴は2017年度から)。", "warn": "KAKENは年度単位の記録です。", "src": WK},
            }}
 
 # 大槻久
 P = "ohtsuki"
+SOURCES.update({
+    "oht_kk": {"t": "KAKEN 研究者情報: 大槻 久(総合研究大学院大学 助教 2011年度〜、講師 2015年度〜、准教授 2018年度〜、教授 2026年度)", "u": "https://nrid.nii.ac.jp/ja/nrid/1000050517802"},
+    "oht_p04": {"t": "Ohtsuki (2004) 'Reactive strategies in indirect reciprocity' J. Theor. Biol. 227: 299-314 — Europe PMC(著者の所属欄: 九州大学 理学部 生物学科)", "u": "https://europepmc.org/article/MED/15019497"},
+    "oht_p06": {"t": "Ohtsuki, Hauert, Lieberman & Nowak (2006) 'A simple rule for the evolution of cooperation on graphs and social networks' Nature 441: 502-505 — Europe PMC(著者の所属欄: 九州大学)", "u": "https://europepmc.org/article/MED/16724065"},
+    "oht_p07": {"t": "Ohtsuki, Pacheco & Nowak (2007) 'Evolutionary graph theory: breaking the symmetry between interaction and replacement' J. Theor. Biol. 246: 681-694 — Europe PMC(著者の所属欄: Program for Evolutionary Dynamics, Harvard University)", "u": "https://europepmc.org/article/MED/17350049"},
+    "oht_p09": {"t": "Ohtsuki, Iwasa & Nowak (2009) 'Indirect reciprocity provides only a narrow margin of efficiency for costly punishment' Nature 457: 79-82 — Europe PMC(著者の所属欄: 東京工業大学)", "u": "https://europepmc.org/article/MED/19122640"},
+    "oht_p15": {"t": "Nakahashi & Ohtsuki (2015) 'When is emotional contagion adaptive?' J. Theor. Biol. 380: 480-488 — Europe PMC(著者の所属欄: 総合研究大学院大学)", "u": "https://europepmc.org/article/MED/26113192"},
+})
+OK_, O04, O06, O07, O09, O15 = ["oht_kk"], ["oht_p04"], ["oht_p06"], ["oht_p07"], ["oht_p09"], ["oht_p15"]
 PERSONS.append({"id": P, "name": "大槻久 (Hisashi Ohtsuki)", "short": "大槻久", "color": "#4527a0", "group": "日本・数理生物系",
-                "bio": "協力の進化の理論家。東京大学で学士・修士、九州大学で博士(2006、指導は巌佐庸)。Harvard PEDで研究員・ポスドク(2006–08)。東工大・中丸研で学振PD、JSTさきがけを経て、総合研究大学院大学の教授。間接互恵性のleading eight(2004)、ネットワーク上の協力のb/c > kルール(Nature 2006)。",
-                "bioSrc": L})
+                "bio": "協力の進化の理論家。2004〜06年の論文の所属は九州大学、2007年はHarvard大学のProgram for Evolutionary Dynamics、2009年は東京工業大学、2011年度から総合研究大学院大学(2026年度に教授)。ネットワーク上の協力の進化の『b/c > k』則(Nature 2006)、間接互恵性と罰(Nature 2009)。学位や指導教員などの経歴は、一次資料では確認できていない。",
+                "bioSrc": OK_})
 STAYS += [
-    stay(P, "Tokyo", "tokyo", 1998.0, 2002.0, "東京大学で学士・修士。", L, "未確認", "年は資料にない。九州大学の博士(2006)の前の仮置き。"),
-    stay(P, "Fukuoka", "fukuoka", 2002.0, 2006.5, "九州大学で博士号(2006)。指導教員は巌佐庸。", L, "推測", "博士号の年(2006)だけが確認できる。入学の年は推測。"),
-    stay(P, "Cambridge MA (Harvard)", "cambma", 2006.5, 2008.5, "Harvard PEDの研究員・ポスドク(2006〜08)。MartinNowakのもと。", L, "確認", "月は資料にない。"),
-    stay(P, "Tokyo", "tokyo", 2008.5, 2013.0, "東京工業大学・中丸研で学振PD。のちJSTさきがけ。", L, "未確認", "東工大・さきがけの年は資料にない。Harvardの後として置いた。"),
-    stay(P, "Hayama", "hayama", 2013.0, NOW, "総合研究大学院大学(葉山)の教授。", L, "未確認", "総研大に移った年は資料にない。2013年は仮置き。"),
+    stay(P, "Fukuoka", "fukuoka", 2004.0, 2007.0, "九州大学 理学部 生物学科(2004年の論文、2006年のNature論文の所属欄)。", O04 + O06, "推測", "所属の年は論文の所属欄から。着任・離任の年は資料にない。"),
+    stay(P, "Cambridge MA (Harvard)", "cambma", 2007.0, 2008.0, "Harvard大学 Program for Evolutionary Dynamics(2007年の論文の所属欄)。Martin Nowakの共著。", O07, "推測", "所属は論文の所属欄だけ。滞在の期間は資料にない。"),
+    stay(P, "Tokyo", "tokyo", 2009.0, 2011.0, "東京工業大学(2009年のNature論文の所属欄)。", O09, "推測", "所属は論文の所属欄だけ。期間は資料にない。"),
+    stay(P, "Hayama", "hayama", 2011.0, NOW, "総合研究大学院大学(葉山)。助教(2011年度〜)、講師(2015年度〜)、准教授(2018年度〜)、教授(2026年度)。", OK_, "確認", "KAKENは年度単位の記録。月は不明。"),
 ]
 LIFE += [
-    life(P, 2004, "2004年", "巌佐庸らと、間接互恵性の『leading eight』(8つの規範)の論文を出す。", L, "確認"),
-    life(P, 2006, "2006年", "Nature に、ネットワーク上の協力の進化を決める『b/c > k ルール』の論文を出す。", L, "確認"),
+    life(P, 2006, "2006年", "Nature に、ネットワーク上で協力が進化する条件(b/c > k)の論文を出す。", O06, "確認", "『b/c > k』の式は、論文の抄録にある内容に基づく。"),
 ]
-GAME[P] = {"born": 1979, "bornEst": True, "bornNote": "生年は資料にない。博士号(2006)を取る年齢からの概算", "start": 1998, "end": 2013,
-           "jp": {"Tokyo": "東京", "Fukuoka": "福岡", "Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)", "Hayama": "葉山(神奈川県)"},
-           "branches": [{"year": 2006, "q": "九州大学で博士号を取った。次は?", "opts": [{"id": "japan", "t": "日本の大学・研究所で働く"}, {"id": "harvard", "t": "HarvardのNowakのプログラム(PED)に、研究員・ポスドクとして行く"}], "actual": "harvard",
-                         "real": "2006〜2008年、Harvard PEDの研究員・ポスドク。若野友一郎も、同じ年にPEDを訪問している。", "src": L, "c": "確認", "note": "『日本で働く』は演出の選択肢。"}],
+GAME[P] = {"born": 1979, "bornEst": True, "bornNote": "生年は資料にない。論文の年からの概算", "start": 2004, "end": 2018,
+           "jp": {"Fukuoka": "福岡", "Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)", "Tokyo": "東京", "Hayama": "葉山(神奈川県)"},
+           "branches": [],
            "stories": {
-               "1998": {"h": "東京大学で、学士・修士", "t": "東京大学で、学士・修士を取る。博士は、九州大学で巌佐庸のもとで取った。", "warn": "生年は資料にありません。年齢の表示は、博士号(2006)を取る年齢からの概算です。東京大学にいた年は資料にありません。", "src": L},
-               "2002": {"h": "九州大学の大学院へ", "t": "九州大学の大学院に進み、巌佐庸(数理生物学者)の指導を受ける。", "warn": "入学の年は資料にありません。", "src": L},
-               "2004": {"h": "leading eight", "t": "巌佐庸らと、間接互恵性が成り立つ8つの規範(leading eight)の論文を出す。", "src": L},
-               "2006": {"h": "博士号、そしてHarvardへ", "t": "九州大学で博士号を取る。同じ年、Natureに、ネットワーク上の協力の進化を決める『b/c > k ルール』(利益/コストの比が平均の隣人数を超えれば協力が進化する)を発表する。Harvard PEDの研究員・ポスドクになる(〜2008)。", "warn": "『利益/コスト』の説明は、一般に知られるb/c > kの意味の補足で、系譜図に書かれた説明ではありません。", "src": L},
-               "2008": {"h": "東工大・中丸研へ", "t": "東京工業大学の中丸研で、学振PDになる。のちにJSTさきがけにも採択される。", "warn": "東工大・さきがけの年は資料にありません。", "src": L},
-               "2013": {"h": "総合研究大学院大学の教授に(年は不明)", "t": "のちに、総合研究大学院大学の教授になる。血縁淘汰、文化進化(累積的文化のパラドックス、文化のcoalescent)にも研究を広げる。若野友一郎、小林豊とは、累積的文化・文化形質の系譜の共著がある。", "warn": "移った年は資料にありません。2013年は仮置きです。", "src": L},
+               "2004": {"h": "間接互恵性の反応戦略", "t": "『Reactive strategies in indirect reciprocity』を Journal of Theoretical Biology に出す。著者の所属は九州大学 理学部 生物学科。", "warn": "所属は論文の所属欄から。学位などの経歴は、資料にありません。", "src": O04},
+               "2006": {"h": "ネットワーク上の協力の進化", "t": "Christoph Hauert、Erez Lieberman、Martin Nowak と、『A simple rule for the evolution of cooperation on graphs and social networks』を Nature に出す。協力が進化するかどうかを、利益と費用の比 b/c と、ネットワークの平均の隣人数 k の関係で表す。著者の所属は九州大学。", "warn": "内容は論文の題と抄録の範囲で書いています。", "src": O06},
+               "2007": {"h": "進化グラフ理論", "t": "Jorge Pacheco、Martin Nowak と、『Evolutionary graph theory: breaking the symmetry between interaction and replacement』を出す。著者の所属は Harvard大学の Program for Evolutionary Dynamics。", "warn": "Harvardに滞在した期間は、資料にありません。", "src": O07},
+               "2009": {"h": "間接互恵性と、罰", "t": "岩佐庸、Martin Nowak と、『Indirect reciprocity provides only a narrow margin of efficiency for costly punishment』を Nature に出す。著者の所属は東京工業大学。", "warn": "内容は論文の題の範囲で書いています。", "src": O09},
+               "2011": {"h": "総合研究大学院大学の助教に", "t": "総合研究大学院大学 先導科学研究科の助教になる(KAKENの所属履歴は2011年度から)。のち、講師(2015年度〜)、准教授(2018年度〜)。", "warn": "KAKENは年度単位の記録です。月は不明です。", "src": OK_},
+               "2015": {"h": "感情の伝染は、適応的か", "t": "中橋渉と、『When is emotional contagion adaptive?』を Journal of Theoretical Biology に出す。著者の所属は総合研究大学院大学。", "warn": "内容は論文の題の範囲で書いています。", "src": O15 + OK_},
            }}
 
 # 村瀬洋介
 P = "murase"
+SOURCES.update({
+    "mur_kk": {"t": "KAKEN 研究者情報: 村瀬 洋介(理化学研究所 計算科学研究センター 研究員 2018年度〜、上級研究員 2025年度、数理創造研究センター チームディレクター 2026年度)", "u": "https://nrid.nii.ac.jp/ja/nrid/1000030709770"},
+    "mur_p21": {"t": "Lee, Murase & Baek (2021) 'Local stability of cooperation in a continuous model of indirect reciprocity' Sci. Rep. 11: 14225 — Europe PMC(著者の所属欄: 理研 計算科学研究センター、神戸)", "u": "https://europepmc.org/article/MED/34244552"},
+    "mur_p23": {"t": "Murase & Hilbe (2023) 'Indirect reciprocity with stochastic and dual reputation updates' PLOS Comput. Biol. 19: e1011271 — Europe PMC", "u": "https://europepmc.org/article/MED/37471286"},
+    "mur_p24": {"t": "Murase & Hilbe (2024) 'Indirect reciprocity under opinion synchronization' PNAS 121: e2418364121 — Europe PMC", "u": "https://europepmc.org/article/MED/39570309"},
+    "mur_p25": {"t": "Glynatsi, Hilbe & Murase (2025) 'Exact conditions for evolutionary stability in indirect reciprocity under noise' PLOS Comput. Biol. 21: e1013584 — Europe PMC(著者の所属欄: 理研 数理創造研究センター〈iTHEMS〉、和光)", "u": "https://europepmc.org/article/MED/41086244"},
+})
+MK, M21, M23, M24, M25 = ["mur_kk"], ["mur_p21"], ["mur_p23"], ["mur_p24"], ["mur_p25"]
 PERSONS.append({"id": P, "name": "村瀬洋介 (Yohsuke Murase)", "short": "村瀬", "color": "#b71c1c", "group": "日本・数理生物系",
-                "bio": "統計物理(応用物理)出身。東京大学で博士(2010、博士論文は群集集合の統計力学。指導教員は『Prof. N. Ito』と履歴書にあり、伊藤伸泰と推定)。理研 R-CCS(のちiTHEMS)の研究者、数理社会科学チームのディレクター。間接互恵性と社会規範の進化を、Hilbeと富岳で計算。",
-                "bioSrc": L})
+                "bio": "統計物理・計算科学の出身で、間接互恵性と社会規範の進化を、数理モデルとシミュレーションで研究する。KAKENでは、2018年度から理化学研究所 計算科学研究センター(神戸)の研究員、2025年度に上級研究員、2026年度は数理創造研究センター(iTHEMS、和光)のチームディレクターも務める。博士号などの経歴は、一次資料では確認できていない。",
+                "bioSrc": MK})
 STAYS += [
-    stay(P, "Tokyo", "tokyo", 2006.0, 2010.5, "東京大学で博士号(2010)。博士論文は群集集合の統計力学。履歴書の指導教員『Prof. N. Ito』を伊藤伸泰と推定(系譜図)。", L, "推測", "博士号の年(2010)だけが資料にある。入学の年は推測。指導教員の同定は推定。"),
-    stay(P, "Kobe (RIKEN)", "kobe", 2010.5, NOW, "理研 R-CCS(のちiTHEMS)。数理社会科学チームのディレクター。", L, "未確認", "理研に入った年と、勤務地(R-CCSは神戸、iTHEMSは和光)は資料にない。R-CCSの所在地(神戸)に仮置き。"),
+    stay(P, "Kobe (RIKEN)", "kobe", 2018.0, 2025.0, "理化学研究所 計算科学研究センター(神戸)の研究員(KAKENでは2018年度〜2024年度)。", MK + M21, "確認", "KAKENは年度単位の記録。月は不明。"),
+    stay(P, "Wako (RIKEN)", "wako", 2025.0, NOW, "理化学研究所 数理創造研究センター(iTHEMS、和光)。KAKENでは2026年度にチームディレクター、計算科学研究センターの上級研究員(2025年度〜)も兼ねる。", MK + M25, "推測", "移った時期は資料にない。2025年の論文の所属欄が iTHEMS(和光)であることからの置き方。"),
 ]
-LIFE += [
-    life(P, 2023, "2023年", "Hilbeと、間接互恵性と社会規範の進化の論文(PLOS Computational Biology)を出す。", L, "確認"),
-]
-GAME[P] = {"born": 1982, "bornEst": True, "bornNote": "生年は資料にない。博士号(2010)を取る年齢からの概算", "start": 2006, "end": 2024,
-           "jp": {"Tokyo": "東京", "Kobe": "神戸(兵庫県)"},
-           "branches": [{"year": 2010, "q": "統計物理で博士号を取った。研究の次の舞台は?", "opts": [{"id": "phys", "t": "統計物理の中にとどまる"}, {"id": "social", "t": "理研で、社会ネットワークや、協力・規範の進化の数理モデルへ"}], "actual": "social",
-                         "real": "理研 R-CCS(のちiTHEMS)の数理社会科学チームのディレクター。社会ネットワークのモデル、直接互恵性、間接互恵性と社会規範の進化を研究している。", "src": L, "c": "未確認", "note": "『とどまる』は演出の選択肢。分野を移った年は資料にない。"}],
+GAME[P] = {"born": 1985, "bornEst": True, "bornNote": "生年は資料にない。論文の年からの概算", "start": 2018, "end": 2025,
+           "jp": {"Kobe (RIKEN)": "神戸(理研 計算科学研究センター)", "Wako (RIKEN)": "和光(理研 数理創造研究センター)"},
+           "branches": [],
            "stories": {
-               "2006": {"h": "東京大学の大学院で、統計物理", "t": "東京大学の大学院で、統計物理・応用物理を学ぶ。博士論文は、群集集合の統計力学。", "warn": "生年は資料にありません。年齢の表示は、博士号(2010)を取る年齢からの概算です。入学の年は推測です。", "src": L},
-               "2010": {"h": "博士号、そして理研へ", "t": "東京大学で、博士号を取る。のちに、理研(R-CCS、のちiTHEMS)の研究者になる。履歴書の指導教員『Prof. N. Ito』は、伊藤伸泰(統計物理・社会シミュレーション)と推定されている。", "warn": "理研に入った年は資料にありません。2010年は仮置きです。指導教員の同定は推定です。", "src": L},
-               "2023": {"h": "間接互恵性と、社会規範", "t": "Hilbeと、間接互恵性と社会規範の進化の論文(PLOS Computational Biology)を出す。2024年のPNASでも続け、スーパーコンピュータ『富岳』で計算した。leading eight(大槻久らの2004年の論文)の枠組みを拡張した、と資料の筆者は整理している。", "warn": "『拡張した』は資料の筆者の整理です。2024年の内容の詳細は、系譜図に書かれていません。", "src": L},
-               "2024": {"h": "数理社会科学チームのディレクター", "t": "理研のiTHEMSで、数理社会科学チームのディレクターを務める。", "src": L},
+               "2018": {"h": "理研の計算科学研究センターへ", "t": "理化学研究所 計算科学研究センター(神戸)の研究員になる(KAKENの所属履歴は2018年度から)。", "warn": "KAKENは年度単位の記録です。月は不明です。", "src": MK},
+               "2021": {"h": "連続モデルの間接互恵性", "t": "Sanghun Lee、Seung Ki Baek と、『Local stability of cooperation in a continuous model of indirect reciprocity』を Scientific Reports に出す。著者の所属は理研 計算科学研究センター。", "warn": "内容は論文の題の範囲で書いています。", "src": M21},
+               "2023": {"h": "確率的な評判の更新", "t": "Christian Hilbe と、『Indirect reciprocity with stochastic and dual reputation updates』を PLOS Computational Biology に出す。", "warn": "内容は論文の題の範囲で書いています。", "src": M23},
+               "2024": {"h": "意見が同期すると", "t": "Christian Hilbe と、『Indirect reciprocity under opinion synchronization』を PNAS に出す。", "warn": "内容は論文の題の範囲で書いています。", "src": M24},
+               "2025": {"h": "iTHEMS(和光)へ", "t": "Glynatsi、Hilbe と、『Exact conditions for evolutionary stability in indirect reciprocity under noise』を出す。著者(村瀬)の所属欄は理研 数理創造研究センター(iTHEMS)。KAKENでは、2025年度に計算科学研究センターの上級研究員。", "warn": "KAKENは年度単位の記録です。和光に移った月は、資料にありません。", "src": M25 + MK},
            }}
 
 # 木村資生
 P = "kimura"
+SOURCES.update({
+    "kim_p54": {"t": "Kimura (1954) 'Process leading to quasi-fixation of genes in natural populations due to random fluctuation of selection intensities' Genetics — Europe PMC(著者の所属欄: Iowa State College 畜産学科)", "u": "https://europepmc.org/article/MED/17247483"},
+    "kim_p55": {"t": "Kimura (1955) 'Solution of a process of random genetic drift with a continuous model' PNAS — Europe PMC(著者の所属欄: University of Wisconsin 遺伝学科)", "u": "https://europepmc.org/article/MED/16589632"},
+    "kim_p65": {"t": "Kimura (1965) 'Attainment of quasi linkage equilibrium when gene frequencies are changing by natural selection' Genetics — Europe PMC(著者の所属欄: 国立遺伝学研究所、三島)", "u": "https://europepmc.org/article/MED/17248281"},
+    "kim_p69": {"t": "Kimura & Ohta (1969) 'The average number of generations until fixation of a mutant gene in a finite population' Genetics — Europe PMC(著者の所属欄: 国立遺伝学研究所、三島)", "u": "https://europepmc.org/article/MED/17248440"},
+    "kim_p79": {"t": "Kimura (1979) 'Model of effectively neutral mutations in which selective constraint is incorporated' PNAS — Europe PMC(著者の所属欄: 国立遺伝学研究所、三島)", "u": "https://europepmc.org/article/MED/16592684"},
+    "kim_p91": {"t": "Kimura (1991) 'Recent development of the neutral theory viewed from the Wrightian tradition of theoretical population genetics' PNAS — Europe PMC(著者の所属欄: 国立遺伝学研究所、三島)", "u": "https://europepmc.org/article/MED/2068072"},
+})
+KM54, KM55, KM65, KM69, KM79, KM91 = ["kim_p54"], ["kim_p55"], ["kim_p65"], ["kim_p69"], ["kim_p79"], ["kim_p91"]
 PERSONS.append({"id": P, "name": "木村資生 (Motoo Kimura)", "short": "木村資生", "color": "#37474f", "group": "日本・数理生物系",
-                "bio": "1924–1994年。分子進化の中立説(1968)。拡散方程式による固定確率の計算。京都大学で木原均の研究室、Iowa State大学を経て、Wisconsin大学でCrowのもと博士(1956)。国立遺伝学研究所の集団遺伝部長。Sewall Wrightに強い影響を受けた。太田朋子、青木健一は遺伝研の部下。",
-                "bioSrc": L})
+                "bio": "集団遺伝学者。1954年の論文の所属は Iowa State College(畜産学科)、1955〜56年は Wisconsin 大学の遺伝学科、1965年から1991年までの論文の所属は国立遺伝学研究所(三島)。拡散方程式による遺伝子頻度の変化の理論、分子進化の中立説で知られる。生年・学位・京都大学時代などの経歴は、一次資料では確認できていない。",
+                "bioSrc": KM65 + KM79})
 STAYS += [
-    stay(P, "日本(居住地は未確認)", "japan", 1924.0, 1954.0, "1924年に生まれる。戦後、京都大学で、木原均(遺伝学者)の研究室に所属。木原は、木村に特定の仕事を割り当てず、自由に勉強させた。のちにIowa State大学へ。", L, "未確認", "生まれた場所と、京都大学・Iowa Stateにいた年は資料にない。1954年までの仮置き(Wisconsinに行く前)。"),
-    stay(P, "Madison", "madison", 1954.0, 1956.9, "Wisconsin大学で、James Crowの指導のもと博士号(1956)。", L, "推測", "博士号の年(1956)だけが確認できる。始まりの年は資料にない。"),
-    stay(P, "Mishima", "mishima", 1956.9, 1994.9, "国立遺伝学研究所(静岡県三島)の集団遺伝部。のち部長。", L, "未確認", "遺伝研に着任した年と、部長になった年は資料にない。所在地(三島)は遺伝研の所在地からの仮置き。"),
+    stay(P, "Ames", "ames", 1954.0, 1955.0, "Iowa State College の畜産学科(1954年の論文の所属欄)。", KM54, "推測", "所属は論文の所属欄だけ。期間は資料にない。"),
+    stay(P, "Madison", "madison", 1955.0, 1957.0, "Wisconsin 大学の遺伝学科(1955年、1956年の論文の所属欄)。", KM55, "推測", "所属は論文の所属欄だけ。期間は資料にない。"),
+    stay(P, "Mishima", "mishima", 1965.0, 1995.0, "国立遺伝学研究所(静岡県三島、1965年から1991年までの論文の所属欄)。", KM65 + KM69 + KM79 + KM91, "推測", "所属は論文の所属欄だけ。着任の年は資料にない。所在地(三島)は論文の所属欄にある住所。"),
 ]
-LIFE += [
-    life(P, 1968, "1968年", "分子進化の『中立説』を提唱する。", L, "確認"),
-    life(P, 1980, "1980年", "青木健一が、遺伝研の集団遺伝部(木村の部門)の研究員になる(1980年から)。", L, "確認", "青木の側の記述(斎藤成也の追悼文によるとされる)。"),
-]
-GAME[P] = {"born": 1924, "start": 1924, "end": 1994,
-           "jp": {"日本": "日本(居住地は未確認)", "Madison": "マディソン(米・ウィスコンシン州)", "Mishima": "三島(静岡県)"},
-           "branches": [{"year": 1954, "q": "京都大学で、木原均の研究室にいた。次は?", "opts": [{"id": "japan", "t": "日本にとどまる"}, {"id": "us", "t": "アメリカで、Crowのもとで学ぶ"}], "actual": "us",
-                         "real": "Iowa State大学を経て、Wisconsin大学のJames Crowのもとで、1956年に博士号を取った。", "src": L, "c": "確認", "note": "『日本にとどまる』は演出の選択肢。渡米の年は資料にない。1954年は仮置き。"}],
+GAME[P] = {"born": 1924, "bornEst": True, "bornNote": "生年は一次資料で確認できていない。論文の年からの概算", "start": 1954, "end": 1991,
+           "jp": {"Ames": "エイムズ(米・アイオワ州)", "Madison": "マディソン(米・ウィスコンシン州)", "Mishima": "三島(静岡県)"},
+           "branches": [],
            "stories": {
-               "1924": {"h": "1924年生まれ", "t": "1924年に生まれる。のちに、日本で、集団遺伝学を築く一人になる。", "warn": "生まれた場所は資料にありません。", "src": L},
-               "1954": {"h": "アメリカで、Crowのもとへ", "t": "戦後、京都大学の木原均の研究室で自由に学び、Iowa State大学を経て、Wisconsin大学へ。拡散方程式による固定確率の計算などで知られるようになる。Sewall Wrightに師事を望んだが、Wrightは退職の準備中で学生を取っていなかった。", "warn": "渡米の年は資料にありません。Iowa Stateにいた年も資料にありません。", "src": L},
-               "1956": {"h": "Wisconsinで博士号", "t": "Wisconsin大学で、James Crowの指導のもと、博士号を取る。Sewall Wrightからは、強い影響を受けた。", "src": L},
-               "1968": {"h": "分子進化の、中立説", "t": "分子進化の中立説を提唱する。国立遺伝学研究所の集団遺伝部で、太田朋子、青木健一らの上司になる。", "warn": "遺伝研にいた年は資料にありません。", "src": L},
-               "1980": {"h": "青木健一が、研究員に", "t": "青木健一(のちに文化進化の数理を築く)が、遺伝研の集団遺伝部(木村の部門)の研究員になる。", "src": L},
-               "1994": {"h": "1994年、亡くなる", "t": "1994年に亡くなる。", "warn": "亡くなった月日と場所は、資料にありません。", "src": L},
+               "1954": {"h": "Iowa State Collegeで、遺伝子の準固定", "t": "『Process leading to quasi-fixation of genes in natural populations due to random fluctuation of selection intensities』を Genetics に出す。自然選択の強さがランダムに揺れるとき、遺伝子頻度がどう偏るかを扱う。著者の所属は Iowa State College の畜産学科。", "warn": "内容は論文の題の範囲で書いています。", "src": KM54},
+               "1955": {"h": "Wisconsin大学で、遺伝的浮動の解", "t": "『Solution of a process of random genetic drift with a continuous model』を PNAS に出す。ランダムな遺伝的浮動の過程を、連続モデル(拡散方程式)で解く。著者の所属は Wisconsin 大学の遺伝学科。", "warn": "内容は論文の題の範囲で書いています。", "src": KM55},
+               "1965": {"h": "国立遺伝学研究所で", "t": "『Attainment of quasi linkage equilibrium when gene frequencies are changing by natural selection』を Genetics に出す。著者の所属は国立遺伝学研究所(三島)。", "warn": "内容は論文の題の範囲で書いています。1956年〜64年の所属は、一次資料にありません。", "src": KM65},
+               "1969": {"h": "突然変異遺伝子が固定するまでの世代数", "t": "太田朋子と、『The average number of generations until fixation of a mutant gene in a finite population』を Genetics に出す。著者の所属は国立遺伝学研究所。", "warn": "内容は論文の題の範囲で書いています。", "src": KM69},
+               "1979": {"h": "『実効的に中立な突然変異』のモデル", "t": "『Model of effectively neutral mutations in which selective constraint is incorporated』を PNAS に出す。選択的な制約を取り入れた、実効的に中立な突然変異のモデル。著者の所属は国立遺伝学研究所。", "warn": "内容は論文の題の範囲で書いています。", "src": KM79},
+               "1991": {"h": "中立説の、その後の発展", "t": "『Recent development of the neutral theory viewed from the Wrightian tradition of theoretical population genetics』を PNAS に出す。中立説の近年の発展を、Sewall Wright の集団遺伝学の伝統から見直す。著者の所属は国立遺伝学研究所。", "warn": "内容は論文の題の範囲で書いています。", "src": KM91},
            }}
 
 # 関元秀
 P = "seki"
+SOURCES.update({
+    "seki_rm": {"t": "researchmap: 関 元秀(東京大学 学振特別研究員DC2 2009〜11年 → 北海道大学 学術研究員 2013〜15年 → 九州大学 学術研究員・特任助教・助教 2015年〜)", "u": "https://researchmap.jp/seki_m"},
+    "seki_kk": {"t": "KAKEN 研究者情報: 関 元秀(九州大学 芸術工学研究院 助教 2019年度〜)", "u": "https://nrid.nii.ac.jp/ja/nrid/1000030647409"},
+})
+SRM, SKK = ["seki_rm"], ["seki_kk"]
 PERSONS.append({"id": P, "name": "関元秀 (Motohide Seki)", "short": "関", "color": "#5d4037", "group": "日本・数理生物系",
-                "bio": "数理生物学。東京大学の生物科学で博士(2012)。井原泰雄と文化伝達のモデル(2012)、のち生活史、植物の概日時計(佐竹暁子と)、新世界ザルの色覚多型。北海道大学 地球環境科学研究院の研究員(2013–15)で高田壮則と共著。のち九州大学 芸術工学。博士の指導教員は未確認(青木・井原と推測)。",
-                "bioSrc": L})
+                "bio": "数理生物学・自然人類学。researchmapの履歴では、東京大学で日本学術振興会の特別研究員(DC2、2009〜11年)、北海道大学の学術研究員(2013〜15年)、九州大学の学術研究員(2015年〜)から特任助教(2016年〜)、助教(2017年〜)。KAKENの研究キーワードは、数理モデル、ゲーム理論、性的二型、新世界ザルの色覚進化など。",
+                "bioSrc": SRM + SKK})
 STAYS += [
-    stay(P, "Tokyo", "tokyo", 2007.0, 2012.25, "東京大学の生物科学で博士号(2012年3月)。", L, "推測", "博士号の年月(2012年3月)だけが資料にある。入学の年は推測。博士の指導教員は未確認(青木・井原と推測)。"),
-    stay(P, "Sapporo", "sapporo", 2013.0, 2015.0, "北海道大学 地球環境科学研究院の研究員(2013〜15)。高田壮則と共著。", L, "確認", "高田が受入れ者だったかは明記されていない。"),
-    stay(P, "Fukuoka", "fukuoka", 2015.0, NOW, "のち、九州大学 芸術工学。", L, "未確認", "移った年は資料にない。北大の研究員の後として置いた。"),
+    stay(P, "Tokyo", "tokyo", 2009.25, 2011.25, "東京大学の日本学術振興会 特別研究員(DC2)(2009年4月〜2011年3月)。", SRM, "確認"),
+    stay(P, "Sapporo", "sapporo", 2013.25, 2015.25, "北海道大学の学術研究員(2013年4月〜2015年3月)。", SRM, "確認"),
+    stay(P, "Fukuoka", "fukuoka", 2015.25, NOW, "九州大学の学術研究員(2015年4月〜)。特任助教(2016年4月〜2017年9月)、助教(2017年10月〜)。KAKENでは芸術工学研究院の助教(2019年度〜)。", SRM + SKK, "確認"),
 ]
-LIFE += [
-    life(P, 2012, "2012年", "井原泰雄と、文化伝達のモデルの論文(Seki & Ihara 2012、LEBS)を出す。", L, "確認"),
-    life(P, 2019, "2019年", "佐竹暁子と、植物の概日時計の研究(Nature Communications 2019など)を出す。", L, "確認"),
-]
-GAME[P] = {"born": 1985, "bornEst": True, "bornNote": "生年は資料にない。博士号(2012)を取る年齢からの概算", "start": 2007, "end": 2019,
+GAME[P] = {"born": 1984, "bornEst": True, "bornNote": "生年は資料にない。学振DC2の年からの概算", "start": 2009, "end": 2019,
            "jp": {"Tokyo": "東京", "Sapporo": "札幌(北海道)", "Fukuoka": "福岡"},
-           "branches": [{"year": 2013, "q": "東京大学で博士号を取った。次は?", "opts": [{"id": "tokyo", "t": "東京にとどまる"}, {"id": "hokudai", "t": "北海道大学の地球環境科学研究院で、研究員になる"}], "actual": "hokudai",
-                         "real": "2013〜2015年、北海道大学の地球環境科学研究院の研究員。高田壮則、吉田と、2014年に共著した(Seki, Yoshida & Takada 2014)。", "src": L, "c": "確認", "note": "『東京にとどまる』は演出の選択肢。"}],
+           "branches": [],
            "stories": {
-               "2007": {"h": "東京大学の大学院で、数理生物学", "t": "東京大学の生物科学の大学院で、数理生物学を学ぶ。博士号は2012年3月。", "warn": "生年は資料にありません。年齢の表示は、博士号(2012)を取る年齢からの概算です。入学の年は推測です。", "src": L},
-               "2012": {"h": "文化伝達のモデル", "t": "井原泰雄と、文化伝達のモデルの論文(Seki & Ihara)をLEBSに出す。博士号を取る。博士の指導教員は、青木健一か井原泰雄と推測されている(未確認)。", "src": L},
-               "2013": {"h": "北海道大学へ", "t": "北海道大学の地球環境科学研究院の研究員になる(〜2015)。数理生態学の高田壮則と、2014年に共著した。", "src": L},
-               "2015": {"h": "九州大学へ(年は不明)", "t": "のちに、九州大学の芸術工学に移る。生活史、植物の概日時計(佐竹暁子と)、新世界ザルの色覚多型なども研究している。", "warn": "移った年は資料にありません。2015年は仮置きです。", "src": L},
-               "2019": {"h": "植物の概日時計", "t": "佐竹暁子(九州大学の数理生物学者)と、植物の概日時計の研究(Nature Communications 2019など)を出す。", "src": L},
+               "2009": {"h": "学振の特別研究員(DC2)に", "t": "東京大学で、日本学術振興会の特別研究員(DC2)になる(2009年4月〜2011年3月)。", "warn": "研究テーマや指導教員は、researchmapの履歴にありません。", "src": SRM},
+               "2013": {"h": "北海道大学へ", "t": "北海道大学の学術研究員になる(2013年4月〜2015年3月)。", "warn": "2011年4月から2013年3月のあいだの所属は、researchmapの履歴にありません。", "src": SRM},
+               "2015": {"h": "九州大学へ", "t": "九州大学の学術研究員になる(2015年4月〜2016年3月)。", "src": SRM},
+               "2016": {"h": "特任助教に", "t": "九州大学の特任助教になる(2016年4月〜2017年9月)。", "src": SRM},
+               "2017": {"h": "助教に", "t": "九州大学の助教になる(2017年10月〜)。KAKENでは、芸術工学研究院の助教として2019年度から記録されている。研究キーワードは、数理モデル、ゲーム理論、性的二型、新世界ザルの色覚進化など。", "warn": "KAKENのキーワードは、課題ごとの登録です。", "src": SRM + SKK},
            }}
 
 # ===== (人物の追加はここより上に書く) =====
