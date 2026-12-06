@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "研究者の人生を生きてみる",
-  "cast": "文化進化 第1弾: Boyd & Richerson / Cavalli-Sforza & Feldman。第2弾: 『文化進化研究者の系譜』の10人(Laland, Henrich, McElreath, Heyes, Tomasello, Pinker, Sperber, Campbell, Levinson, Haun)。第3弾: 同じ資料の10人(Whiten, Kenny Smith, Hurford, Plotkin, Perreault, Tennie, Hare, Call, Gumperz, Claidière)。第4弾: 系譜HTMLに載っていた残りの人物(Osiurak, Mercier, Beheim, Dean, R. Kendal, Morgan, Shea, Fleming, Miu, Rendell, Thornton, Gaissmaier, 豊川, Nichols, Goodman, Derex, Caldwell, Hawkins, Shenhav, 小林豊, 若野, 大槻久, 村瀬, 木村資生, 関)。第5弾: 人物史 Doc の残りのタブ(Wrangham, Rodriguez Buritica, van den Bos, Westenberg, Tinbergen, Dawkins, Hamilton, Price, Maynard Smith, 青木健一, 高田壮則, 山崎剛史, 長谷山美紀, 西田利貞)",
+  "cast": "文化進化 第1弾: Boyd & Richerson / Cavalli-Sforza & Feldman。第2弾: 『文化進化研究者の系譜』の10人(Laland, Henrich, McElreath, Heyes, Tomasello, Pinker, Sperber, Campbell, Levinson, Haun)。第3弾: 同じ資料の10人(Whiten, Kenny Smith, Hurford, Plotkin, Perreault, Tennie, Hare, Call, Gumperz, Claidière)。第4弾: 系譜HTMLに載っていた残りの人物(Osiurak, Mercier, Beheim, Dean, R. Kendal, Morgan, Shea, Fleming, Miu, Rendell, Thornton, Gaissmaier, 豊川, Nichols, Goodman, Derex, Caldwell, Hawkins, Shenhav, 小林豊, 若野, 大槻久, 村瀬, 木村資生, 関)。第5弾: 人物史 Doc の残りのタブ(Wrangham, Rodriguez Buritica, van den Bos, Westenberg, Tinbergen, Dawkins, Hamilton, Price, Maynard Smith, 青木健一, 高田壮則, 山崎剛史, 長谷山美紀, 西田利貞)。第6弾: 人物史 Doc の新しいタブ(Mesoudi, Muthukrishna, Smaldino, J. Kendal, Bowles, Nielsen, Csibra, Gergely, Acerbi, Bandura, 井原泰雄)",
   "note": "K&F は Cavalli-Sforza & Feldman と解釈して収録(要確認)。月・日が不明な年は『年のみ確認』で、月は推測で置いている。",
   "yearMin": 1920,
   "yearMax": 2026
@@ -2330,6 +2330,150 @@
   "wp_chatgpt2022": {
    "t": "Wikipedia(英語版): ChatGPT",
    "u": "https://en.wikipedia.org/wiki/ChatGPT"
+  },
+  "mesoudi0": {
+   "t": "Alex Mesoudi CV(本人サイト)",
+   "u": "https://www.alexmesoudi.com/uploads/alex_mesoudi_cv.pdf"
+  },
+  "mesoudi1": {
+   "t": "Shepherd: The best books on cultural evolution",
+   "u": "https://shepherd.com/best-books/cultural-evolution"
+  },
+  "mesoudi2": {
+   "t": "Google Doc『Personal history』の『Alex Mesoudi』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.bqwt57d08lw2"
+  },
+  "muthukrishna0": {
+   "t": "Interview with Michael Muthukrishna — Times Higher Education",
+   "u": "https://www.timeshighereducation.com/people/interview-michael-muthukrishna"
+  },
+  "muthukrishna1": {
+   "t": "Alumni spotlight — UBC Psychology",
+   "u": "https://psych.ubc.ca/news/alumni-spotlight-dr-michael-muthukrishnas-book-launch-and-research-on-cultural-evolution/"
+  },
+  "muthukrishna2": {
+   "t": "Google Doc『Personal history』の『Michael Muthukrishna』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.n26ue8xjupgz"
+  },
+  "smaldino0": {
+   "t": "Paul Smaldino CV(2025年11月版)",
+   "u": "https://smaldino.com/wp/wp-content/uploads/2025/11/CV-Smaldino-Nov2025.pdf"
+  },
+  "smaldino1": {
+   "t": "BJKS Podcast #75: Paul Smaldino",
+   "u": "https://bjks.buzzsprout.com/1390924/13689768-75-paul-smaldino-modeling-social-behavior-the-value-of-false-models-and-research-beyond-traditional-disciplines"
+  },
+  "smaldino2": {
+   "t": "neurotree: Paul E. Smaldino(利用者登録の情報)",
+   "u": "https://neurotree.org/neurotree/peopleinfo.php?pid=442708"
+  },
+  "smaldino3": {
+   "t": "Google Doc『Personal history』の『Paul Smaldino』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.ipxb4h4po8qx"
+  },
+  "jkendal0": {
+   "t": "Jeremy Kendal — Durham University(旧版プロフィール)",
+   "u": "https://www.dur.ac.uk/research/directory/staff/?mode=staff&id=5442"
+  },
+  "jkendal1": {
+   "t": "Jeremy Kendal — ResearchGate",
+   "u": "https://www.researchgate.net/profile/Jeremy-Kendal"
+  },
+  "jkendal2": {
+   "t": "Google Doc『Personal history』の『Jeremy Kendal』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.soqfqgssi5a4"
+  },
+  "bowles0": {
+   "t": "Berkeley, Conversations with History(2019。書き起こしなし)",
+   "u": "https://iis.berkeley.edu/node/808"
+  },
+  "bowles1": {
+   "t": "Bowles(2024)RRPE の追悼記(Santa Fe 研究所サイト)",
+   "u": "https://sites.santafe.edu/~bowles/wp-content/uploads/2024-RRPE-Herb-.pdf"
+  },
+  "bowles2": {
+   "t": "Princeton IRS 100: Bowles の書き起こし",
+   "u": "https://irs100.princeton.edu/sites/default/files/2024-10/032-TWGO-Bowles_transcript.pdf"
+  },
+  "bowles3": {
+   "t": "Google Doc『Personal history』の『Samuel Bowles』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.w1o93icvabar"
+  },
+  "nielsen0": {
+   "t": "UQ Experts: Mark Nielsen",
+   "u": "https://about.uq.edu.au/experts/1104"
+  },
+  "nielsen1": {
+   "t": "Google Doc『Personal history』の『Mark Nielsen』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.szm165s0ih79"
+  },
+  "csibra0": {
+   "t": "György Gergely の CV(CEU、2012年5月)",
+   "u": "https://people.ceu.edu/sites/default/files/profile/field_file_attachment/gergelycv2012mayincl-natural-pedagogy-incl-richard-epiggle_0.pdf"
+  },
+  "csibra1": {
+   "t": "CEU: Professors Gergely Csibra and György Gergely win joint award(2011。取得不可と資料にある)",
+   "u": "https://www.ceu.edu/article/2011-10-10/professors-gergely-csibra-and-gyorgy-gergely-win-joint-award"
+  },
+  "csibra2": {
+   "t": "Google Doc『Personal history』の『Gergely Csibra / György Gergely』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.z4bw01ah4x91"
+  },
+  "gergely0": {
+   "t": "György Gergely の CV(CEU、2012年5月)",
+   "u": "https://people.ceu.edu/sites/default/files/profile/field_file_attachment/gergelycv2012mayincl-natural-pedagogy-incl-richard-epiggle_0.pdf"
+  },
+  "gergely1": {
+   "t": "CEU: Professors Gergely Csibra and György Gergely win joint award(2011。取得不可と資料にある)",
+   "u": "https://www.ceu.edu/article/2011-10-10/professors-gergely-csibra-and-gyorgy-gergely-win-joint-award"
+  },
+  "gergely2": {
+   "t": "Google Doc『Personal history』の『Gergely Csibra / György Gergely』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.z4bw01ah4x91"
+  },
+  "acerbi0": {
+   "t": "Alberto Acerbi CV",
+   "u": "https://acerbialberto.com/uploads/resume.pdf"
+  },
+  "acerbi1": {
+   "t": "Weaponised Pasts: Meet the team, Dr Alberto Acerbi",
+   "u": "https://weaponisedpasts.org/news/meet-the-team-dr-alberto-acerbi/"
+  },
+  "acerbi2": {
+   "t": "Acerbi の博士論文(CNR。取得不可と資料にある)",
+   "u": "http://gral.ip.rm.cnr.it/Thesis/phdthesis-alberto-acerbi.pdf"
+  },
+  "acerbi3": {
+   "t": "Google Doc『Personal history』の『Alberto Acerbi』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.ia2zkobo29al"
+  },
+  "bandura0": {
+   "t": "Pajares: Albert Bandura の伝記(albertbandura.com)",
+   "u": "https://albertbandura.com/bandura-bio-pajares/t.html"
+  },
+  "bandura1": {
+   "t": "Wikipedia: Albert Bandura",
+   "u": "https://en.wikipedia.org/wiki/Albert_Bandura"
+  },
+  "bandura2": {
+   "t": "Stanford 口述史(未読と資料にある)",
+   "u": "https://purl.stanford.edu/rv872wp8271"
+  },
+  "bandura3": {
+   "t": "Google Doc『Personal history』の『Albert Bandura』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1AQYI3Ol-8KYY58-KbZBzVEiPJmhElIK7BdPfzbMFpeM/edit?tab=t.ys6obi8iiweg"
+  },
+  "ihara0": {
+   "t": "井原泰雄 — researchmap",
+   "u": "https://researchmap.jp/read0209180"
+  },
+  "ihara1": {
+   "t": "Ihara & Feldman 2004 の書誌",
+   "u": "https://data.zhenzhi.com/details/1/876888047"
+  },
+  "ihara2": {
+   "t": "Google Doc『Japanese Personal History』の『井原泰雄』タブ(人物史の調査メモ)",
+   "u": "https://docs.google.com/document/d/1KK_q0Qb1j0NdviEX9LrCwqIsEC28dUnofaXHZf4aEaM/edit?tab=t.eommypkr8ppo"
   }
  },
  "persons": [
@@ -3105,6 +3249,140 @@
    "bio": "1941–2011年。霊長類学者。京都大学で伊谷純一郎に師事(今西錦司の流れを汲む京都学派)、1965年にタンザニアのマハレ山塊でチンパンジーの長期研究を始めた。チンパンジーの父系社会と雌の移籍を示す。東京大学(1969–88)、京都大学教授(1988–2004)、日本モンキーセンター所長。1999年の Nature『Cultures in chimpanzees』の共著者。",
    "bioSrc": [
     "nishida0"
+   ]
+  },
+  {
+   "id": "mesoudi",
+   "name": "Alex Mesoudi",
+   "short": "Mesoudi",
+   "color": "#1f618d",
+   "group": "セント・アンドリューズ系",
+   "bio": "文化進化の研究者(エクセター大学教授)。UCLの心理学(学士)、リヴァプールの進化心理学(修士)、セント・アンドリューズ大学で Whiten と Laland のもとで博士(2002〜2005)。ミズーリ大、UBC、ケンブリッジでポスドクをしたのち、Queen Mary(2008)、ダラム(2012)、エクセター(2015)。2011年に『Cultural Evolution』。Cultural Evolution Society の Past President。",
+   "bioSrc": [
+    "mesoudi0",
+    "mesoudi1",
+    "mesoudi2"
+   ]
+  },
+  {
+   "id": "muthukrishna",
+   "name": "Michael Muthukrishna",
+   "short": "Muthukrishna",
+   "color": "#117a65",
+   "group": "文化進化(カナダ・米・英)",
+   "bio": "LSE(ロンドン・スクール・オブ・エコノミクス)の経済心理学の教授。スリランカ生まれと本人が語る(要約)。クイーンズランド大学で工学と心理学、UBC で Joseph Henrich らのもと博士(2012〜2015、論文『The Cultural Brain Hypothesis…』)。ハーヴァードでポスドクののち2016年にLSE。2023年に『A Theory of Everyone』。",
+   "bioSrc": [
+    "muthukrishna0",
+    "muthukrishna1",
+    "muthukrishna2"
+   ]
+  },
+  {
+   "id": "smaldino",
+   "name": "Paul Smaldino",
+   "short": "Smaldino",
+   "color": "#a04000",
+   "group": "文化進化(数理モデル)",
+   "bio": "UC Merced の認知情報科学の教授、Santa Fe 研究所の External Professor。社会的ダイナミクスと文化進化の数理・エージェントベースモデル。Wesleyan 大学で物理(BA 2002)、New School で心理学(MA 2007)、UC Davis で博士(2011、指導教員は Jeff Schank)。Johns Hopkins と UC Davis(McElreath)でポスドク、2016年に UC Merced。著書『Modeling Social Behavior』(2023)。",
+   "bioSrc": [
+    "smaldino0",
+    "smaldino1",
+    "smaldino3"
+   ]
+  },
+  {
+   "id": "jkendal",
+   "name": "Jeremy Kendal",
+   "short": "J. Kendal",
+   "color": "#6c3483",
+   "group": "動物行動・文化進化(英)",
+   "bio": "ダラム大学の人類学教授(文化進化)。ノッティンガムで生物学(1997)、ヨークで生物計算(修士、1998)、ケンブリッジの動物学で Kevin Laland の指導のもと博士(2003、グッピーの社会学習)。Stanford(Feldman のもと)、St Andrews(Laland のもと、イトヨの社会学習)でポスドクをして、2007年にダラム。",
+   "bioSrc": [
+    "jkendal0",
+    "jkendal1",
+    "jkendal2"
+   ]
+  },
+  {
+   "id": "bowles",
+   "name": "Samuel Bowles",
+   "short": "Bowles",
+   "color": "#922b21",
+   "group": "経済学・協力の進化",
+   "bio": "1939年コネチカット州ニューヘイブン生まれの経済学者。父は駐インド大使などを務めた Chester Bowles。Yale(1960)、北ナイジェリアで教師(1960〜62)、Harvard で博士(1965)。UMass Amherst(1973〜)、Siena 大学(2002〜2010)、Santa Fe 研究所の Behavioral Sciences Program 所長。Herbert Gintis との共同研究、MacArthur の Norms and Preferences ネットワーク、『A Cooperative Species』(2011)。",
+   "bioSrc": [
+    "bowles3"
+   ]
+  },
+  {
+   "id": "nielsen",
+   "name": "Mark Nielsen",
+   "short": "Nielsen",
+   "color": "#1a5276",
+   "group": "発達・社会学習(豪)",
+   "bio": "クイーンズランド大学(UQ)の発達心理学教授。乳幼児と子どもの模倣・社会的学習。Flinders 大学で理学士、La Trobe 大学で博士(2002、『乳児の模倣、ごっこ遊び、鏡像自己認知の縦断研究』)、2002年に UQ の博士研究員として着任。2010年にカラハリの子どもの過剰模倣の研究(Tomaselli と)。Whiten、Legare、Haun らと共著。",
+   "bioSrc": [
+    "nielsen0",
+    "nielsen1"
+   ]
+  },
+  {
+   "id": "csibra",
+   "name": "Gergely Csibra",
+   "short": "Csibra",
+   "color": "#196f3d",
+   "group": "発達・社会的認知(ハンガリー)",
+   "bio": "ハンガリー出身の認知発達心理学者。ブダペストで博士(ELTE、1995ごろと資料にある)、ロンドンの MRC 認知発達ユニットと Birkbeck の Centre for Brain and Cognitive Development(1998ごろ〜2008)、2008年から CEU の Cognitive Development Center。György Gergely と natural pedagogy 理論を作り、2011年に Jean Nicod 賞。",
+   "bioSrc": [
+    "csibra2"
+   ]
+  },
+  {
+   "id": "gergely",
+   "name": "György Gergely",
+   "short": "Gergely",
+   "color": "#7e5109",
+   "group": "発達・社会的認知(ハンガリー)",
+   "bio": "1953年ブダペスト生まれ(ハンガリーと米国の国籍)。LSE(社会心理学、1975〜78)、UCL(M.Phil.、1978〜80)、Columbia の実験心理言語学プログラム(1980〜85、博士1986)。ハンガリー科学アカデミー心理学研究所の発達研究部門長(1997〜2008)、2008年から CEU の教授。Csibra と natural pedagogy 理論を作り、2011年に Jean Nicod 賞。",
+   "bioSrc": [
+    "gergely2"
+   ]
+  },
+  {
+   "id": "acerbi",
+   "name": "Alberto Acerbi",
+   "short": "Acerbi",
+   "color": "#117864",
+   "group": "文化進化(イタリア・欧)",
+   "bio": "トレント大学の文化進化の研究者(社会学・社会調査学部の准教授、2025〜)。シエナ大学で哲学(MA 2002)と人類学(PhD 2007)。ローマの ISTC-CNR(人工生命・ロボティクス)、ライプツィヒ MPI、ストックホルム大学の文化進化研究センター、ブリストル、エイントホーフェン、Brunel を経て2023年にトレント。『Cultural Evolution in the Digital Age』(OUP、2020)。研究は文化的魅力理論(Paris School)に触発されたと自身のサイトに書く。",
+   "bioSrc": [
+    "acerbi0",
+    "acerbi3"
+   ]
+  },
+  {
+   "id": "bandura",
+   "name": "Albert Bandura",
+   "short": "Bandura",
+   "color": "#2874a6",
+   "group": "社会学習・心理学",
+   "bio": "1925–2021年。アルバータ州の移民の農村に生まれたカナダ生まれの心理学者。UBC(BA 1949)、Iowa(MA 1951、臨床心理学の PhD 1952)。1953年から2010年まで Stanford。1961年の Bobo doll 実験で、観察学習が強化なしでも成り立つことを示し、後の模倣・社会学習研究の出発点になった。指導教員は複数の資料で Arthur Benton で一致。",
+   "bioSrc": [
+    "bandura0",
+    "bandura1",
+    "bandura3"
+   ]
+  },
+  {
+   "id": "ihara",
+   "name": "井原泰雄 (Yasuo Ihara)",
+   "short": "井原泰雄",
+   "color": "#b9770e",
+   "group": "日本・数理生物系",
+   "bio": "東京大学 理学系研究科の准教授(進化人類学・数理生物学)。教養学部理科2類(1992年入学)、生物科学専攻の生態人類学研究室(1996〜2001)で、配偶戦略の進化の理論研究により博士(理学、2001)。2001〜2004年は Stanford の Feldman 研でポスドク、文化進化の理論に入る。2004年に東大の講師、2021年から准教授。指導教員は公開資料から確定できていない(青木健一の可能性が高いと資料の筆者は推測)。",
+   "bioSrc": [
+    "ihara0",
+    "ihara2"
    ]
   }
  ],
@@ -7929,6 +8207,993 @@
    ],
    "c": "推測",
    "note": "日本モンキーセンターの所在地(犬山)は資料に書かれていない。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "London (UCL)",
+   "lat": 51.525,
+   "lon": -0.134,
+   "from": 1998.7,
+   "to": 2001.7,
+   "role": "UCLで心理学の学士(BSc Psychology、1998〜2001)。CVの要約では、指導教員は Henry Plotkin。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "推測",
+   "note": "年(1998〜2001)は CV の要約。月は推測。指導教員が Plotkin というのも CV の要約(原文は未確認)。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "Liverpool",
+   "lat": 53.407,
+   "lon": -2.965,
+   "from": 2001.7,
+   "to": 2002.7,
+   "role": "リヴァプール大学で進化心理学の修士(MSc Evolutionary Psychology、2001〜2002)。CVの要約では、指導教員は Robin Dunbar。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "推測",
+   "note": "年は CV の要約。月は推測。指導教員は CV の要約(原文は未確認)。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "St Andrews",
+   "lat": 56.341,
+   "lon": -2.795,
+   "from": 2002.7,
+   "to": 2005.5,
+   "role": "セント・アンドリューズ大学の心理学部で博士(2002〜2005)。学位論文『The transmission and evolution of human culture』。リポジトリの指導教員欄は Whiten と Laland の2名。CVの要約では主指導が Whiten、副指導が Laland。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "指導教員の主副は CV の要約(CV の原文は資料の筆者が直接読んでいない)。月は推測。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "Columbia MO",
+   "lat": 38.94,
+   "lon": -92.328,
+   "from": 2005.5,
+   "to": 2006.5,
+   "role": "ミズーリ大学の人類学部でポスドク(2005〜2006)。受入れ研究者は Michael O'Brien(CV の断片と alphaXiv が一致)。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "Vancouver",
+   "lat": 49.26,
+   "lon": -123.25,
+   "from": 2006.5,
+   "to": 2007.5,
+   "role": "UBC の Maurice Young Centre for Applied Ethics でポスドク(2006〜2007)。受入れは CV の要約では Peter Danielson。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "月は推測。受入れ研究者は CV の要約。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "Cambridge UK",
+   "lat": 52.205,
+   "lon": 0.119,
+   "from": 2007.5,
+   "to": 2008.5,
+   "role": "ケンブリッジ大学の社会・発達心理学部でポスドク(2007〜2008)。受入れは CV の要約では Michael Lamb と Robert Foley。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "推測",
+   "note": "alphaXiv の経歴欄はケンブリッジの年が食い違い(『Unverified』の注記つき)、資料の筆者は採用していない。月は推測。受入れ研究者は CV の要約。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "London (QMUL)",
+   "lat": 51.523,
+   "lon": -0.04,
+   "from": 2008.5,
+   "to": 2012.5,
+   "role": "クイーン・メアリー・ロンドン大学の講師(Lecturer、2008〜2012)。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "Univ. of Durham",
+   "lat": 54.776,
+   "lon": -1.575,
+   "from": 2012.5,
+   "to": 2015.5,
+   "role": "ダラム大学の Reader(2012〜2015)。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "mesoudi",
+   "place": "Exeter",
+   "lat": 50.726,
+   "lon": -3.527,
+   "from": 2015.5,
+   "to": 2027,
+   "role": "エクセター大学の准教授(2015〜2019)、2019年から教授。研究室は、近年の論文の所属表記では Human Biological and Cultural Evolution Group。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "muthukrishna",
+   "place": "Sri Lanka",
+   "lat": 7.87,
+   "lon": 80.77,
+   "from": 1987.0,
+   "to": 2005.0,
+   "role": "スリランカ生まれ(1987)と、Times Higher Education のインタビューの要約にある。少年期はボツワナ、パプアニューギニア、オーストラリアで過ごした(順序と年は資料にない)。",
+   "src": [
+    "muthukrishna0"
+   ],
+   "c": "未確認",
+   "note": "出生地と生年はインタビューの要約だけの確認(Wikipedia には出身・国籍の情報が欠けている旨の注記がある)。少年期の居住地の年・順序は資料にないので、地図は出生地に置いた。"
+  },
+  {
+   "person": "muthukrishna",
+   "place": "Brisbane",
+   "lat": -27.4975,
+   "lon": 153.0137,
+   "from": 2005.0,
+   "to": 2011.0,
+   "role": "クイーンズランド大学で工学(Software、Hons I)と心理学(Arts、Hons I)の二学位(2005〜2010)。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "確認",
+   "note": "年は CV 欄(Times Higher Education)。月は推測。UBC への入学は MA が2012年なので2011年から置いた(開始の年は資料にない)。"
+  },
+  {
+   "person": "muthukrishna",
+   "place": "Vancouver",
+   "lat": 49.26,
+   "lon": -123.25,
+   "from": 2011.0,
+   "to": 2015.75,
+   "role": "UBC 心理学部。修士(MA、2012年)、博士(PhD、2012〜2015年)。博士論文『The Cultural Brain Hypothesis and the Transmission and Evolution of Culture』(2015年9月授与)。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "確認",
+   "note": "MA と PhD の年は Times Higher Education の CV 欄。UBC に来た年は資料にない(仮置き)。正式な指導委員会の構成は大学の記録で未確認。"
+  },
+  {
+   "person": "muthukrishna",
+   "place": "Cambridge MA (Harvard)",
+   "lat": 42.377,
+   "lon": -71.117,
+   "from": 2015.75,
+   "to": 2016.5,
+   "role": "ハーヴァード大学の人類進化生物学部でポスドク(2015)。",
+   "src": [
+    "muthukrishna0"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "muthukrishna",
+   "place": "London (LSE)",
+   "lat": 51.514,
+   "lon": -0.117,
+   "from": 2016.5,
+   "to": 2027,
+   "role": "LSE の社会心理学部の助教(2016)、心理・行動科学部の助教(2016〜2020。Harvard の Associate、Henrich 研も兼ねる)、2020年に准教授、その後教授。現在は経済心理学の教授で、NYU の教授も兼ねるとある。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "確認",
+   "note": "教授昇進の年は資料にない。"
+  },
+  {
+   "person": "smaldino",
+   "place": "Middletown (Wesleyan)",
+   "lat": 41.556,
+   "lon": -72.658,
+   "from": 1998.7,
+   "to": 2002.5,
+   "role": "Wesleyan 大学で物理の学士(BA、2002年)。",
+   "src": [
+    "smaldino0",
+    "smaldino1"
+   ],
+   "c": "推測",
+   "note": "卒業(2002)の年は CV。入学年は資料にない(仮置き)。大学の所在地(コネチカット州ミドルタウン)は一般的な地理情報。"
+  },
+  {
+   "person": "smaldino",
+   "place": "米国(卒業後の仕事。場所は未確認)",
+   "lat": 39.5,
+   "lon": -98.35,
+   "from": 2002.5,
+   "to": 2005.0,
+   "role": "卒業後は免疫学研究室の技術職を数か月で辞め、録音スタジオや映像関係の仕事などを経る。臨床心理学の博士課程には落ち、病院で精神科の看護助手として働いた(本人の語り)。",
+   "src": [
+    "smaldino1"
+   ],
+   "c": "未確認",
+   "note": "ポッドキャストの自動文字起こしを WebFetch で要約したもの。仕事の場所と年は資料にない。地図は米国の中心に仮置き。"
+  },
+  {
+   "person": "smaldino",
+   "place": "New York",
+   "lat": 40.73,
+   "lon": -73.995,
+   "from": 2005.0,
+   "to": 2007.5,
+   "role": "New School for Social Research で心理学の修士(MA、2007年)。教授に『場違いな学校にいる』と言われ、NYU の認知神経科学の研究室に1年間所属したという。",
+   "src": [
+    "smaldino0",
+    "smaldino1"
+   ],
+   "c": "推測",
+   "note": "MA(2007)の年は CV。入学年とNYUの研究室の時期は資料にない(仮置き)。指導教員は CV の断片では確認できなかった。"
+  },
+  {
+   "person": "smaldino",
+   "place": "Davis",
+   "lat": 38.54,
+   "lon": -121.75,
+   "from": 2007.5,
+   "to": 2011.5,
+   "role": "UC Davis で心理学(Psychobiology)の博士(PhD、2011年)。最新の CV では指導教員は Jeff Schank。",
+   "src": [
+    "smaldino0",
+    "smaldino2"
+   ],
+   "c": "確認",
+   "note": "neurotree には Karen Bales と Richard McElreath も2011年の指導者として載るが、利用者の登録情報で CV と食い違うため、CV を採った。入学年は資料にない(仮置き)。"
+  },
+  {
+   "person": "smaldino",
+   "place": "Baltimore",
+   "lat": 39.33,
+   "lon": -76.62,
+   "from": 2011.5,
+   "to": 2014.5,
+   "role": "Johns Hopkins の Center for Advanced Modeling in the Social, Behavioral, and Health Sciences でポスドク(2011〜2014)。",
+   "src": [
+    "smaldino0",
+    "smaldino3"
+   ],
+   "c": "確認",
+   "note": "月は推測。受入れ教員(Joshua Epstein)は neurotree に載るが、本人の CV では確認できていない。"
+  },
+  {
+   "person": "smaldino",
+   "place": "Davis",
+   "lat": 38.54,
+   "lon": -121.75,
+   "from": 2014.5,
+   "to": 2016.0,
+   "role": "UC Davis の人類学部でポスドク(2014〜2015、CV では受入れ教員は Richard McElreath)。Santa Fe 研究所のプロフィールでは、人類学・政治学・計算機科学の各学部でもポスドクを務め、2016年に UC Merced に着任とある。",
+   "src": [
+    "smaldino0",
+    "smaldino3"
+   ],
+   "c": "推測",
+   "note": "CV は2014〜2015年、Santa Fe 研究所のプロフィールは UC Merced の着任を2016年とする。間の期間は仮置き。"
+  },
+  {
+   "person": "smaldino",
+   "place": "Merced",
+   "lat": 37.366,
+   "lon": -120.424,
+   "from": 2016.0,
+   "to": 2027,
+   "role": "UC Merced の認知情報科学(Cognitive and Information Sciences)の教授。Santa Fe 研究所の External Professor、Stanford の CASBS の Research Affiliate も兼ねる。",
+   "src": [
+    "smaldino0",
+    "smaldino3"
+   ],
+   "c": "確認",
+   "note": "昇進の年は資料にない。"
+  },
+  {
+   "person": "jkendal",
+   "place": "Nottingham",
+   "lat": 52.938,
+   "lon": -1.196,
+   "from": 1994.75,
+   "to": 1997.5,
+   "role": "ノッティンガム大学で生物学の学士(BSc Biology、1997年)。",
+   "src": [
+    "jkendal0"
+   ],
+   "c": "推測",
+   "note": "年(1997)は旧版の教員ページ。入学年は資料にない(仮置き)。指導教員の記載はない。"
+  },
+  {
+   "person": "jkendal",
+   "place": "York",
+   "lat": 53.946,
+   "lon": -1.053,
+   "from": 1997.75,
+   "to": 2000.0,
+   "role": "ヨーク大学で生物計算の修士(MSc Biological Computation、1998年)。",
+   "src": [
+    "jkendal0"
+   ],
+   "c": "推測",
+   "note": "修士の年(1998)は旧版の教員ページ。1998〜2000年の所在は資料にない(ケンブリッジの博士課程の開始まで置いた)。"
+  },
+  {
+   "person": "jkendal",
+   "place": "Cambridge UK",
+   "lat": 52.205,
+   "lon": 0.119,
+   "from": 2000.0,
+   "to": 2003.3,
+   "role": "ケンブリッジ大学動物学科の Sub-Dept. of Animal Behaviour(Madingley)で博士(PhD、2003年)。指導教員は Kevin Laland(Durham のプロフィールでは『Lala』と表記)。論文題目『Social Learning: Mechanisms, Functions and Evolutionary Consequences』(旧版の教員ページ)。",
+   "src": [
+    "jkendal0",
+    "jkendal1"
+   ],
+   "c": "確認",
+   "note": "在籍は ResearchGate の学歴欄(2000年1月〜2003年4月)。博士論文の本文・謝辞は未確認。"
+  },
+  {
+   "person": "jkendal",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "from": 2003.3,
+   "to": 2005.5,
+   "role": "Stanford 大学の Marcus Feldman のもとでポスドク。文化進化の数理モデルを人間について作り、とくに出生力の転換のパターンを、集団内・集団間で調べた。",
+   "src": [
+    "jkendal0"
+   ],
+   "c": "未確認",
+   "note": "プロフィールに年の記載がない。仮置き(Kendal & Ihara の2005年のワーキングペーパー、2006年の共著が Stanford 時代の産物)。"
+  },
+  {
+   "person": "jkendal",
+   "place": "St Andrews",
+   "lat": 56.341,
+   "lon": -2.795,
+   "from": 2005.5,
+   "to": 2007.5,
+   "role": "セント・アンドリューズ大学で Kevin Laland のもと、イトヨの社会学習の実験をする。",
+   "src": [
+    "jkendal0"
+   ],
+   "c": "未確認",
+   "note": "プロフィールに年の記載がない。仮置き(Kendal, Rendell, Pike & Laland のイトヨ論文は2009年)。"
+  },
+  {
+   "person": "jkendal",
+   "place": "Univ. of Durham",
+   "lat": 54.776,
+   "lon": -1.575,
+   "from": 2007.5,
+   "to": 2027,
+   "role": "2007年に RCUK Research Fellowship でダラム大学の人類学部に移り、講師職に移行。現在は教授で、学科の Deputy Head(要約)。",
+   "src": [
+    "jkendal0",
+    "jkendal1"
+   ],
+   "c": "確認",
+   "note": "月は推測。教授昇進の年は資料にない。"
+  },
+  {
+   "person": "bowles",
+   "place": "New Haven",
+   "lat": 41.31,
+   "lon": -72.93,
+   "from": 1939.0,
+   "to": 1960.5,
+   "role": "1939年にニューヘイブンに生まれる。中等教育は Valley Regional High School(コネチカット)と Delhi Public School(ニューデリー)。Yale で1960年に学士(Economic and Political Institutions)。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "推測",
+   "note": "出生地と学歴の年は資料にある。高校とニューデリーの年、Yale 入学の年は資料にない。誕生日は Wikipedia が1月6日と6月1日で食い違う(年のみ確認)。地図はニューヘイブンに置いた。"
+  },
+  {
+   "person": "bowles",
+   "place": "Maiduguri",
+   "lat": 11.8333,
+   "lon": 13.15,
+   "from": 1960.5,
+   "to": 1962.5,
+   "role": "北ナイジェリア政府の education officer(教師)としてマイドゥグリに赴任(1960〜62)。これが博士論文の主題につながった。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "bowles",
+   "place": "Cambridge MA (Harvard)",
+   "lat": 42.377,
+   "lon": -71.117,
+   "from": 1962.5,
+   "to": 1973.0,
+   "role": "Harvard で博士号(1965年)。論文『The Efficient Allocation of Resources in Education: A Planning Model with Applications to Northern Nigeria』。1965〜71年は助教授、1971〜74年は准教授。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "推測",
+   "note": "入学の年は資料にない(ナイジェリアの後として置いた)。准教授の期間(1971〜74)と、UMass の採用(1973)が重なる。1972年に同学部は終身在職権を認めなかった。"
+  },
+  {
+   "person": "bowles",
+   "place": "Amherst",
+   "lat": 42.3868,
+   "lon": -72.53,
+   "from": 1973.0,
+   "to": 2002.5,
+   "role": "UMass Amherst に、Gintis、Resnick、Wolff、Edwards とともに『radical package』として採用される(1973)。2002年から名誉教授。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "bowles",
+   "place": "Siena",
+   "lat": 43.3188,
+   "lon": 11.3308,
+   "from": 2002.5,
+   "to": 2010.5,
+   "role": "Siena 大学(2002〜2010)。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "bowles",
+   "place": "Santa Fe",
+   "lat": 35.687,
+   "lon": -105.938,
+   "from": 2010.5,
+   "to": 2027,
+   "role": "Santa Fe 研究所の Behavioral Sciences Program 所長。CORE の共同創設者でもある。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "未確認",
+   "note": "所長になった年は資料にない(Siena の後として置いた)。"
+  },
+  {
+   "person": "nielsen",
+   "place": "Melbourne (La Trobe)",
+   "lat": -37.721,
+   "lon": 145.048,
+   "from": 2000.0,
+   "to": 2002.5,
+   "role": "La Trobe 大学で博士(2002年)。博士論文『A longitudinal investigation of imitation, pretend play and mirror self-recognition in human infants』。Flinders 大学の理学士と La Trobe の Postgraduate Diploma を経て。",
+   "src": [
+    "nielsen1"
+   ],
+   "c": "未確認",
+   "note": "博士課程の開始年は資料にない。2000年の共著論文(Nielsen & Dissanayake)があることから置いた。指導教員は資料に明記がなく、Cheryl Dissanayake との共著が多いことからの推測(未確認)。"
+  },
+  {
+   "person": "nielsen",
+   "place": "Brisbane",
+   "lat": -27.4975,
+   "lon": 153.0137,
+   "from": 2002.5,
+   "to": 2027,
+   "role": "2002年にクイーンズランド大学の博士研究員として着任。現在は School of Psychology の Professor。ヨハネスブルグ大学の Senior Research Associate も兼ねる。",
+   "src": [
+    "nielsen0",
+    "nielsen1"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "csibra",
+   "place": "Budapest",
+   "lat": 47.5,
+   "lon": 19.05,
+   "from": 1958.0,
+   "to": 1998.8,
+   "role": "ブダペストで学び(Eötvös Loránd 大学、終了年1995)、博士号を取る。1991年には István Czigler と ERP の論文を書いた。1995年の Gergely との Cognition 論文など。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "推測",
+   "note": "生年は Wikidata(利用者編集型で裏付けにならない)だけの記載。ENS の講師紹介は『ブダペストで博士号』とする。大学入学までの経歴・博士論文の題目・指導教員は資料で確認できなかった。"
+  },
+  {
+   "person": "csibra",
+   "place": "London (Birkbeck)",
+   "lat": 51.525,
+   "lon": -0.134,
+   "from": 1998.8,
+   "to": 2008.0,
+   "role": "ロンドンの MRC 認知発達ユニットと Birkbeck の Centre for Brain and Cognitive Development で働く(1998年ごろ〜)。Mark Johnson は、乳児 EEG/ERP の研究室を作るためにブダペストから Csibra を採用したと自身の CV に書いている。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "推測",
+   "note": "Wikidata は Birkbeck 着任を1998年10月とする(利用者編集型)。着任の経緯は Johnson の CV の記述。"
+  },
+  {
+   "person": "csibra",
+   "place": "Budapest (CEU)",
+   "lat": 47.5,
+   "lon": 19.05,
+   "from": 2008.0,
+   "to": 2027,
+   "role": "2008年に CEU(Cognitive Science、Cognitive Development Center)へ移り、ブダペストに戻る。2011年に Gergely とともに Jean Nicod 賞。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "gergely",
+   "place": "Budapest",
+   "lat": 47.5,
+   "lon": 19.05,
+   "from": 1953.87,
+   "to": 1975.7,
+   "role": "1953年11月14日にブダペストに生まれる(ハンガリーと米国の国籍)。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "推測",
+   "note": "CV の要約(WebFetch)。少年期の居住は資料にない。"
+  },
+  {
+   "person": "gergely",
+   "place": "London (LSE)",
+   "lat": 51.514,
+   "lon": -0.117,
+   "from": 1975.7,
+   "to": 1978.7,
+   "role": "LSE で社会心理学の学士(B.Sc.、1975〜78)。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "gergely",
+   "place": "London (UCL)",
+   "lat": 51.525,
+   "lon": -0.134,
+   "from": 1978.7,
+   "to": 1980.7,
+   "role": "UCL で M.Phil.(1978〜80)。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "gergely",
+   "place": "New York",
+   "lat": 40.73,
+   "lon": -73.995,
+   "from": 1980.7,
+   "to": 1985.7,
+   "role": "Columbia 大学の Experimental Psycholinguistics Program(1980〜85)。博士論文(1986)は『Discourse integrational processes in speech comprehension. A study in comparative psycholinguistics.』。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "月は推測。指導教員は CV の要約に記載がない。"
+  },
+  {
+   "person": "gergely",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "from": 1985.7,
+   "to": 1986.5,
+   "role": "Stanford で Sloan 博士研究員(1985〜86)。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "月は推測。Columbia の博士号は1986年。"
+  },
+  {
+   "person": "gergely",
+   "place": "Budapest",
+   "lat": 47.5,
+   "lon": 19.05,
+   "from": 1986.5,
+   "to": 2008.0,
+   "role": "ハンガリー科学アカデミー言語学研究所の研究員(1986〜89)。1997年に HIETE 大学の臨床児童心理学の資格を得る。1997〜2008年に同アカデミー心理学研究所の発達研究部門長。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "HIETE の資格の年は CEU のプロフィールが1977年とし、食い違う(誤記の可能性)。"
+  },
+  {
+   "person": "gergely",
+   "place": "Berkeley",
+   "lat": 37.872,
+   "lon": -122.26,
+   "from": 1987.0,
+   "to": 1989.0,
+   "role": "Berkeley の Summers Visiting(1987〜89)。John S. Watson との共著がある。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "毎夏の滞在と資料にある。1991〜96年にも続く。",
+   "secondary": true
+  },
+  {
+   "person": "gergely",
+   "place": "Rochester",
+   "lat": 43.128,
+   "lon": -77.629,
+   "from": 1989.7,
+   "to": 1990.5,
+   "role": "Rochester の客員(1989〜90)。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "月は推測。",
+   "visit": true
+  },
+  {
+   "person": "gergely",
+   "place": "Berkeley",
+   "lat": 37.872,
+   "lon": -122.26,
+   "from": 1991.0,
+   "to": 1996.0,
+   "role": "Berkeley の Summers Visiting(1991〜96)。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "毎夏の滞在と資料にある。",
+   "secondary": true
+  },
+  {
+   "person": "gergely",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "from": 2007.0,
+   "to": 2008.0,
+   "role": "Stanford の CASBS(Center for Advanced Study in the Behavioral Sciences)に滞在(2007〜08)。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認",
+   "note": "月は推測。",
+   "visit": true
+  },
+  {
+   "person": "gergely",
+   "place": "Budapest (CEU)",
+   "lat": 47.5,
+   "lon": 19.05,
+   "from": 2008.0,
+   "to": 2027,
+   "role": "2008年から CEU の教授。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "acerbi",
+   "place": "Siena",
+   "lat": 43.3188,
+   "lon": 11.3308,
+   "from": 2002.0,
+   "to": 2004.0,
+   "role": "シエナ大学で哲学の修士(MA、cum laude、2002年)。のち同大学の人類学の博士課程(民族人類学研究法 MREA)。",
+   "src": [
+    "acerbi3"
+   ],
+   "c": "推測",
+   "note": "入学年は資料にない。修士の年(2002)から置いた。"
+  },
+  {
+   "person": "acerbi",
+   "place": "Rome",
+   "lat": 41.9,
+   "lon": 12.51,
+   "from": 2004.0,
+   "to": 2007.5,
+   "role": "ローマの ISTC-CNR(人工生命・ロボティクス研究室)の研究助手(2004〜2007)。2007年にシエナ大学で人類学の博士号(PhD)。博士論文『La natura della cultura. Modelli simulativi dell'apprendimento sociale』(2007)。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認",
+   "note": "博士論文の PDF は取得できず、謝辞は未読。指導教員は確認できていない(Domenico Parisi との共著があり、事実上の師だった可能性を資料の筆者は推測)。"
+  },
+  {
+   "person": "acerbi",
+   "place": "Leipzig",
+   "lat": 51.32,
+   "lon": 12.4,
+   "from": 2007.5,
+   "to": 2008.5,
+   "role": "ライプツィヒの MPI 進化人類学研究所でポスドク(2007〜2008)。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認",
+   "note": "月は推測。受入れ研究者は資料にない。"
+  },
+  {
+   "person": "acerbi",
+   "place": "Stockholm",
+   "lat": 59.365,
+   "lon": 18.058,
+   "from": 2008.5,
+   "to": 2013.0,
+   "role": "ストックホルム大学の文化進化研究センターでポスドク(2008〜2012)。ボローニャ大学でも並行してポスドク。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認",
+   "note": "月は推測。センターは Magnus Enquist が2007年に設立。"
+  },
+  {
+   "person": "acerbi",
+   "place": "Bologna",
+   "lat": 44.4949,
+   "lon": 11.3426,
+   "from": 2008.5,
+   "to": 2013.0,
+   "role": "ボローニャ大学でポスドク(2008〜2012)。ストックホルムと並行。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認",
+   "note": "拠点の移動ではなく兼務として表示。",
+   "secondary": true
+  },
+  {
+   "person": "acerbi",
+   "place": "Bristol",
+   "lat": 51.455,
+   "lon": -2.603,
+   "from": 2013.0,
+   "to": 2015.0,
+   "role": "Bristol 大学の考古学・人類学部の Newton Research Fellow(2013〜2014、題目『Cultural Evolution Online』)。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認",
+   "note": "受入れ研究者は資料にない。"
+  },
+  {
+   "person": "acerbi",
+   "place": "Eindhoven",
+   "lat": 51.44,
+   "lon": 5.48,
+   "from": 2015.0,
+   "to": 2019.0,
+   "role": "エイントホーフェン工科大学(2015〜2019)。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "acerbi",
+   "place": "London (Brunel)",
+   "lat": 51.532,
+   "lon": -0.472,
+   "from": 2019.0,
+   "to": 2023.0,
+   "role": "Brunel 大学ロンドンの講師(2019〜2023)。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "acerbi",
+   "place": "Trento",
+   "lat": 46.067,
+   "lon": 11.121,
+   "from": 2023.0,
+   "to": 2027,
+   "role": "トレント大学の社会学・社会調査学部で助教、2025年から准教授。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bandura",
+   "place": "Mundare",
+   "lat": 53.5833,
+   "lon": -112.3333,
+   "from": 1925.9,
+   "to": 1946.0,
+   "role": "1925年12月4日にアルバータ州 Mundare に生まれる。ポーランド人の父とウクライナ人の母のもと、移民の農村で育つ。",
+   "src": [
+    "bandura0",
+    "bandura1"
+   ],
+   "c": "推測",
+   "note": "出生地と誕生日は資料にある。UBC に入る年は資料にない(1949年の卒業から置いた)。きょうだい数は Stanford の訃報が7人、Pajares などが6人と食い違う。"
+  },
+  {
+   "person": "bandura",
+   "place": "Vancouver",
+   "lat": 49.26,
+   "lon": -123.25,
+   "from": 1946.0,
+   "to": 1949.5,
+   "role": "UBC(ブリティッシュ・コロンビア大学)で学士(BA、1949年)。通学の相乗りの時間に合わせて取れる授業を探し、入門心理学に出会ったとされる。",
+   "src": [
+    "bandura0",
+    "bandura1"
+   ],
+   "c": "推測",
+   "note": "入学年は資料にない(仮置き)。この偶然の出会いは Pajares と百科事典の伝記にあり、本人もそう語っていると、WebFetch の要約は伝える。"
+  },
+  {
+   "person": "bandura",
+   "place": "Iowa City",
+   "lat": 41.6611,
+   "lon": -91.536,
+   "from": 1949.5,
+   "to": 1952.7,
+   "role": "Iowa 大学で修士(1951年)と臨床心理学の博士(1952年)。指導教員は Arthur Benton が有力(Wikipedia、Pajares、EBSCO が一致)。博士論文『A study of some of the psychological processes associated with the Rorschach white space response』。",
+   "src": [
+    "bandura0",
+    "bandura1"
+   ],
+   "c": "確認",
+   "note": "Kenneth Spence は Iowa の心理学科を率いた人物で、Wikipedia は指導教員ではなく影響を与えた共同研究者の扱い。Benton は神経心理学者で、実際の関係の深さは確認できていない。月は推測。"
+  },
+  {
+   "person": "bandura",
+   "place": "Wichita",
+   "lat": 37.6872,
+   "lon": -97.3301,
+   "from": 1952.7,
+   "to": 1953.5,
+   "role": "カンザス州 Wichita Guidance Center でポスドク。所長は Joseph Brewer。",
+   "src": [
+    "bandura0"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "bandura",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "from": 1953.5,
+   "to": 2010.5,
+   "role": "Stanford 大学に着任(1953)。最初は1年間の臨時講師で、その後 Robert Sears から助教授の職を提示されたと Pajares は書く。2010年に退職するまで在籍した。",
+   "src": [
+    "bandura0",
+    "bandura1"
+   ],
+   "c": "確認",
+   "note": "月は推測。"
+  },
+  {
+   "person": "bandura",
+   "place": "Stanford (退職後)",
+   "lat": 37.43,
+   "lon": -122.17,
+   "from": 2010.5,
+   "to": 2021.6,
+   "role": "2010年の退職後。2021年7月26日に自宅で亡くなる(Stanford の訃報)。",
+   "src": [
+    "bandura1",
+    "bandura3"
+   ],
+   "c": "未確認",
+   "note": "退職後の居住地と自宅の所在地は資料にない。地図は Stanford に仮置き。"
+  },
+  {
+   "person": "ihara",
+   "place": "Tokyo",
+   "lat": 35.713,
+   "lon": 139.762,
+   "from": 1992.25,
+   "to": 2001.6,
+   "role": "東京大学。教養学部理科2類(1992〜94)、理学部生物学科(1994〜96)、大学院理学系研究科 生物科学専攻の生態人類学研究室(1996〜2001)。博士論文『A theoretical study on evolution of mating strategy』(2001年、博士(理学))。",
+   "src": [
+    "ihara0"
+   ],
+   "c": "確認",
+   "note": "researchmap の学歴欄(1996〜2001年は一括表記で、修士・博士の区切りは未確認)。指導教員名の記載はない。"
+  },
+  {
+   "person": "ihara",
+   "place": "Kyoto (日文研)",
+   "lat": 35.026,
+   "lon": 135.781,
+   "from": 2000.85,
+   "to": 2000.95,
+   "role": "2000年11月、日文研(国際日本文化研究センター)の国際シンポジウム『Human Mate Choice and Prehistoric Marital Networks』で、MHC と配偶者選択についての論文を発表(報告書に収録)。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "推測",
+   "note": "シンポジウムの開催地(京都の日文研)は、タブの記述から。滞在の日数は資料にないので短く置いた。",
+   "visit": true
+  },
+  {
+   "person": "ihara",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "from": 2001.6,
+   "to": 2004.2,
+   "role": "Stanford 大学の Feldman Lab でポスドク(2001年8月〜2004年3月)。ここで文化進化の理論に入ったと見られる。",
+   "src": [
+    "ihara0",
+    "ihara2"
+   ],
+   "c": "確認",
+   "note": "『文化進化の理論に入った』は資料の筆者の見方。"
+  },
+  {
+   "person": "ihara",
+   "place": "Tokyo",
+   "lat": 35.713,
+   "lon": 139.762,
+   "from": 2004.2,
+   "to": 2027,
+   "role": "東京大学 理学系研究科の講師(2004年3月〜)、2021年5月から准教授。",
+   "src": [
+    "ihara0"
+   ],
+   "c": "確認"
   }
  ],
  "events": [
@@ -9084,6 +10349,664 @@
    ],
    "c": "確認",
    "note": "小林が数理モデルの担当として加わっていると思われる、というのは資料の推測。"
+  },
+  {
+   "id": "e1998mesoudi_plotkin",
+   "year": 1998,
+   "when": "1998年",
+   "place": "London (UCL)",
+   "lat": 51.525,
+   "lon": -0.134,
+   "people": [
+    "mesoudi",
+    "plotkin"
+   ],
+   "kind": "師事",
+   "title": "Mesoudi — UCLの学部で、Plotkin の指導",
+   "text": "CV の要約では、UCL の心理学の学士(1998〜2001)の指導教員は Henry Plotkin。本人が Plotkin に言及しているかは資料では確認できていない(進化認識論の影響は、資料の筆者の連想にすぎない)。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "推測",
+   "note": "CV の要約(原文は未確認)。"
+  },
+  {
+   "id": "e2002mesoudi_whiten_laland",
+   "year": 2002,
+   "when": "2002年",
+   "place": "St Andrews",
+   "lat": 56.341,
+   "lon": -2.795,
+   "people": [
+    "mesoudi",
+    "whiten",
+    "laland"
+   ],
+   "kind": "師事",
+   "title": "Mesoudi — Whiten と Laland のもとで博士課程",
+   "text": "セント・アンドリューズ大学の博士課程(2002〜2005)。リポジトリの指導教員欄に Whiten と Laland の2名が載る。CV の要約では主指導が Whiten、副指導が Laland。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "主副の別は CV の要約(原文は未確認)。"
+  },
+  {
+   "id": "e2006mesoudi_bbs",
+   "year": 2006,
+   "when": "2006年",
+   "place": "St Andrews",
+   "lat": 56.341,
+   "lon": -2.795,
+   "people": [
+    "mesoudi",
+    "whiten",
+    "laland"
+   ],
+   "kind": "論文",
+   "title": "Mesoudi, Whiten & Laland — 『Towards a unified science of cultural evolution』(BBS)",
+   "text": "文化進化の統一的な科学を提案した Behavioral and Brain Sciences の論文。本人はこの論文を、博士論文の第A部(文化進化の統一的な科学の構想)の流れの目標提案とも位置づけている、と資料にある。",
+   "src": [
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "BBS の著者欄とタイトルで確認(資料)。地図の位置は博士課程を取ったセント・アンドリューズ。"
+  },
+  {
+   "id": "e2008mesoudi_whiten",
+   "year": 2008,
+   "when": "2008年",
+   "place": "St Andrews",
+   "lat": 56.341,
+   "lon": -2.795,
+   "people": [
+    "mesoudi",
+    "whiten"
+   ],
+   "kind": "論文",
+   "title": "Mesoudi & Whiten / Whiten & Mesoudi — 社会的学習の実験のレビュー",
+   "text": "Mesoudi & Whiten (2008) は成人の文化伝達実験のレビュー、Whiten & Mesoudi (2008) は動物の社会的拡散実験のレビュー。",
+   "src": [
+    "mesoudi2"
+   ],
+   "c": "確認",
+   "note": "地図の位置は Whiten の所属(セント・アンドリューズ)。"
+  },
+  {
+   "id": "e2015mesoudi_acerbi",
+   "year": 2015,
+   "when": "2015年",
+   "place": "Exeter",
+   "lat": 50.726,
+   "lon": -3.527,
+   "people": [
+    "mesoudi",
+    "acerbi"
+   ],
+   "kind": "論文",
+   "title": "Acerbi & Mesoudi — 『If we are all cultural Darwinians what's the fuss about?』",
+   "text": "Biology & Philosophy の論文。文化進化の議論を整理した共著。",
+   "src": [
+    "acerbi3"
+   ],
+   "c": "確認",
+   "note": "出典は Acerbi のタブ。地図の位置は Mesoudi の所属。"
+  },
+  {
+   "id": "e2022mesoudi_acerbi",
+   "year": 2022,
+   "when": "2022年",
+   "place": "Exeter",
+   "lat": 50.726,
+   "lon": -3.527,
+   "people": [
+    "mesoudi",
+    "acerbi"
+   ],
+   "kind": "刊行",
+   "title": "『Individual-based models of cultural evolution』(2022)",
+   "text": "Acerbi と Mesoudi の共著の本(個体ベースモデルによる文化進化)。",
+   "src": [
+    "acerbi3"
+   ],
+   "c": "確認",
+   "note": "出典は Acerbi のタブ。地図の位置は Mesoudi の所属。"
+  },
+  {
+   "id": "e2015muthukrishna_henrich",
+   "year": 2015,
+   "when": "2015年",
+   "place": "Vancouver",
+   "lat": 49.26,
+   "lon": -123.25,
+   "people": [
+    "muthukrishna",
+    "henrich"
+   ],
+   "kind": "師事",
+   "title": "Muthukrishna — Henrich のもとで博士号(UBC)",
+   "text": "UBC 心理学部の記事で本人は、『Joe Henrich、Mark Schaller、Steve Heine が主要なメンターだった』と述べている。Many Minds の紹介文は、UBC で PhD を取り Joseph Henrich に指導された、とする。UBC を選ぶ決め手は、Mark Schaller の編著書を見つけ、Henrich と Heine に会ったことだった。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "推測",
+   "note": "Henrich が主指導だった点は番組側の紹介と本人の記事で、大学の公式記録では未確認(正式な指導委員会の構成も不明)。"
+  },
+  {
+   "id": "e2016muthukrishna_henrich",
+   "year": 2016,
+   "when": "2016年",
+   "place": "Cambridge MA (Harvard)",
+   "lat": 42.377,
+   "lon": -71.117,
+   "people": [
+    "muthukrishna",
+    "henrich"
+   ],
+   "kind": "論文",
+   "title": "Muthukrishna & Henrich — 『Innovation in the collective brain』",
+   "text": "Henrich との共著論文。Henrich は最も多い共著者。博士論文の『Cultural Brain Hypothesis』は、Muthukrishna、Doebeli、Chudek、Henrich の4名の論文でもある。",
+   "src": [
+    "muthukrishna1",
+    "muthukrishna2"
+   ],
+   "c": "確認",
+   "note": "地図の位置は Muthukrishna のポスドク先(ハーヴァード、Henrich 研)。Doebeli・Chudek はこのゲームにはいない。"
+  },
+  {
+   "id": "e2016muthukrishna_morgan",
+   "year": 2016,
+   "when": "2016年",
+   "place": "Cambridge MA (Harvard)",
+   "lat": 42.377,
+   "lon": -71.117,
+   "people": [
+    "muthukrishna",
+    "morgan",
+    "henrich"
+   ],
+   "kind": "論文",
+   "title": "Muthukrishna, Morgan & Henrich — 『The when and who of social learning and conformist transmission』",
+   "text": "いつ・誰から学ぶか、同調的伝達についての論文。Thomas Morgan は St Andrews の生物学で博士号を取った人(ASU の CV)。",
+   "src": [
+    "muthukrishna2"
+   ],
+   "c": "確認",
+   "note": "地図の位置は Henrich 研(ハーヴァード)。"
+  },
+  {
+   "id": "e2013smaldino_mcelreath",
+   "year": 2013,
+   "when": "2013年",
+   "place": "Davis",
+   "lat": 38.54,
+   "lon": -121.75,
+   "people": [
+    "smaldino",
+    "mcelreath"
+   ],
+   "kind": "論文",
+   "title": "Smaldino, Schank & McElreath — 『Increased costs of cooperation help cooperators in the long run』",
+   "text": "協力のコストが上がるほど、長期的には協力者に有利になる、という論文(American Naturalist)。Schank は博士の指導教員で、McElreath はのちのポスドクの受入れ教員。",
+   "src": [
+    "smaldino0",
+    "smaldino3"
+   ],
+   "c": "確認",
+   "note": "McElreath は neurotree に2011年の博士の指導者としても載るが、本人の CV では指導教員は Schank。"
+  },
+  {
+   "id": "e2014smaldino_mcelreath",
+   "year": 2014,
+   "when": "2014年",
+   "place": "Davis",
+   "lat": 38.54,
+   "lon": -121.75,
+   "people": [
+    "smaldino",
+    "mcelreath"
+   ],
+   "kind": "師事",
+   "title": "Smaldino — McElreath のもとでポスドク(UC Davis)",
+   "text": "2014〜2015年に UC Davis の人類学部でポスドク。CV の記載では受入れ教員は Richard McElreath。Santa Fe 研究所のプロフィールでは、人類学・政治学・計算機科学の各学部でもポスドクを務めたとある。",
+   "src": [
+    "smaldino0",
+    "smaldino3"
+   ],
+   "c": "確認",
+   "note": "期間は CV(2014〜2015)と Santa Fe 研究所の記述(着任2016)で食い違い。"
+  },
+  {
+   "id": "e2016smaldino_mcelreath",
+   "year": 2016,
+   "when": "2016年",
+   "place": "Davis",
+   "lat": 38.54,
+   "lon": -121.75,
+   "people": [
+    "smaldino",
+    "mcelreath"
+   ],
+   "kind": "論文",
+   "title": "Smaldino & McElreath — 『The Natural Selection of Bad Science』",
+   "text": "科学の研究の質を、自然淘汰の枠組みで論じた有名な論文。",
+   "src": [
+    "smaldino0",
+    "smaldino3"
+   ],
+   "c": "確認",
+   "note": "地図の位置は Smaldino のポスドク先(UC Davis)。"
+  },
+  {
+   "id": "e2000jkendal_laland",
+   "year": 2000,
+   "when": "2000年",
+   "place": "Cambridge UK",
+   "lat": 52.205,
+   "lon": 0.119,
+   "people": [
+    "jkendal",
+    "laland"
+   ],
+   "kind": "師事",
+   "title": "J. Kendal — Laland のもとで博士課程(ケンブリッジ)",
+   "text": "ケンブリッジの動物学の Sub-Dept. of Animal Behaviour で、Kevin Laland(『Lala』)の指導を受けて博士課程(2000〜2003)。研究はグッピーの社会学習の実験と、社会学習が進化する条件を調べる数理モデル。Laland & Kendal (2003)『What the models say about animal social learning』もある。",
+   "src": [
+    "jkendal0",
+    "jkendal1",
+    "jkendal2"
+   ],
+   "c": "確認",
+   "note": "博士論文の本文・謝辞は未確認(題目は旧版の教員ページのみ)。"
+  },
+  {
+   "id": "e2005jkendal_ihara",
+   "year": 2005,
+   "when": "2005年",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "people": [
+    "jkendal",
+    "ihara"
+   ],
+   "kind": "共著",
+   "title": "Kendal & Ihara — 少子化を教育の選好と社会的伝達で扱うワーキングペーパー",
+   "text": "Morrison Institute のワーキングペーパー(2005)。少子化を、教育の選好と社会的伝達で扱った研究。のち Denton, Kendal, Ihara & Feldman (2023) として刊行。",
+   "src": [
+    "jkendal2",
+    "ihara2"
+   ],
+   "c": "確認",
+   "note": "Stanford 時代の同僚(Ihara)。"
+  },
+  {
+   "id": "e2006jkendal_feldman",
+   "year": 2006,
+   "when": "2006年",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "people": [
+    "jkendal",
+    "feldman"
+   ],
+   "kind": "論文",
+   "title": "Borenstein, Kendal & Feldman — 『Cultural niche construction in a metapopulation』",
+   "text": "Theoretical Population Biology の論文。Stanford の Feldman のもとでの数理モデルの産物の一つ。",
+   "src": [
+    "jkendal2"
+   ],
+   "c": "確認",
+   "note": "Borenstein はこのゲームにはいない。"
+  },
+  {
+   "id": "e2009jkendal_sticklebacks",
+   "year": 2009,
+   "when": "2009年",
+   "place": "St Andrews",
+   "lat": 56.341,
+   "lon": -2.795,
+   "people": [
+    "jkendal",
+    "rendell",
+    "laland"
+   ],
+   "kind": "論文",
+   "title": "Kendal, Rendell, Pike & Laland — イトヨの『hill-climbing』社会学習戦略",
+   "text": "『Nine-spined sticklebacks deploy a hill-climbing social learning strategy』。イトヨの社会学習の実験。冒頭は、社会学習戦略(いつ・誰から学ぶか)を Boyd & Richerson (1985)、Rogers (1988)、Giraldeau ら (2002) の枠組みで始めている。",
+   "src": [
+    "jkendal2"
+   ],
+   "c": "確認",
+   "note": "Pike はこのゲームにはいない。枠組みの引用の仕方からの解釈は、資料の筆者の推測を含む。"
+  },
+  {
+   "id": "e2011jkendal_niche",
+   "year": 2011,
+   "when": "2011年",
+   "place": "Univ. of Durham",
+   "lat": 54.776,
+   "lon": -1.575,
+   "people": [
+    "jkendal",
+    "laland",
+    "feldman"
+   ],
+   "kind": "論文",
+   "title": "Laland, Odling-Smee, Feldman & Kendal — 『Conceptual barriers to progress within evolutionary biology』",
+   "text": "Foundations of Science の論文。同じ年、Kendal は Odling-Smee、Tehrani と Phil Trans B の特集『Human niche construction in interdisciplinary focus』(2011)を編んだ。",
+   "src": [
+    "jkendal2"
+   ],
+   "c": "確認",
+   "note": "Odling-Smee・Tehrani はこのゲームにはいない。"
+  },
+  {
+   "id": "e2023jkendal_denton",
+   "year": 2023,
+   "when": "2023年",
+   "place": "Univ. of Durham",
+   "lat": 54.776,
+   "lon": -1.575,
+   "people": [
+    "jkendal",
+    "ihara",
+    "feldman"
+   ],
+   "kind": "論文",
+   "title": "Denton, Kendal, Ihara & Feldman — 少子化の教育・社会的伝達のモデル",
+   "text": "2005年の Kendal & Ihara のワーキングペーパーの内容にあたる研究の刊行。Stanford 時代の縁が続いている。",
+   "src": [
+    "jkendal2",
+    "ihara2"
+   ],
+   "c": "推測",
+   "note": "『ワーキングペーパーが2023年の論文として刊行された』というのは資料の記述。論文の題は資料に書かれていない。"
+  },
+  {
+   "id": "e1997bowles_boyd_henrich",
+   "year": 1997,
+   "when": "1997年",
+   "place": "Amherst",
+   "lat": 42.3868,
+   "lon": -72.53,
+   "people": [
+    "bowles",
+    "boyd",
+    "henrich"
+   ],
+   "kind": "共同研究",
+   "title": "MacArthur の Norms and Preferences ネットワーク",
+   "text": "Price の書評は、Henrich、Boyd、Bowles、Camerer、Fehr、Gintis が編んだ二冊(『Foundations of Human Sociality』ほか)を、このネットワークの成果と位置づけている。Boyd の CV には、1997〜2008年に MacArthur の Preferences Project の共同ディレクターとある。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "推測",
+   "note": "年(1997)は Boyd の CV の記載からの仮置き。Bowles 自身の参加時期は資料にない。Richerson との共同研究は確認できていない(『A Cooperative Species』の謝辞に名前が出るだけ)。"
+  },
+  {
+   "id": "e2016nielsen_whiten",
+   "year": 2016,
+   "when": "2016年",
+   "place": "Brisbane",
+   "lat": -27.4975,
+   "lon": 153.0137,
+   "people": [
+    "nielsen",
+    "whiten"
+   ],
+   "kind": "共著",
+   "title": "Nielsen と Mushin、Tomaselli、Whiten の共著(2016)",
+   "text": "ARC Discovery Project(DP140101410)の支援を受けた研究で、Whiten は Templeton 財団の助成を受けている。2021年、2023年、2025年、2026年の論文にも Whiten の名が並ぶ。",
+   "src": [
+    "nielsen1"
+   ],
+   "c": "確認",
+   "note": "地図の位置は Nielsen の所属(UQ)。論文の題は資料に書かれていない。"
+  },
+  {
+   "id": "e2016nielsen_haun",
+   "year": 2016,
+   "when": "2016年",
+   "place": "Brisbane",
+   "lat": -27.4975,
+   "lon": 153.0137,
+   "people": [
+    "nielsen",
+    "haun"
+   ],
+   "kind": "論文",
+   "title": "Nielsen & Haun — 『Why developmental psychology is incomplete without comparative and cross-cultural perspectives』",
+   "text": "発達心理学に、比較・異文化の視点を取り込む立場を示した論文。誰に影響されたかは書かれていない。",
+   "src": [
+    "nielsen1"
+   ],
+   "c": "確認",
+   "note": "地図の位置は Nielsen の所属(UQ)。"
+  },
+  {
+   "id": "e1995csibra_gergely",
+   "year": 1995,
+   "when": "1995年",
+   "place": "Budapest",
+   "lat": 47.5,
+   "lon": 19.05,
+   "people": [
+    "csibra",
+    "gergely"
+   ],
+   "kind": "共著",
+   "title": "Gergely, Nádasdy, Csibra & Bíró — 『Taking the intentional stance at 12 months of age』(Cognition)",
+   "text": "Gergely と Csibra は、この Cognition 論文(1995)以来の長期の共同研究者。のち natural pedagogy(2009年 TICS、2011年 Phil Trans B)をまとめる。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認",
+   "note": "Nádasdy・Bíró はこのゲームにはいない。"
+  },
+  {
+   "id": "e2009gergely_pedagogy",
+   "year": 2009,
+   "when": "2009年",
+   "place": "Budapest (CEU)",
+   "lat": 47.5,
+   "lon": 19.05,
+   "people": [
+    "csibra",
+    "gergely"
+   ],
+   "kind": "論文",
+   "title": "Csibra & Gergely — natural pedagogy(TICS 2009、Phil Trans B 2011)",
+   "text": "natural pedagogy 理論をまとめた論文。Gergely の2010年の Collège de France の講演資料では、模倣の枠組みとしてミーム論(Dawkins、Blackmore、Dennett)、文化進化論(Boyd & Richerson、Donald)、Meltzoff の『like-me』モデル、Sperber の問題を並べ、natural pedagogy をその対案として位置づけていることが読み取れる。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認",
+   "note": "講演資料の読み取りは資料の筆者の解釈。"
+  },
+  {
+   "id": "e2010csibra_sperber",
+   "year": 2010,
+   "when": "2010年",
+   "place": "Budapest (CEU)",
+   "lat": 47.5,
+   "lon": 19.05,
+   "people": [
+    "csibra",
+    "sperber"
+   ],
+   "kind": "論文",
+   "title": "Csibra — Sperber & Wilson の用語を使う(Mind & Language 2010)",
+   "text": "Csibra は Mind & Language 2010 で、Sperber & Wilson の関連性理論の用語(informative intention と communicative intention)を使っている。Sperber & Wilson (2025) も natural pedagogy 理論を論じている。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認",
+   "note": "Sperber との直接の共同研究ではない。"
+  },
+  {
+   "id": "e2011csibra_gergely_nicod",
+   "year": 2011,
+   "when": "2011年",
+   "place": "Budapest (CEU)",
+   "lat": 47.5,
+   "lon": 19.05,
+   "people": [
+    "csibra",
+    "gergely"
+   ],
+   "kind": "学会",
+   "title": "Csibra と Gergely が、Jean Nicod 賞を共同受賞",
+   "text": "natural pedagogy をめぐる共同研究で、2011年に Jean Nicod 賞を受ける(ENS の講師紹介と CEU の記事)。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認",
+   "note": "賞の授与地は資料にない。地図は二人の所属(ブダペスト)に置いた。CEU の記事は取得できなかったと資料にある。"
+  },
+  {
+   "id": "e2016heyes_born_pupils",
+   "year": 2016,
+   "when": "2016年",
+   "place": "Oxford",
+   "lat": 51.76,
+   "lon": -1.26,
+   "people": [
+    "csibra",
+    "gergely",
+    "heyes"
+   ],
+   "kind": "論争",
+   "title": "Heyes — 『Born pupils? Natural pedagogy and cultural pedagogy』(2016)",
+   "text": "Cecilia Heyes が、natural pedagogy を批判する論文を書く。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認",
+   "note": "地図の位置は批判する側(Heyes)の所属(オックスフォード)。批判の中身は資料に書かれていない。"
+  },
+  {
+   "id": "e2016acerbi_tennie",
+   "year": 2016,
+   "when": "2016年",
+   "place": "Eindhoven",
+   "lat": 51.44,
+   "lon": 5.48,
+   "people": [
+    "acerbi",
+    "tennie"
+   ],
+   "kind": "論文",
+   "title": "Acerbi, Tennie ほか(2016、J Comp Psychol)",
+   "text": "Claudio Tennie と、Journal of Comparative Psychology の論文を共著で出す。",
+   "src": [
+    "acerbi3"
+   ],
+   "c": "確認",
+   "note": "論文の題は資料に書かれていない。"
+  },
+  {
+   "id": "e1996ihara_aoki",
+   "year": 1996,
+   "when": "1996年",
+   "place": "Tokyo",
+   "lat": 35.713,
+   "lon": 139.762,
+   "people": [
+    "ihara",
+    "aoki"
+   ],
+   "kind": "同所(候補)",
+   "title": "井原泰雄と青木健一 — 東大の生物科学専攻",
+   "text": "Ihara & Aoki (1999) は Univ Tokyo Dept Biol Sci の2名の共著。Ihara, Aoki ら5名による HLA と配偶者選択の論文(2000年)の著者所属も、同じ生物科学専攻だった。青木健一は東大理学部の助教授(1989年度〜)、1997年度から教授で、研究課題に『遺伝子・文化の共進化に関する理論集団遺伝学的研究』がある。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "推測",
+   "note": "青木が井原の指導教員だったというのは、共著関係からの資料の筆者の推測(確認できていない)。『生態人類学研究室』を誰が主宰していたかも未確認。"
+  },
+  {
+   "id": "e1999ihara_aoki",
+   "year": 1999,
+   "when": "1999年",
+   "place": "Tokyo",
+   "lat": 35.713,
+   "lon": 139.762,
+   "people": [
+    "ihara",
+    "aoki"
+   ],
+   "kind": "論文",
+   "title": "Ihara & Aoki — 男性の選り好みの性淘汰(1999)",
+   "text": "男性による選り好みの性淘汰を、一夫一妻と一夫多妻の人類集団で扱った論文。Kirkpatrick (1982) 型の多遺伝子座モデルを使ったと、後続研究が評価している。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "確認"
+  },
+  {
+   "id": "e2001ihara_feldman",
+   "year": 2001,
+   "when": "2001年",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "people": [
+    "ihara",
+    "feldman"
+   ],
+   "kind": "師事",
+   "title": "井原泰雄 — Feldman 研のポスドク(Stanford)",
+   "text": "2001年8月〜2004年3月に Stanford の Feldman Lab でポスドク。Aoki は Feldman と共著論文があり(例:Aoki, Lehmann & Feldman 2011)、Aoki 研から Feldman 研という流れは自然、と資料の筆者は見ている。",
+   "src": [
+    "ihara0",
+    "ihara2"
+   ],
+   "c": "確認",
+   "note": "『Aoki 研 → Feldman 研』は資料の筆者の見方(推測)。"
+  },
+  {
+   "id": "e2004ihara_feldman",
+   "year": 2004,
+   "when": "2004年",
+   "place": "Stanford",
+   "lat": 37.43,
+   "lon": -122.17,
+   "people": [
+    "ihara",
+    "feldman"
+   ],
+   "kind": "論文",
+   "title": "Ihara & Feldman — 『Cultural niche construction and the evolution of small family size』",
+   "text": "少子化を、文化的ニッチ構築のモデルで扱った論文。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "確認"
+  },
+  {
+   "id": "e2020ihara_feldman",
+   "year": 2020,
+   "when": "2020年",
+   "place": "Tokyo",
+   "lat": 35.713,
+   "lon": 139.762,
+   "people": [
+    "ihara",
+    "feldman"
+   ],
+   "kind": "学会",
+   "title": "日本文化進化学会(CES2020)— Feldman の基調講演を、井原泰雄が司会",
+   "text": "日本文化進化学会(CES2020)で、Feldman の基調講演の司会を井原泰雄が務めたことが、学会要旨で確認できる。Denton, Kendal, Ihara & Feldman (2023) など、Feldman との共著も続く。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "推測",
+   "note": "学会の開催地は資料にない。地図は井原の所属(東京)に仮置き。"
   }
  ],
  "life": [
@@ -12220,6 +14143,443 @@
     "rodriguez0"
    ],
    "c": "確認"
+  },
+  {
+   "person": "mesoudi",
+   "year": 2011,
+   "when": "2011年",
+   "text": "著書『Cultural Evolution』(University of Chicago Press)を出す。出版時の QMUL のニュース記事にある本人のコメントは、ダーウィンの類推を追う研究を総合した、というもの。",
+   "src": [
+    "mesoudi2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "mesoudi",
+   "year": 2016,
+   "when": "2016〜2020年",
+   "text": "Cultural Evolution Society の会計・執行委員(CV の要約)。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "推測",
+   "note": "CV の要約(原文は未確認)。"
+  },
+  {
+   "person": "mesoudi",
+   "year": 2024,
+   "when": "2024〜2025年",
+   "text": "Cultural Evolution Society の会長(CV の要約。本人のサイトには Past President とある)。",
+   "src": [
+    "mesoudi0",
+    "mesoudi2"
+   ],
+   "c": "推測",
+   "note": "任期は CV の要約(原文は未確認)。"
+  },
+  {
+   "person": "muthukrishna",
+   "year": 2015,
+   "when": "2015年",
+   "text": "博士論文『The Cultural Brain Hypothesis and the Transmission and Evolution of Culture』で UBC の博士号(2015年9月授与)。2016年に CGS/ProQuest 優秀博士論文賞(社会科学)を受ける。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "muthukrishna",
+   "year": 2021,
+   "when": "2021年",
+   "text": "CIFAR Azrieli Global Scholar と APS Rising Star に選ばれる。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "muthukrishna",
+   "year": 2023,
+   "when": "2023年",
+   "text": "著書『A Theory of Everyone』(MIT Press)を出す。HBES Early Career Award を受ける。LSE Culturalytik と London School of Artificial Intelligence の創設者。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "smaldino",
+   "year": 2012,
+   "when": "2012年",
+   "text": "Smaldino & Schank (2012)。移動パターンと協力の進化を扱った論文(Theoretical Population Biology)。Smaldino、Pickett、Sherman、Schank (2012) は社会的アイデンティティ・ダイナミクスのエージェントベースモデル(JASSS)。",
+   "src": [
+    "smaldino0",
+    "smaldino3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "smaldino",
+   "year": 2023,
+   "when": "2023年",
+   "text": "著書『Modeling Social Behavior: Mathematical and Agent-Based Models of Social Dynamics and Cultural Evolution』(Princeton University Press)を出す。Bret Beheim との共著『Mathematical Foundations of Cultural Evolution』も刊行予定。",
+   "src": [
+    "smaldino0",
+    "smaldino3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "jkendal",
+   "year": 2009,
+   "when": "2009年",
+   "text": "Kendal, Giraldeau & Laland『The evolution of social learning rules: Payoff-biased and frequency-dependent biased transmission』(J. Theoretical Biology)。非バイアス・ペイオフバイアス・頻度依存バイアスの学習規則を遺伝子・文化の共進化で比べた。",
+   "src": [
+    "jkendal2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bowles",
+   "year": 1971,
+   "when": "1971年",
+   "text": "Chenery、Bowles、MacEwan、Sims らの共編『Studies in Development Planning』(1971)。Bowles の CV に、共編者として並ぶ。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bowles",
+   "year": 2011,
+   "when": "2011年",
+   "text": "『A Cooperative Species』(2011)を出す。謝辞の一部には、Camerer、Falk、Fehr、Feldman、Fischbacher、Gächter、Hammerstein、Henrich、Hill、Kaplan、McElreath、Pagano、Richerson、E. A. Smith、Wiessner らの名がある。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "推測",
+   "note": "抜粋が途中で切れており、何への謝辞かは確認されていない。"
+  },
+  {
+   "person": "nielsen",
+   "year": 2006,
+   "when": "2006年",
+   "text": "Developmental Psychology 誌に『Copying actions and copying outcomes』。",
+   "src": [
+    "nielsen1"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "nielsen",
+   "year": 2012,
+   "when": "2012年",
+   "text": "Journal of Comparative Psychology に『Imitation, pretend play, and childhood: Essential elements in the evolution of human culture?』。",
+   "src": [
+    "nielsen1"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "nielsen",
+   "year": 2016,
+   "when": "2016年",
+   "text": "Association for Psychological Science の Fellow に選ばれる(要約)。",
+   "src": [
+    "nielsen0"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "csibra",
+   "year": 2003,
+   "when": "2003年",
+   "text": "『teleological stance』は Dennett の志向的スタンスを下敷きにした概念と、Csibra (2003) が述べている。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "csibra",
+   "year": 2010,
+   "when": "2010年",
+   "text": "Mind & Language(2010)で、Sperber & Wilson の用語(informative intention と communicative intention)を使う。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "gergely",
+   "year": 1999,
+   "when": "1999年",
+   "text": "Rochat 編『Early social cognition』(1999)に、『Early social-emotional development: Contingency perception and the social biofeedback model』を載せる。John S. Watson(Berkeley)との共著の流れ。Peter Fonagy とは『Affect Regulation, Mentalization, and the Development of the Self』を書いている。",
+   "src": [
+    "gergely2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "acerbi",
+   "year": 2012,
+   "when": "2012年",
+   "text": "Ghirlanda、Enquist らと『The logic of fashion cycles』(2012)。ほかにも複数の共著がある。",
+   "src": [
+    "acerbi3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "acerbi",
+   "year": 2020,
+   "when": "2020年",
+   "text": "著書『Cultural Evolution in the Digital Age』(OUP、2020)。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "acerbi",
+   "year": 2025,
+   "when": "2025年",
+   "text": "イタリア語の著書『Tecnopanico』(Il Mulino、2025)。英訳『Technopanic』は2026年5月に刊行。",
+   "src": [
+    "acerbi0",
+    "acerbi3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bandura",
+   "year": 1951,
+   "when": "1951年",
+   "text": "Iowa で修士号を取る。",
+   "src": [
+    "bandura0",
+    "bandura1"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bandura",
+   "year": 1952,
+   "when": "1952年",
+   "text": "Iowa で臨床心理学の博士号を取る。看護学校の講師 Virginia Varns と出会い、結婚する。",
+   "src": [
+    "bandura0",
+    "bandura1"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bandura",
+   "year": 1959,
+   "when": "1959年",
+   "text": "最初の博士課程の学生 Richard Walters と『Adolescent Aggression』(1959)を共著。",
+   "src": [
+    "bandura0"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bandura",
+   "year": 2021,
+   "when": "2021年7月26日",
+   "text": "自宅で亡くなる(Stanford の訃報)。",
+   "src": [
+    "bandura1",
+    "bandura3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "ihara",
+   "year": 1999,
+   "when": "1999年",
+   "text": "Ihara & Aoki (1999)。男性による選り好みの性淘汰を、一夫一妻と一夫多妻の人類集団で扱った論文。Kirkpatrick (1982) 型の多遺伝子座モデルを使ったと、後続研究が評価している。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "ihara",
+   "year": 2017,
+   "when": "2017年",
+   "text": "『文化進化の考古学』(中尾央、松木武彦、三中信宏、井原泰雄、田村光平、2017年)。新学術領域『言語の創発過程の人類学的研究』(2017〜2021年度)の研究代表者。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "ihara",
+   "year": 2018,
+   "when": "2018年",
+   "text": "『進化心理学を学びたいあなたへ』(2018年)の分担執筆。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "ihara",
+   "year": 2020,
+   "when": "2020年",
+   "text": "人口シミュレーションで、偶然の漂流による島への進出を検討(国立科学博物館・民博との共同研究)。日本文化進化学会(CES2020)で、Feldman の基調講演の司会を務める。",
+   "src": [
+    "ihara2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bandura",
+   "year": 1961,
+   "when": "1961年",
+   "text": "Dorothea Ross、Sheila Ross と Bobo doll 実験を行う。",
+   "src": [
+    "bandura0",
+    "bandura1"
+   ],
+   "c": "確認",
+   "note": "『古典として扱われている』という位置づけは資料の筆者の理解です。Sabido と Population Media Center の年は資料にありません。Boyd、Richerson、Henrich らとの直接の接点は、今回の検索範囲では確認できていません。"
+  },
+  {
+   "person": "bowles",
+   "year": 1965,
+   "when": "1965年",
+   "text": "論文『The Efficient Allocation of Resources in Education: A Planning Model with Applications to Northern Nigeria』で博士号を取る。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "bowles",
+   "year": 1968,
+   "when": "1968年",
+   "text": "Martin Luther King Jr. から貧しい人々の行進についての質問を受け、経済学教育の方向を変えようと決意した、と Santa Fe 研究所の Gintis の追悼記事にある。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "確認",
+   "note": "この記述は Gintis の追悼記事(Santa Fe 研究所)にあるもので、Bowles 自身の発言とは限りません。"
+  },
+  {
+   "person": "bowles",
+   "year": 1972,
+   "when": "1972年",
+   "text": "Harvard の学部が、Bowles と Gintis に終身在職権を認めなかった。",
+   "src": [
+    "bowles3"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "csibra",
+   "year": 1991,
+   "when": "1991年",
+   "text": "István Czigler と、ERP の論文を書く(Csibra & Czigler、Pszichológia、1991)。",
+   "src": [
+    "csibra2"
+   ],
+   "c": "確認",
+   "note": "指導関係は未確認です。"
+  },
+  {
+   "person": "gergely",
+   "year": 1997,
+   "when": "1997年",
+   "text": "ハンガリー科学アカデミー心理学研究所の発達研究部門長になる(〜2008)。",
+   "src": [
+    "gergely2",
+    "csibra2"
+   ],
+   "c": "確認",
+   "note": "HIETE の資格の年は、CEU のプロフィールが1977年とし、食い違います(誤記の可能性)。"
+  },
+  {
+   "person": "ihara",
+   "year": 2021,
+   "when": "2021年",
+   "text": "5月、東京大学 理学系研究科の准教授になる。",
+   "src": [
+    "ihara0"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "mesoudi",
+   "year": 2019,
+   "when": "2019年",
+   "text": "エクセター大学の教授になる。",
+   "src": [
+    "mesoudi2"
+   ],
+   "c": "確認"
+  },
+  {
+   "person": "muthukrishna",
+   "year": 2012,
+   "when": "2012年",
+   "text": "UBC 心理学部で修士(MA)を取り、博士課程に進む(〜2015)。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "確認",
+   "note": "Doebeli の授業は UBC の記事の要約です。"
+  },
+  {
+   "person": "muthukrishna",
+   "year": 2020,
+   "when": "2020年",
+   "text": "LSE の准教授になる。",
+   "src": [
+    "muthukrishna0",
+    "muthukrishna1"
+   ],
+   "c": "確認",
+   "note": "教授への昇進の年は資料にありません。"
+  },
+  {
+   "person": "nielsen",
+   "year": 2010,
+   "when": "2010年",
+   "text": "Keyan Tomaselli と、カラハリのブッシュマンの子どもの過剰模倣を調べた論文を Psychological Science に出す。",
+   "src": [
+    "nielsen1"
+   ],
+   "c": "確認",
+   "note": "『初めて示した』は要約の表現です。"
+  },
+  {
+   "person": "nielsen",
+   "year": 2015,
+   "when": "2015年",
+   "text": "Cristine Legare と、『Imitation and innovation: the dual engines of cultural learning』を Trends in Cognitive Sciences に出す。",
+   "src": [
+    "nielsen1"
+   ],
+   "c": "確認",
+   "note": "Legare はこのゲームにはいません。"
+  },
+  {
+   "person": "nielsen",
+   "year": 2020,
+   "when": "2020年",
+   "text": "ARC プロジェクト『To imitate or innovate: A new look at children's social learning strategies』(2020〜2025年)。",
+   "src": [
+    "nielsen1"
+   ],
+   "c": "確認"
   }
  ],
  "world": [
@@ -13774,6 +16134,204 @@
    "venues": [
     "uw_seattle"
    ]
+  },
+  {
+   "key": "Sri Lanka",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "srilanka"
+   ]
+  },
+  {
+   "key": "Brisbane",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "brisbane_uq"
+   ]
+  },
+  {
+   "key": "Melbourne",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "latrobe"
+   ]
+  },
+  {
+   "key": "Middletown",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "wesleyan"
+   ]
+  },
+  {
+   "key": "Baltimore",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "jhu"
+   ]
+  },
+  {
+   "key": "Merced",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "ucmerced"
+   ]
+  },
+  {
+   "key": "York",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "york_uni"
+   ]
+  },
+  {
+   "key": "Siena",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "siena_uni"
+   ]
+  },
+  {
+   "key": "Rome",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "cnr_rome"
+   ]
+  },
+  {
+   "key": "Stockholm",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "stockholm_uni"
+   ]
+  },
+  {
+   "key": "Bologna",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "bologna_uni"
+   ]
+  },
+  {
+   "key": "Trento",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "trento_uni"
+   ]
+  },
+  {
+   "key": "Maiduguri",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "maiduguri"
+   ]
+  },
+  {
+   "key": "Amherst",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "umass"
+   ]
+  },
+  {
+   "key": "Mundare",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "mundare"
+   ]
+  },
+  {
+   "key": "Iowa City",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "iowa"
+   ]
+  },
+  {
+   "key": "Wichita",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "wichita"
+   ]
+  },
+  {
+   "key": "Rochester",
+   "from": 1900,
+   "to": 2030,
+   "scene": "campus",
+   "src": [],
+   "c": "未確認",
+   "venues": [
+    "rochester"
+   ]
   }
  ],
  "game": {
@@ -14154,6 +16712,40 @@
      "src": [
       "morgan3"
      ]
+    },
+    "2000": {
+     "h": "J. Kendal を、博士課程に迎える",
+     "t": "ケンブリッジ大学動物学科の Sub-Dept. of Animal Behaviour で、Jeremy Kendal(『Lala』と呼ぶ表記)の博士課程(2000〜2003)を指導する。グッピーの社会学習の実験と、社会学習が進化する条件を調べる数理モデルが研究テーマだった。",
+     "src": [
+      "jkendal0",
+      "jkendal1",
+      "jkendal2"
+     ]
+    },
+    "2006": {
+     "h": "Mesoudi、Whiten と BBS 論文",
+     "t": "Mesoudi、Whiten と、Behavioral and Brain Sciences に『Towards a unified science of cultural evolution』を出す。Mesoudi は、Laland と Whiten の2名の指導のもとで博士号を取った(2005年)。",
+     "warn": "Mesoudi の博士の指導の主副(主指導が Whiten、副指導が Laland)は CV の要約です。",
+     "src": [
+      "mesoudi0",
+      "mesoudi2"
+     ]
+    },
+    "2009": {
+     "h": "J. Kendal と、社会学習の戦略",
+     "t": "J. Kendal、Rendell、Pike と、イトヨの『hill-climbing』社会学習戦略の実験を出す。J. Kendal、Giraldeau とは、社会学習規則の進化(ペイオフバイアスと頻度依存バイアス)の論文もある。Laland、Kendal & Kendal (2009) もある。",
+     "src": [
+      "jkendal0",
+      "jkendal2"
+     ]
+    },
+    "2011": {
+     "h": "進化生物学の概念的な壁",
+     "t": "Odling-Smee、Feldman、J. Kendal と、『Conceptual barriers to progress within evolutionary biology』を Foundations of Science に出す。同じ年、J. Kendal は Odling-Smee、Tehrani と、Phil Trans B の特集『Human niche construction in interdisciplinary focus』を編んでいる。",
+     "src": [
+      "jkendal0",
+      "jkendal2"
+     ]
     }
    }
   },
@@ -14253,6 +16845,24 @@
       "henrich2",
       "henrich9"
      ]
+    },
+    "1997": {
+     "h": "MacArthur の Norms and Preferences ネットワーク",
+     "t": "Boyd、Bowles、Camerer、Fehr、Gintis らと編んだ二冊(『Foundations of Human Sociality』ほか)は、MacArthur の Norms and Preferences ネットワークの成果と位置づけられる。Boyd の CV には、1997〜2008年に MacArthur の Preferences Project の共同ディレクターとある。",
+     "warn": "年(1997)は Boyd の CV からの仮置きです。Bowles の参加時期は資料にありません。",
+     "src": [
+      "bowles3"
+     ]
+    },
+    "2016": {
+     "h": "Muthukrishna と、『集団の脳』",
+     "t": "UBC の博士課程で指導した Michael Muthukrishna と、『Innovation in the collective brain』を出す。Muthukrishna、Morgan と『The when and who of social learning and conformist transmission』も出した。",
+     "warn": "Henrich が Muthukrishna の主指導だった点は、番組側の紹介と本人の記事で、大学の公式記録では未確認です。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1",
+      "muthukrishna2"
+     ]
     }
    }
   },
@@ -14351,6 +16961,31 @@
       "mcelreath0",
       "mcelreath3",
       "mcelreath4"
+     ]
+    },
+    "2013": {
+     "h": "Smaldino と、協力のコスト",
+     "t": "Smaldino、Schank と、協力のコストが上がると長期的には協力者に有利になるという論文を American Naturalist に出す。",
+     "src": [
+      "smaldino0",
+      "smaldino3"
+     ]
+    },
+    "2014": {
+     "h": "Smaldino を、ポスドクに迎える",
+     "t": "UC Davis の人類学部で、Paul Smaldino のポスドクの受入れ教員になる(CV では2014〜2015年)。",
+     "warn": "neurotree は McElreath を Smaldino の2011年の指導者としても載せますが、利用者の登録情報で、本人の CV では博士の指導教員は Jeff Schank です。",
+     "src": [
+      "smaldino0",
+      "smaldino3"
+     ]
+    },
+    "2016": {
+     "h": "悪い科学の自然淘汰",
+     "t": "Smaldino と、『The Natural Selection of Bad Science』を出す。",
+     "src": [
+      "smaldino0",
+      "smaldino3"
      ]
     }
    }
@@ -14457,6 +17092,14 @@
      "warn": "掲載の書名は確認していません。",
      "src": [
       "plotkin0"
+     ]
+    },
+    "2016": {
+     "h": "『Born pupils?』",
+     "t": "Csibra と Gergely の natural pedagogy 理論を批判する論文『Born pupils?』を書く。",
+     "warn": "批判の中身は資料に書かれていません。",
+     "src": [
+      "csibra2"
      ]
     }
    }
@@ -15205,6 +17848,13 @@
       "haun0",
       "haun5"
      ]
+    },
+    "2016": {
+     "h": "Nielsen と、比較・異文化の視点",
+     "t": "Mark Nielsen と、『Why developmental psychology is incomplete without comparative and cross-cultural perspectives』を共著で出す。",
+     "src": [
+      "nielsen1"
+     ]
     }
    }
   },
@@ -15375,6 +18025,30 @@
      "warn": "論文の内容は報道発表(チューリッヒ大学)の記述の要約で、本文は確認していません。",
      "src": [
       "whiten7"
+     ]
+    },
+    "2002": {
+     "h": "Mesoudi の博士課程",
+     "t": "Alex Mesoudi が博士課程(2002〜2005)に入る。リポジトリの指導教員欄に Whiten と Laland の2名が載り、CV の要約では主指導が Whiten、副指導が Laland。",
+     "warn": "主副の別は CV の要約(原文は未確認)です。",
+     "src": [
+      "mesoudi0",
+      "mesoudi2"
+     ]
+    },
+    "2006": {
+     "h": "Mesoudi、Laland と BBS 論文",
+     "t": "Mesoudi、Laland と、『Towards a unified science of cultural evolution』を Behavioral and Brain Sciences に出す。",
+     "src": [
+      "mesoudi2"
+     ]
+    },
+    "2016": {
+     "h": "Nielsen、Tomaselli、Mushin と",
+     "t": "Mark Nielsen、Tomaselli、Mushin との共著(2016)を出す。ARC Discovery Project(DP140101410)の支援で、Whiten は Templeton 財団の助成を受けている。Nielsen との共著は、2021年、2023年、2025年、2026年にも続く。",
+     "warn": "論文の題は資料に書かれていません。",
+     "src": [
+      "nielsen1"
      ]
     }
    }
@@ -15864,6 +18538,15 @@
       "plotkin0",
       "plotkin8",
       "plotkin9"
+     ]
+    },
+    "1998": {
+     "h": "Mesoudi の学部の指導",
+     "t": "UCL の心理学の学部生 Alex Mesoudi(1998〜2001)の指導教員だった、と Mesoudi の CV の要約にある。",
+     "warn": "CV の要約(原文は未確認)です。Plotkin の進化認識論の影響を Mesoudi 本人が語っているかは、資料で確認できていません。",
+     "src": [
+      "mesoudi0",
+      "mesoudi2"
      ]
     }
    }
@@ -17891,6 +20574,13 @@
       "rendell1",
       "rkendal3"
      ]
+    },
+    "2009": {
+     "h": "J. Kendal と、イトヨの社会学習",
+     "t": "J. Kendal、Pike、Laland と、『Nine-spined sticklebacks deploy a hill-climbing social learning strategy』を出す。イトヨの社会学習の実験。",
+     "src": [
+      "jkendal2"
+     ]
     }
    }
   },
@@ -18723,6 +21413,14 @@
      "warn": "論文の要点は、Perreaultの側の資料の記述にもとづきます。",
      "src": [
       "perreault0"
+     ]
+    },
+    "1997": {
+     "h": "Preferences Project の共同ディレクター",
+     "t": "MacArthur の Preferences Project の共同ディレクターを務める(1997〜2008)。Bowles、Henrich、Camerer、Fehr、Gintis が編んだ二冊は、Norms and Preferences ネットワークの成果と位置づけられる。",
+     "warn": "Boyd の CV の記載(Bowles の側の資料の記述)です。Bowles が進化モデルに向かったきっかけと、Boyd との個別の関係は確認できていません。",
+     "src": [
+      "bowles3"
      ]
     }
    }
@@ -21326,6 +24024,15 @@
      "src": [
       "aoki1"
      ]
+    },
+    "1999": {
+     "h": "井原泰雄と、性淘汰",
+     "t": "東大の井原泰雄と、『Ihara & Aoki (1999)』を出す。男性による選り好みの性淘汰を、一夫一妻と一夫多妻の人類集団で扱った論文。",
+     "warn": "青木が井原の指導教員だったというのは、共著関係からの資料の筆者の推測です(確認できていません)。",
+     "src": [
+      "ihara0",
+      "ihara2"
+     ]
     }
    }
   },
@@ -21862,6 +24569,1611 @@
      ]
     }
    }
+  },
+  "mesoudi": {
+   "born": 1980,
+   "bornEst": true,
+   "bornNote": "生年・出身・家族は資料にない。学士課程の開始(1998)の年齢からの概算",
+   "start": 1998,
+   "end": 2024,
+   "jp": {
+    "London (UCL)": "ロンドン(UCL)",
+    "London (QMUL)": "ロンドン(クイーン・メアリー)",
+    "Liverpool": "リヴァプール(英)",
+    "St Andrews": "セント・アンドリューズ(英・スコットランド)",
+    "Columbia MO": "コロンビア(米・ミズーリ州)",
+    "Vancouver": "バンクーバー(カナダ、UBC)",
+    "Cambridge UK": "ケンブリッジ(英)",
+    "Univ. of Durham": "ダラム(英)",
+    "Exeter": "エクセター(英)"
+   },
+   "branches": [
+    {
+     "year": 2005,
+     "q": "セント・アンドリューズで博士論文を書き上げた。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "セント・アンドリューズに残る"
+      },
+      {
+       "id": "missouri",
+       "t": "ミズーリ大学の人類学部でポスドクをする"
+      }
+     ],
+     "actual": "missouri",
+     "real": "2005〜2006年にミズーリ大学の人類学部でポスドク(受入れは Michael O'Brien)。",
+     "src": [
+      "mesoudi0",
+      "mesoudi2"
+     ],
+     "c": "確認",
+     "note": "『残る』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1998": {
+     "h": "UCLで心理学を学び始める",
+     "t": "UCL で心理学の学士課程(1998〜2001)に入る。心理学の学部時代から、進化が人間の心をどう形作ったかという大きな考えに惹かれた、と本人は書いている。CV の要約では、学部の指導教員は Henry Plotkin。",
+     "src": [
+      "mesoudi0",
+      "mesoudi1",
+      "mesoudi2"
+     ],
+     "warn": "生年・出身・家族は資料にありません(年齢の表示は概算)。Plotkin が指導教員という点は CV の要約で、関係の深さは資料にありません。"
+    },
+    "2001": {
+     "h": "リヴァプールで進化心理学の修士",
+     "t": "リヴァプール大学で進化心理学の修士(2001〜2002)。CV の要約では、指導教員は Robin Dunbar。進化心理学の『石器時代の脳』という見方には満足できず、文化進化へ向かった、と本人は書いている。",
+     "src": [
+      "mesoudi0",
+      "mesoudi1",
+      "mesoudi2"
+     ],
+     "warn": "Dunbar が指導教員という点は CV の要約です。『文化進化へ向かった』時期は資料にありません。"
+    },
+    "2002": {
+     "h": "セント・アンドリューズの博士課程へ",
+     "t": "セント・アンドリューズ大学の心理学部で博士課程(2002〜2005)に入る。学位論文の題は『The transmission and evolution of human culture』。指導教員は Andrew Whiten と Kevin Laland の2名。",
+     "src": [
+      "mesoudi2"
+     ],
+     "warn": "主指導が Whiten、副指導が Laland というのは CV の要約(原文は未確認)です。"
+    },
+    "2005": {
+     "h": "博士号、そしてミズーリへ",
+     "t": "博士論文は三部構成。第A部は文化進化の統一的な科学の構想、第B部は文化伝達のバイアスを検証する実験(社会的情報へのバイアスと階層的バイアスを支持する証拠が出た一方、地位・擬人化・ネオテニーのバイアスは支持されなかった)、第C部は人間の配偶行動の遺伝的基盤と、父性の民間信仰の共進化モデル。ミズーリ大学の人類学部でポスドクを始める(受入れは Michael O'Brien)。",
+     "src": [
+      "mesoudi2"
+     ],
+     "warn": "論文の要旨は WebFetch による要約です。博士論文の謝辞(PDF 本文)は未読と資料にあります。"
+    },
+    "2006": {
+     "h": "UBC の応用倫理センターへ、そして BBS 論文",
+     "t": "UBC の Maurice Young Centre for Applied Ethics でポスドクをする(CV の要約では受入れは Peter Danielson)。この年、Whiten・Laland と、Behavioral and Brain Sciences に『Towards a unified science of cultural evolution』を出す。Danielson との共著に『Ethics, evolution and culture』もあり、その引用文献には Boyd & Richerson (1985) や Cavalli-Sforza & Feldman (1981) などの文化進化理論の古典が並ぶ。",
+     "src": [
+      "mesoudi2"
+     ],
+     "warn": "『Ethics, evolution and culture』の年は資料にありません。Danielson が受入れというのは CV の要約です。本人が影響を受けたと明言した人物は、資料では見つかっていません(引用文献からの推測にとどまります)。"
+    },
+    "2007": {
+     "h": "ケンブリッジの社会・発達心理学部へ",
+     "t": "ケンブリッジ大学の社会・発達心理学部でポスドクをする(2007〜2008)。CV の要約では、受入れは Michael Lamb と Robert Foley。",
+     "src": [
+      "mesoudi2"
+     ],
+     "warn": "alphaXiv の経歴欄はケンブリッジの年が食い違うため、資料の筆者は採用していません。受入れ研究者は CV の要約です。"
+    },
+    "2008": {
+     "h": "Queen Mary の講師に",
+     "t": "クイーン・メアリー・ロンドン大学の講師になる(2008〜2012)。この年、Whiten と成人の文化伝達実験や動物の社会的拡散実験のレビューを出し、O'Brien と、Great Basin の尖頭器技術の文化伝達を実験とエージェントベースモデルで調べた論文も出す。",
+     "src": [
+      "mesoudi2"
+     ]
+    },
+    "2011": {
+     "h": "『Cultural Evolution』",
+     "t": "著書『Cultural Evolution』(University of Chicago Press)を出す。出版時の QMUL のニュース記事で本人は、ダーウィンの類推を追う研究を総合した本だと語っている。",
+     "src": [
+      "mesoudi2"
+     ],
+     "warn": "本人が影響を受けたと明言した人物は、資料では見つかっていません。"
+    },
+    "2012": {
+     "h": "ダラム大学の Reader に",
+     "t": "ダラム大学の Reader になる(2012〜2015)。",
+     "src": [
+      "mesoudi2"
+     ]
+    },
+    "2015": {
+     "h": "エクセターへ、そして『文化的ダーウィン主義者』",
+     "t": "エクセター大学の准教授になる(のち2019年に教授)。この年、Alberto Acerbi と『If we are all cultural Darwinians what's the fuss about?』を Biology & Philosophy に出す。",
+     "src": [
+      "mesoudi2",
+      "acerbi3"
+     ]
+    },
+    "2016": {
+     "h": "Cultural Evolution Society の会計・執行委員",
+     "t": "Cultural Evolution Society の会計・執行委員を務める(2016〜2020)。のち2024〜2025年には会長。",
+     "src": [
+      "mesoudi2"
+     ],
+     "warn": "任期は CV の要約(原文は未確認)です。"
+    },
+    "2019": {
+     "h": "教授に",
+     "t": "エクセター大学の教授になる。研究室は、近年の論文の著者所属では Human Biological and Cultural Evolution Group。エクセターのプロフィールには『evolutionary biology, experimental psychology, biological anthropology and the computational social sciences』と書かれている。",
+     "src": [
+      "mesoudi2"
+     ]
+    },
+    "2022": {
+     "h": "個体ベースモデルの本",
+     "t": "Alberto Acerbi らと、『Individual-based models of cultural evolution』(2022)を共著で出す。",
+     "src": [
+      "mesoudi2",
+      "acerbi3"
+     ]
+    },
+    "2024": {
+     "h": "Cultural Evolution Society の会長に",
+     "t": "Cultural Evolution Society の会長を務める(CV の要約では2024〜2025年)。その前は、2016〜2020年に会計・執行委員。2022年には Acerbi と、個体ベースモデルによる文化進化の本を出している。",
+     "src": [
+      "mesoudi2",
+      "acerbi3"
+     ],
+     "warn": "会長の任期と委員の年は CV の要約(原文は未確認)です。"
+    }
+   }
+  },
+  "muthukrishna": {
+   "born": 1987,
+   "bornEst": true,
+   "bornNote": "生年は Times Higher Education のインタビューの要約だけの確認(『I was born in Sri Lanka in 1987』)",
+   "start": 1987,
+   "end": 2023,
+   "jp": {
+    "Sri Lanka": "スリランカ",
+    "Brisbane": "ブリスベン(豪、クイーンズランド大学)",
+    "Vancouver": "バンクーバー(カナダ、UBC)",
+    "Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)",
+    "London (LSE)": "ロンドン(LSE)"
+   },
+   "branches": [
+    {
+     "year": 2011,
+     "q": "クイーンズランド大学で工学と心理学の二学位を取った。文化の科学を学ぶには?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "オーストラリアにとどまる"
+      },
+      {
+       "id": "ubc",
+       "t": "UBC に行き、Henrich と Heine に学ぶ"
+      }
+     ],
+     "actual": "ubc",
+     "real": "Mark Schaller の編著書を見つけて会いに行くが、Schaller は在外研究中で、同僚の Henrich と Heine に会うよう勧められた。二人に会って『UBC に行きたい』と決めたという。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1"
+     ],
+     "c": "推測",
+     "note": "年(2011)は MA が2012年であることからの仮置き。『とどまる』は演出の選択肢。"
+    },
+    {
+     "year": 2015,
+     "q": "UBC で博士号を取った。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "カナダにとどまる"
+      },
+      {
+       "id": "harvard",
+       "t": "ハーヴァードの人類進化生物学部でポスドクをする"
+      }
+     ],
+     "actual": "harvard",
+     "real": "2015年、ハーヴァード大学の人類進化生物学部でポスドク。2016年に LSE の助教に。",
+     "src": [
+      "muthukrishna0"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1987": {
+     "h": "1987年、スリランカに生まれる",
+     "t": "スリランカで生まれたと、Times Higher Education のインタビュー(要約)にある。少年期はボツワナ、パプアニューギニア、オーストラリアで過ごしたという。兄の Daniel は物理学者だが、本人は影響として挙げていない。",
+     "src": [
+      "muthukrishna0"
+     ],
+     "warn": "出生地・生年は要約だけの確認です。少年期の居住地の順序と年は資料にありません。"
+    },
+    "2005": {
+     "h": "工学と心理学、そして二つの出来事",
+     "t": "クイーンズランド大学で工学(ソフトウェア)と心理学の二学位を学び始める(〜2010)。当時はスマートホームの研究をしていて、制御理論を文化の科学に応用できないかと考えた。本人は当初、文化に関する科学は存在しないと思っていたとも述べている。学部で進化心理学を履修し、Pinker、Tooby、Cosmides の研究をよく読んだ。この年ロンドンにいて、同時爆破の犯人が普通の英国市民だったことが印象に残った、とも述べている。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1"
+     ],
+     "warn": "ロンドンでの経験はインタビューの要約です。留学や滞在の期間は資料になく、クイーンズランドでの在籍との関係も不明です。『制御理論が組み立てに残っている』という見方は推測で、裏づける資料は読まれていません。"
+    },
+    "2011": {
+     "h": "UBC へ",
+     "t": "Mark Schaller の編著書が決め手で UBC を選ぶ。Schaller は在外研究中だったので、同僚の Joe Henrich と Steve Heine に会う。二人に会って、UBC に行きたいと決めた。ここで Boyd・Richerson・Henrich の二重継承理論や文化進化研究に出会う。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1"
+     ],
+     "warn": "UBC に来た年は資料になく仮置きです。修士(MA)は2012年。"
+    },
+    "2012": {
+     "h": "修士、そして博士課程へ",
+     "t": "UBC 心理学部で修士(MA)を取り、博士課程に進む(〜2015)。進化生物学の Michael Doebeli の授業も受けた。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1"
+     ],
+     "warn": "Doebeli の授業は UBC の記事の要約です。"
+    },
+    "2015": {
+     "h": "博士号、そしてハーヴァードへ",
+     "t": "博士論文『The Cultural Brain Hypothesis and the Transmission and Evolution of Culture』で博士号(2015年9月授与)。2016年に CGS/ProQuest 優秀博士論文賞(社会科学)を受けた。ハーヴァード大学の人類進化生物学部でポスドクを始める。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1"
+     ],
+     "warn": "正式な指導委員会の構成は大学の記録で確認できていません(Henrich が主指導だった点も未確認)。博士論文の PDF 本文(謝辞)は未読です。"
+    },
+    "2016": {
+     "h": "LSE へ、『集団の脳』",
+     "t": "LSE の社会心理学部の助教になる(のち心理・行動科学部の助教。Harvard の Henrich 研の Associate も兼ねる)。この年、Henrich と『Innovation in the collective brain』、Thomas Morgan・Henrich と『The when and who of social learning and conformist transmission』を出す。CPA 博士論文賞も受ける。",
+     "src": [
+      "muthukrishna1",
+      "muthukrishna2"
+     ]
+    },
+    "2020": {
+     "h": "准教授に",
+     "t": "LSE の准教授になる。Mark Schaller と、集団主義的な文化が急速な変化を起こしやすいかを計算モデルで扱う論文(Muthukrishna & Schaller 2020)も出した。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1"
+     ],
+     "warn": "教授への昇進の年は資料にありません。"
+    },
+    "2021": {
+     "h": "CIFAR と APS の賞",
+     "t": "CIFAR Azrieli Global Scholar と APS Rising Star に選ばれる。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1"
+     ]
+    },
+    "2023": {
+     "h": "『A Theory of Everyone』",
+     "t": "著書『A Theory of Everyone』(MIT Press)を出す。HBES Early Career Award も受ける。本人は自著を、Harari『Sapiens』や Pinker の著作、Diamond『Guns, Germs, and Steel』と並べて位置づけている。LSE Culturalytik と London School of Artificial Intelligence の創設者。",
+     "src": [
+      "muthukrishna0",
+      "muthukrishna1"
+     ],
+     "warn": "本の本文(謝辞・思想的な系譜)は資料の筆者が未読です。"
+    }
+   }
+  },
+  "smaldino": {
+   "born": 1980,
+   "bornEst": true,
+   "bornNote": "生年は資料にない。学士(2002)を取る年齢からの概算",
+   "start": 1998,
+   "end": 2023,
+   "jp": {
+    "Middletown": "ミドルタウン(米・コネチカット州、Wesleyan大学)",
+    "米国": "米国(卒業後の仕事。場所は未確認)",
+    "New York": "ニューヨーク(New School)",
+    "Davis": "デイヴィス(米・カリフォルニア州)",
+    "Baltimore": "ボルティモア(Johns Hopkins)",
+    "Merced": "マーセド(米・カリフォルニア州)"
+   },
+   "branches": [
+    {
+     "year": 2011,
+     "q": "UC Davis で博士号を取った。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "Davis に残る"
+      },
+      {
+       "id": "jhu",
+       "t": "Johns Hopkins の社会・行動科学モデリングセンターでポスドクをする"
+      }
+     ],
+     "actual": "jhu",
+     "real": "2011〜2014年、Johns Hopkins の Center for Advanced Modeling in the Social, Behavioral, and Health Sciences でポスドク。",
+     "src": [
+      "smaldino0",
+      "smaldino3"
+     ],
+     "c": "確認",
+     "note": "『Davis に残る』は演出の選択肢。"
+    },
+    {
+     "year": 2014,
+     "q": "Johns Hopkins でのポスドクが終わる。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "東海岸にとどまる"
+      },
+      {
+       "id": "davis",
+       "t": "UC Davis の人類学部に戻り、McElreath のもとでポスドクをする"
+      }
+     ],
+     "actual": "davis",
+     "real": "2014〜2015年、UC Davis の人類学部でポスドク(受入れ教員は Richard McElreath)。2016年に UC Merced に着任。",
+     "src": [
+      "smaldino0",
+      "smaldino3"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1998": {
+     "h": "物理を学ぶ",
+     "t": "Wesleyan 大学で物理を学ぶ(学士は2002年)。高校時代に Zukav の『The Dancing Wu Li Masters』を読んで、海洋生物学から物理に進路を変えた、と本人は語っている。",
+     "src": [
+      "smaldino1"
+     ],
+     "warn": "生年・出身・家族は資料にありません(年齢の表示は概算)。入学年も仮置きです。ポッドキャストの自動文字起こしの要約で、人名の表記ゆれが多いと資料にあります。"
+    },
+    "2002": {
+     "h": "卒業、そして遠回り",
+     "t": "Wesleyan 大学を物理の学士で卒業する。免疫学研究室の技術職を数か月で辞め、録音スタジオや映像関係の仕事などを経る。臨床心理学の博士課程には落ち、病院で精神科の看護助手として働いた。",
+     "src": [
+      "smaldino1"
+     ],
+     "warn": "仕事の場所と順序は資料にありません。"
+    },
+    "2005": {
+     "h": "New School で心理学へ",
+     "t": "New School for Social Research で心理学を学ぶ(修士は2007年)。ニューロエコノミクスの助言を Marcel Kinsbourne から受けたと語る。教授に『場違いな学校にいる』と言われ、NYU の認知神経科学の研究室に1年間所属した。",
+     "src": [
+      "smaldino1"
+     ],
+     "warn": "Kinsbourne の名は自動文字起こしの表記ゆれからの同定で、資料の筆者の推測です。入学年は仮置きです。"
+    },
+    "2007": {
+     "h": "UC Davis へ、モデルへの関心",
+     "t": "UC Davis の博士課程に入る(博士は2011年)。経済学のモデルは選好を仮定するだけでその起源の理論がない、と感じたことが、進化生態学・文化進化への関心につながった、と本人は語る。影響を受けた本として、Wimsatt の『False models as means to truer theories』(1987)、Boyd & Richerson の『Culture and the Evolutionary Process』(1985)、Turchin の『Historical Dynamics』、Glimcher の『Decisions, Uncertainty, and the Brain』を挙げている。",
+     "src": [
+      "smaldino1"
+     ],
+     "warn": "要約です。Richerson を『father figure』と呼んだとあるのも自動文字起こしの要約です。入学年は仮置きです。"
+    },
+    "2011": {
+     "h": "博士号、そして Johns Hopkins へ",
+     "t": "UC Davis で博士号を取る。CV の指導教員は Jeff Schank。論文の題は、neurotree では『Space and Mobility in Agent-Based Models of Social Interactions』とされる。Johns Hopkins のポスドクになる。",
+     "src": [
+      "smaldino0",
+      "smaldino2",
+      "smaldino3"
+     ],
+     "warn": "論文の題は neurotree(利用者登録)だけの記載です。neurotree は Karen Bales と McElreath も指導者としていますが、CV と食い違うため CV を採りました。"
+    },
+    "2012": {
+     "h": "移動と協力、アイデンティティのモデル",
+     "t": "Schank と、移動パターンと協力の進化を扱った論文を出す(Theoretical Population Biology)。UC Davis の社会心理学者 Cynthia Pickett、Jeffrey Sherman と、社会的アイデンティティ・ダイナミクスのエージェントベースモデルも出す(JASSS、最適弁別性理論を扱う章を含む)。",
+     "src": [
+      "smaldino3"
+     ]
+    },
+    "2013": {
+     "h": "協力のコスト",
+     "t": "Schank、McElreath と、協力のコストが上がると長期的には協力者に有利になるという論文を American Naturalist に出す。",
+     "src": [
+      "smaldino3"
+     ]
+    },
+    "2014": {
+     "h": "McElreath のもとへ",
+     "t": "UC Davis の人類学部に戻り、Richard McElreath のもとでポスドクをする(CV では2014〜2015年)。",
+     "src": [
+      "smaldino0",
+      "smaldino3"
+     ],
+     "warn": "Santa Fe 研究所のプロフィールは、UC Merced への着任を2016年とします。"
+    },
+    "2016": {
+     "h": "『悪い科学の自然淘汰』、そして UC Merced",
+     "t": "McElreath と『The Natural Selection of Bad Science』を出す。UC Merced に着任し、認知情報科学で研究室を持つ。研究紹介の書き方は『理論に基づく数理・計算モデルと実証研究のフィードバック』を中心に置いている。",
+     "src": [
+      "smaldino0",
+      "smaldino3"
+     ],
+     "warn": "Merced 着任の年(2016)は Santa Fe 研究所のプロフィールの記載です。"
+    },
+    "2023": {
+     "h": "『Modeling Social Behavior』",
+     "t": "著書『Modeling Social Behavior』(Princeton University Press)を出す。Bret Beheim との共著『Mathematical Foundations of Cultural Evolution』も刊行予定。現在は Merced の認知情報科学の教授で、Santa Fe 研究所の External Professor。",
+     "src": [
+      "smaldino0",
+      "smaldino3"
+     ]
+    }
+   }
+  },
+  "jkendal": {
+   "born": 1975,
+   "bornEst": true,
+   "bornNote": "生年は資料にない。学士(1997)を取る年齢からの概算",
+   "start": 1994,
+   "end": 2023,
+   "jp": {
+    "Nottingham": "ノッティンガム(英)",
+    "York": "ヨーク(英)",
+    "Cambridge UK": "ケンブリッジ(英)",
+    "Stanford": "スタンフォード(米・カリフォルニア州)",
+    "St Andrews": "セント・アンドリューズ(英・スコットランド)",
+    "Univ. of Durham": "ダラム(英)"
+   },
+   "branches": [
+    {
+     "year": 2003,
+     "q": "ケンブリッジで博士号を取った。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "英国にとどまる"
+      },
+      {
+       "id": "stanford",
+       "t": "Stanford の Feldman のもとでポスドクをする"
+      }
+     ],
+     "actual": "stanford",
+     "real": "ポスドクとして Stanford の Marc Feldman のもとへ。人間の文化進化の数理モデルを作った。",
+     "src": [
+      "jkendal0"
+     ],
+     "c": "推測",
+     "note": "年は資料にない仮置き(博士号が2003年)。『とどまる』は演出の選択肢。"
+    },
+    {
+     "year": 2007,
+     "q": "セント・アンドリューズでのポスドクが続いてきた。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "セント・アンドリューズにとどまる"
+      },
+      {
+       "id": "durham",
+       "t": "RCUK Research Fellowship でダラム大学の人類学部に移る"
+      }
+     ],
+     "actual": "durham",
+     "real": "2007年に RCUK Research Fellowship でダラム大学の人類学部に移り、講師職に移行した。",
+     "src": [
+      "jkendal0",
+      "jkendal1"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1994": {
+     "h": "ノッティンガムで生物学",
+     "t": "ノッティンガム大学で生物学を学ぶ(学士は1997年)。",
+     "src": [
+      "jkendal0"
+     ],
+     "warn": "生年・出身・家族は資料にありません(年齢の表示は概算)。入学年は学士の年(1997)からの仮置きです。"
+    },
+    "1997": {
+     "h": "ヨークで生物計算",
+     "t": "ヨーク大学で生物計算の修士課程に入る(修士は1998年)。",
+     "src": [
+      "jkendal0"
+     ],
+     "warn": "1998〜2000年の所在は資料にありません。"
+    },
+    "2000": {
+     "h": "ケンブリッジの博士課程へ",
+     "t": "ケンブリッジ大学の動物学科で博士課程に入る(〜2003)。指導は Kevin Laland。グッピーの社会学習の実験と、社会学習が進化する条件を調べる数理モデルに取り組む。Laland の2004年の論文の謝辞には、Giraldeau、Heyes、Kendal、McElreath、Schlag、van Bergen などへの感謝が見え、同じ議論の輪にいたことがわかる。",
+     "src": [
+      "jkendal0",
+      "jkendal1",
+      "jkendal2"
+     ],
+     "warn": "同姓の Rachel Kendal(Durham 教授)との関係は資料で確認できていません。彼女もケンブリッジで2003年に動物学の博士号を取っており、同じ研究環境にいたことだけがわかります。"
+    },
+    "2003": {
+     "h": "博士号、そして Stanford へ",
+     "t": "論文『Social Learning: Mechanisms, Functions and Evolutionary Consequences』で博士号を取る。ポスドクとして Stanford に行き、Marc Feldman のもとで、人間の出生力の転換のパターンを集団内・集団間で調べる文化進化の数理モデルを作る。",
+     "src": [
+      "jkendal0",
+      "jkendal1"
+     ],
+     "warn": "Stanford と St Andrews の各ポスドクの正確な年は、プロフィールに記載がなく仮置きです。博士論文の本文・謝辞は未確認です。"
+    },
+    "2005": {
+     "h": "Ihara と少子化のモデル、そして St Andrews へ",
+     "t": "Stanford で同僚の井原泰雄(東大)と、少子化を教育の選好と社会的伝達で扱うワーキングペーパーを書く(Kendal & Ihara 2005。のち2023年に Denton, Kendal, Ihara, Feldman として刊行)。このころ St Andrews の Laland のもとへ移り、イトヨの社会学習の実験をする。",
+     "src": [
+      "jkendal2",
+      "ihara2"
+     ],
+     "warn": "St Andrews に移った年は資料にありません(仮置き)。"
+    },
+    "2006": {
+     "h": "文化的ニッチ構築",
+     "t": "Feldman、Borenstein と『Cultural niche construction in a metapopulation』を Theoretical Population Biology に出す。",
+     "src": [
+      "jkendal2"
+     ]
+    },
+    "2007": {
+     "h": "ダラム大学へ",
+     "t": "RCUK Research Fellowship でダラム大学の人類学部に移り、のち講師職に移行する。OUP の著者紹介も、2007年にダラムへ移ったと書いている。",
+     "src": [
+      "jkendal0",
+      "jkendal1"
+     ],
+     "warn": "本人が影響を受けた人物を明言した資料は、見つかっていません。"
+    },
+    "2009": {
+     "h": "イトヨと、学習規則の進化",
+     "t": "イトヨの社会学習の実験(Kendal, Rendell, Pike & Laland)と、Giraldeau、Laland との『社会学習規則の進化』の論文(J. Theoretical Biology)を出す。後者は、非バイアス・ペイオフバイアス・頻度依存バイアス(同調・反同調)の学習規則を、遺伝子・文化の共進化の分析で比べたもの。Laland、R. Kendal との Laland, Kendal & Kendal (2009) もある。",
+     "src": [
+      "jkendal2"
+     ],
+     "warn": "Giraldeau・Pike はこのゲームにはいません。"
+    },
+    "2011": {
+     "h": "ニッチ構築の特集",
+     "t": "Odling-Smee、Tehrani と Phil Trans B の特集『Human niche construction in interdisciplinary focus』を編む。Laland、Odling-Smee、Feldman との論文もある。Tehrani、Rachel Kendal とは『Oxford Handbook of Cultural Evolution』(OUP)も編んだ(刊行年は資料にない)。",
+     "src": [
+      "jkendal2"
+     ],
+     "warn": "OUP のハンドブック紹介ページは取得できず、検索結果の断片だけの確認です。"
+    },
+    "2023": {
+     "h": "教授として、Ihara・Feldman との論文",
+     "t": "Denton, Kendal, Ihara & Feldman(2023)で、Stanford 時代の少子化の研究を刊行する。現在はダラムの教授で、研究の関心は文化進化、病気の出現、認識論と存在論、学習と記憶など。",
+     "src": [
+      "jkendal2",
+      "ihara2"
+     ],
+     "warn": "『tacit knowledge in academia』『空間認識と空間記憶の文化進化』なども関心に挙がるとプロフィールにあります(要約)。"
+    }
+   }
+  },
+  "bowles": {
+   "born": 1939,
+   "start": 1939,
+   "end": 2019,
+   "jp": {
+    "New Haven": "ニューヘイブン(米・コネチカット州)",
+    "Maiduguri": "マイドゥグリ(ナイジェリア)",
+    "Cambridge MA": "ケンブリッジ(米・マサチューセッツ州)",
+    "Amherst": "アマースト(米・マサチューセッツ州)",
+    "Siena": "シエナ(伊)",
+    "Santa Fe": "サンタフェ(米・ニューメキシコ州)"
+   },
+   "branches": [
+    {
+     "year": 1960,
+     "q": "Yale を卒業した。次は?",
+     "opts": [
+      {
+       "id": "grad",
+       "t": "大学院へ進む"
+      },
+      {
+       "id": "nigeria",
+       "t": "北ナイジェリア政府の教師になる"
+      }
+     ],
+     "actual": "nigeria",
+     "real": "1960〜62年、北ナイジェリア政府の education officer(教師)としてマイドゥグリに赴任した。この経験が博士論文の主題につながった。",
+     "src": [
+      "bowles3"
+     ],
+     "c": "確認",
+     "note": "『大学院へ進む』は演出の選択肢。"
+    },
+    {
+     "year": 2002,
+     "q": "UMass Amherst で名誉教授になった。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "アメリカにとどまる"
+      },
+      {
+       "id": "siena",
+       "t": "Siena 大学に移る"
+      }
+     ],
+     "actual": "siena",
+     "real": "2002〜2010年は Siena 大学。その後、Santa Fe 研究所の Behavioral Sciences Program の所長。",
+     "src": [
+      "bowles3"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1939": {
+     "h": "1939年、ニューヘイブンに生まれる",
+     "t": "ニューヘイブンに生まれる。父は駐インド大使などを務めた Chester Bowles。中等教育はコネチカットの Valley Regional High School と、ニューデリーの Delhi Public School。経済学を選んだ動機について本人は、インドとアメリカの格差への疑問が、何より大きな理由だと語っている。『I was puzzled by that and probably more than anything else that's why I ended up in economics.』",
+     "src": [
+      "bowles3"
+     ],
+     "warn": "誕生日は Wikipedia が1月6日と6月1日で食い違います(年のみ確認)。高校とニューデリーの年は資料にありません。"
+    },
+    "1960": {
+     "h": "Yale を卒業、そしてナイジェリアへ",
+     "t": "Yale で学士号(Economic and Political Institutions)を取る。1960〜62年、北ナイジェリア政府の education officer(教師)としてマイドゥグリに赴任する。この経験が、博士論文の主題につながった。",
+     "src": [
+      "bowles3"
+     ],
+     "warn": "Yale でラッセル合唱団の創設メンバーだったこと、労働経済学者 Lloyd Reynolds に学んだという記述は、資料では要約経由で、本人の発言か照合できていません。"
+    },
+    "1962": {
+     "h": "Harvard の博士課程へ",
+     "t": "Harvard の大学院で経済学を学ぶ(1965年に博士号)。博士論文の主題は、北ナイジェリアの教育計画だった。指導教員は、資料では確定できていない。",
+     "src": [
+      "bowles3"
+     ],
+     "warn": "Math Genealogy は Arthur MacEwan と Hollis Chenery を、Academic Tree も両方を載せますが、いずれも利用者投稿型で、MacEwan は同世代の共編者のため誤登録の可能性があると資料の筆者は見ています。Chenery が最有力という推測も、未確認です。"
+    },
+    "1965": {
+     "h": "博士号、Harvard の助教授に",
+     "t": "論文『The Efficient Allocation of Resources in Education: A Planning Model with Applications to Northern Nigeria』で博士号を取る。1965〜71年は Harvard の助教授。",
+     "src": [
+      "bowles3"
+     ]
+    },
+    "1971": {
+     "h": "『Studies in Development Planning』",
+     "t": "Chenery、MacEwan、Sims らと『Studies in Development Planning』(1971)を編む。Harvard の准教授になる(1971〜74)。",
+     "src": [
+      "bowles3"
+     ],
+     "warn": "この共編は Chenery との関係の手がかりですが、博士論文の指導を意味するかは確認できていません。"
+    },
+    "1972": {
+     "h": "終身在職権を認められず",
+     "t": "Harvard の学部が、Bowles と Gintis に終身在職権を認めなかった。Galbraith は、Bowles と Gintis を、Arrow、Leontief らとともに支持していたと書いている(書簡の引用)。",
+     "src": [
+      "bowles3"
+     ]
+    },
+    "1968": {
+     "h": "MLK からの質問",
+     "t": "Martin Luther King Jr. から貧しい人々の行進についての質問を受け、経済学教育の方向を変えようと決意した、と Santa Fe 研究所の Gintis の追悼記事にある。Gintis は、Bowles の最も重要な共同研究者。",
+     "src": [
+      "bowles3"
+     ],
+     "warn": "この記述は Gintis の追悼記事(Santa Fe 研究所)にあるもので、Bowles 自身の発言とは限りません。"
+    },
+    "1973": {
+     "h": "UMass Amherst へ",
+     "t": "Gintis、Resnick、Wolff、Edwards とともに『radical package』として UMass Amherst に採用される。2002年から名誉教授。",
+     "src": [
+      "bowles3"
+     ]
+    },
+    "1997": {
+     "h": "Norms and Preferences ネットワーク",
+     "t": "MacArthur の Norms and Preferences のネットワークに参加。Henrich、Boyd、Bowles、Camerer、Fehr、Gintis が編んだ『Foundations of Human Sociality』などの二冊は、その成果と位置づけられる。Boyd の CV には、1997〜2008年に Preferences Project の共同ディレクターとある。",
+     "src": [
+      "bowles3"
+     ],
+     "warn": "年は Boyd の CV の記載からの仮置きです。Bowles が進化モデルに向かった時期と、Boyd・Richerson・Feldman との個別の関係は資料で確認できていません。"
+    },
+    "2002": {
+     "h": "名誉教授、そして Siena へ",
+     "t": "UMass Amherst の名誉教授になり、Siena 大学に移る(〜2010)。",
+     "src": [
+      "bowles3"
+     ]
+    },
+    "2010": {
+     "h": "Santa Fe 研究所へ",
+     "t": "Santa Fe 研究所の Behavioral Sciences Program の所長になる。経済の教育改革 CORE の共同創設者でもある。",
+     "src": [
+      "bowles3"
+     ],
+     "warn": "所長になった年は資料にありません(Siena の後として置きました)。"
+    },
+    "2011": {
+     "h": "『A Cooperative Species』",
+     "t": "『A Cooperative Species』を出す。謝辞の一部には、Camerer、Falk、Fehr、Feldman、Fischbacher、Gächter、Hammerstein、Henrich、Hill、Kaplan、McElreath、Pagano、Richerson、E. A. Smith、Wiessner らの名がある。",
+     "src": [
+      "bowles3"
+     ],
+     "warn": "謝辞の抜粋は途中で切れており、何への謝辞かは確認できていません。Richerson との共同研究は確認できていません。"
+    },
+    "2019": {
+     "h": "Berkeley での対話",
+     "t": "Berkeley の Conversations with History(2019)に出る。本人は、Karl Marx の経済学から学ぶものが多かったという趣旨を語り(Princeton の書き起こしの要約)、Wikipedia の infobox は影響を受けた人物を Marx と Polanyi とする。",
+     "src": [
+      "bowles3",
+      "bowles0"
+     ],
+     "warn": "Berkeley のページは動画の要旨だけで、書き起こしがなく、内容は読めていません。Marx への言及は要約経由の確認です。Wikipedia の infobox に対する本人の言葉の裏付けは取れていません。"
+    }
+   }
+  },
+  "nielsen": {
+   "born": 1974,
+   "bornEst": true,
+   "bornNote": "生年は資料にない。博士号(2002)を取る年齢からの概算",
+   "start": 2000,
+   "end": 2023,
+   "jp": {
+    "Melbourne": "メルボルン(豪、La Trobe 大学)",
+    "Brisbane": "ブリスベン(豪、クイーンズランド大学)"
+   },
+   "branches": [
+    {
+     "year": 2002,
+     "q": "La Trobe で博士号を取った。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "メルボルンにとどまる"
+      },
+      {
+       "id": "uq",
+       "t": "クイーンズランド大学の博士研究員になる"
+      }
+     ],
+     "actual": "uq",
+     "real": "2002年にクイーンズランド大学の博士研究員として着任した。以後、同大学で研究を続けている。",
+     "src": [
+      "nielsen0",
+      "nielsen1"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "2000": {
+     "h": "乳幼児の模倣を、縦断で追う",
+     "t": "La Trobe 大学で、乳幼児の模倣、ごっこ遊び、鏡像自己認知を縦断的に調べる。この年の論文は、Cheryl Dissanayake との共著。",
+     "src": [
+      "nielsen1"
+     ],
+     "warn": "出身・Flinders から La Trobe への経緯・博士課程の開始年は資料にありません(年齢の表示は概算)。指導教員は明記がなく、Dissanayake との共著の多さからの推測(未確認)です。Yoshihisa Kashima も加わった共著(2003)があります。"
+    },
+    "2002": {
+     "h": "博士号、そしてクイーンズランドへ",
+     "t": "博士論文『A longitudinal investigation of imitation, pretend play and mirror self-recognition in human infants』で La Trobe の博士号を取る。クイーンズランド大学の博士研究員になる。研究テーマは、2002年から現在まで、一貫して模倣。",
+     "src": [
+      "nielsen0",
+      "nielsen1"
+     ],
+     "warn": "博士論文の本文(謝辞)は未読です。博士研究員時代の研究室は資料にありません。"
+    },
+    "2006": {
+     "h": "行為をまねるか、結果をまねるか",
+     "t": "Developmental Psychology 誌に『Copying actions and copying outcomes』を出す。同じ年、UQ の同僚の Suddendorf や Slaughter と、鏡像自己認知の論文もある。",
+     "src": [
+      "nielsen1"
+     ]
+    },
+    "2010": {
+     "h": "カラハリの子どもの過剰模倣",
+     "t": "Keyan Tomaselli と、カラハリのブッシュマンの子どもの過剰模倣を調べた論文を Psychological Science に出す。都市の子どもと遠隔地の子どもが似ていたことから、過剰模倣が普遍的な人間の特性かもしれないと初めて示した研究と要約されている。",
+     "src": [
+      "nielsen1"
+     ],
+     "warn": "『初めて示した』は要約の表現です。"
+    },
+    "2012": {
+     "h": "模倣とごっこ遊びは、文化の進化の要素か",
+     "t": "Journal of Comparative Psychology に『Imitation, pretend play, and childhood: Essential elements in the evolution of human culture?』を出す。この論文が文化進化論にどう接続するかは、資料の筆者はまだ本文を読んでいない。",
+     "src": [
+      "nielsen1"
+     ],
+     "warn": "Boyd・Henrich・Mesoudi らとの直接の共同研究は、今回の検索では確認できていません。"
+    },
+    "2015": {
+     "h": "模倣と革新",
+     "t": "Cristine Legare と、『Imitation and innovation: the dual engines of cultural learning』を Trends in Cognitive Sciences に出す。",
+     "src": [
+      "nielsen1"
+     ],
+     "warn": "Legare はこのゲームにはいません。"
+    },
+    "2016": {
+     "h": "APS の Fellow、Haun と Whiten と",
+     "t": "Association for Psychological Science の Fellow に選ばれる。Daniel Haun と、発達心理学に比較・異文化の視点を取り込む論文を出す。Whiten、Tomaselli、Mushin とも共著。方法の面では、Meltzoff (1995) の行動再現パラダイムを踏襲した研究がある(方法の継承で、思想的影響の証拠にはならないと資料の筆者は書く)。",
+     "src": [
+      "nielsen0",
+      "nielsen1"
+     ],
+     "warn": "『誰に影響を受けたか』を明言した本人の言葉は、見つかっていません。"
+    },
+    "2020": {
+     "h": "『まねるか、革新するか』",
+     "t": "ARC プロジェクト『To imitate or innovate: A new look at children's social learning strategies』(2020〜2025年)。",
+     "src": [
+      "nielsen1"
+     ]
+    },
+    "2023": {
+     "h": "Corriveau、Fong と",
+     "t": "Kathleen Corriveau と Frankie Fong(UQ の共同指導者)との論文を出す。Whiten の名が並ぶ論文は2021年、2023年、2025年、2026年にもある。",
+     "src": [
+      "nielsen1"
+     ],
+     "warn": "論文の題は資料にありません。"
+    }
+   }
+  },
+  "csibra": {
+   "born": 1958,
+   "bornEst": true,
+   "bornNote": "生年は Wikidata(利用者編集型)だけの記載。裏付けにならないと資料にある",
+   "start": 1958,
+   "end": 2016,
+   "jp": {
+    "Budapest": "ブダペスト(ハンガリー)",
+    "London": "ロンドン(英)"
+   },
+   "branches": [
+    {
+     "year": 1998,
+     "q": "ブダペストで、乳児の志向性の研究を続けてきた。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "ブダペストにとどまる"
+      },
+      {
+       "id": "london",
+       "t": "ロンドンの MRC と Birkbeck へ行く"
+      }
+     ],
+     "actual": "london",
+     "real": "1998年ごろ、ロンドンの MRC 認知発達ユニットと Birkbeck の Centre for Brain and Cognitive Development で働き始めた。Mark Johnson が、乳児 EEG/ERP の研究室を作るために採用した。",
+     "src": [
+      "csibra2"
+     ],
+     "c": "推測",
+     "note": "年は Wikidata の記載(1998年10月)に基づく。『とどまる』は演出の選択肢。"
+    },
+    {
+     "year": 2008,
+     "q": "ロンドンで10年働いた。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "ロンドンにとどまる"
+      },
+      {
+       "id": "ceu",
+       "t": "ブダペストの CEU に移る"
+      }
+     ],
+     "actual": "ceu",
+     "real": "2008年に CEU(Cognitive Science、Cognitive Development Center)へ移り、ブダペストに戻った。",
+     "src": [
+      "csibra2"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1958": {
+     "h": "1958年、ハンガリーに生まれる",
+     "t": "1958年1月4日生まれ(Wikidata)。ブダペストの Eötvös Loránd 大学で学ぶ(終了年は1995)。",
+     "src": [
+      "csibra2"
+     ],
+     "warn": "生年は Wikidata(利用者編集型)だけの記載です。少年期や大学入学までの経歴、博士論文の題目・大学・指導教員は資料で確認できませんでした。"
+    },
+    "1991": {
+     "h": "ERP の論文",
+     "t": "István Czigler と、ERP の論文を書く(Csibra & Czigler、Pszichológia、1991)。Czigler が初期の師だった可能性を資料の筆者は推測するが、確認はできていない。Csaba Pléh の記念論文集(A Life in Cognition)を共編しており、Pléh と近い関係にあったが、指導関係かは不明。",
+     "src": [
+      "csibra2"
+     ],
+     "warn": "指導関係は未確認です。"
+    },
+    "1995": {
+     "h": "12か月の乳児の志向的スタンス",
+     "t": "György Gergely らと、『Taking the intentional stance at 12 months of age』を Cognition に出す。以来、長期にわたる共同研究者になる。",
+     "src": [
+      "csibra2"
+     ]
+    },
+    "1998": {
+     "h": "ロンドンへ",
+     "t": "ロンドンの MRC の認知発達ユニットと Birkbeck の Centre for Brain and Cognitive Development で働く。上司で共著者は Mark Johnson。Farroni らと『Eye contact detection』などの論文もある。",
+     "src": [
+      "csibra2"
+     ],
+     "warn": "Wikidata は Birkbeck 着任を1998年10月とします(利用者編集型)。ブダペストから移った経緯は資料にありません。"
+    },
+    "2003": {
+     "h": "目的論的スタンス",
+     "t": "『teleological stance』の論文(Csibra 2003)で、Dennett の志向的スタンスを下敷きにした概念だと述べる。Sperber & Wilson の関連性理論と並んで、論文中の言及から確認できる影響元。『師事した』とまでは言えない。",
+     "src": [
+      "csibra2"
+     ]
+    },
+    "2008": {
+     "h": "CEU へ、ブダペストに戻る",
+     "t": "2008年に CEU(Cognitive Science、Cognitive Development Center)へ移り、ブダペストに戻る。",
+     "src": [
+      "csibra2"
+     ]
+    },
+    "2009": {
+     "h": "Natural pedagogy",
+     "t": "Gergely と、natural pedagogy をまとめる(TICS 2009、のち Phil Trans B 2011)。",
+     "src": [
+      "csibra2"
+     ],
+     "warn": "理論の中身はタブに詳しく書かれていません。"
+    },
+    "2010": {
+     "h": "Sperber & Wilson の用語",
+     "t": "Mind & Language(2010)で、Sperber & Wilson の用語(informative intention と communicative intention)を使う。Sperber & Wilson (2025) も natural pedagogy 理論を論じている。Johannes Mahr と、エピソード記憶の伝達機能についても共著がある。",
+     "src": [
+      "csibra2"
+     ],
+     "warn": "Sperber との直接の共同研究は確認されていません。"
+    },
+    "2011": {
+     "h": "Jean Nicod 賞",
+     "t": "Gergely とともに Jean Nicod 賞を受ける。natural pedagogy の理論を、Phil Trans B にまとめた。",
+     "src": [
+      "csibra2"
+     ]
+    },
+    "2016": {
+     "h": "Heyes の『Born pupils?』",
+     "t": "Cecilia Heyes が、natural pedagogy を批判する論文『Born pupils?』を書く。文化進化の枠組みとの関わりは、natural pedagogy の理論的位置づけを通じたもの。",
+     "src": [
+      "csibra2"
+     ],
+     "warn": "批判の中身は資料に書かれていません。"
+    }
+   }
+  },
+  "gergely": {
+   "born": 1953,
+   "start": 1953,
+   "end": 2016,
+   "jp": {
+    "Budapest": "ブダペスト(ハンガリー)",
+    "London (LSE)": "ロンドン(LSE)",
+    "London (UCL)": "ロンドン(UCL)",
+    "New York": "ニューヨーク(Columbia 大学)",
+    "Stanford": "スタンフォード(米・カリフォルニア州)",
+    "Berkeley": "バークレー(米・カリフォルニア州)",
+    "Rochester": "ロチェスター(米・ニューヨーク州)"
+   },
+   "branches": [
+    {
+     "year": 1986,
+     "q": "Columbia で博士号を取り、Stanford でのポスドクを終えた。次は?",
+     "opts": [
+      {
+       "id": "us",
+       "t": "アメリカにとどまる"
+      },
+      {
+       "id": "budapest",
+       "t": "ブダペストに戻り、ハンガリー科学アカデミーで研究する"
+      }
+     ],
+     "actual": "budapest",
+     "real": "1986〜89年、ハンガリー科学アカデミー言語学研究所の研究員。毎夏 Berkeley を訪ね(1987〜89、1991〜96)、1989〜90年は Rochester の客員。",
+     "src": [
+      "gergely2"
+     ],
+     "c": "確認",
+     "note": "『アメリカにとどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1953": {
+     "h": "1953年、ブダペストに生まれる",
+     "t": "11月14日、ブダペストに生まれる。ハンガリーと米国の国籍をもつ。",
+     "src": [
+      "gergely2"
+     ],
+     "warn": "少年期以降の経緯、LSE や UCL を選んだ理由は資料にありません。資料は CV の要約(前半のみ)です。"
+    },
+    "1975": {
+     "h": "LSE で社会心理学",
+     "t": "LSE で社会心理学の学士課程(B.Sc.、1975〜78)。",
+     "src": [
+      "gergely2"
+     ]
+    },
+    "1978": {
+     "h": "UCL の M.Phil.",
+     "t": "UCL で M.Phil.(1978〜80)を取る。",
+     "src": [
+      "gergely2"
+     ]
+    },
+    "1980": {
+     "h": "Columbia の心理言語学",
+     "t": "Columbia 大学の Experimental Psycholinguistics Program に入る(1980〜85)。博士論文の題目は、談話の統合過程の研究。",
+     "src": [
+      "gergely2"
+     ],
+     "warn": "Columbia の指導教員は CV の要約に記載がなく、確認できていません。"
+    },
+    "1985": {
+     "h": "Stanford の Sloan ポスドク",
+     "t": "Stanford で Sloan 博士研究員になる(1985〜86)。",
+     "src": [
+      "gergely2"
+     ]
+    },
+    "1986": {
+     "h": "博士号、そしてブダペストへ",
+     "t": "Columbia の博士号(1986)を取り、ハンガリー科学アカデミー言語学研究所の研究員になる(〜1989)。1987〜89年と1991〜96年には、毎夏 Berkeley の Summers Visiting。John S. Watson との共著(contingency の理論)がある。",
+     "src": [
+      "gergely2"
+     ],
+     "warn": "Watson の影響は共著の多さと Berkeley への毎夏の滞在からの資料の筆者の推測で、本人は明言していません。"
+    },
+    "1989": {
+     "h": "Rochester へ",
+     "t": "Rochester の客員(1989〜90)。",
+     "src": [
+      "gergely2"
+     ]
+    },
+    "1995": {
+     "h": "12か月の乳児の志向的スタンス",
+     "t": "Csibra らと、『Taking the intentional stance at 12 months of age』を Cognition に出す(1995)。Csibra は、以来の長期の共同研究者。",
+     "src": [
+      "gergely2",
+      "csibra2"
+     ],
+     "warn": "資料の筆者は、Gergely と Csibra の影響関係には共通点があるとしています。"
+    },
+    "1999": {
+     "h": "Watson と Fonagy",
+     "t": "Rochat 編『Early social cognition』(1999)に、『Early social-emotional development: Contingency perception and the social biofeedback model』を載せる。Peter Fonagy とは『Affect Regulation, Mentalization, and the Development of the Self』を書いている。",
+     "src": [
+      "gergely2"
+     ],
+     "warn": "Fonagy との関係は臨床・精神分析寄りの接点です。"
+    },
+    "1997": {
+     "h": "発達研究部門長",
+     "t": "ハンガリー科学アカデミー心理学研究所の発達研究部門長になる(〜2008)。HIETE 大学の臨床児童心理学の資格も得る。1995年には Csibra らと、12か月の乳児の志向的スタンスの論文を Cognition に出していた。",
+     "src": [
+      "gergely2",
+      "csibra2"
+     ],
+     "warn": "HIETE の資格の年は、CEU のプロフィールが1977年とし、食い違います(誤記の可能性)。"
+    },
+    "2007": {
+     "h": "CASBS",
+     "t": "Stanford の CASBS に滞在する(2007〜08)。",
+     "src": [
+      "gergely2"
+     ]
+    },
+    "2008": {
+     "h": "CEU の教授に",
+     "t": "CEU の教授になる。",
+     "src": [
+      "gergely2"
+     ]
+    },
+    "2009": {
+     "h": "Natural pedagogy",
+     "t": "Csibra と、natural pedagogy をまとめる(TICS 2009、のち Phil Trans B 2011)。2010年の Collège de France の講演資料では、模倣の枠組みとして、ミーム論(Dawkins、Blackmore、Dennett)、文化進化論(Boyd & Richerson、Donald)、Meltzoff の『like-me』モデル、Sperber の問題を並べ、natural pedagogy を対案として位置づけている。",
+     "src": [
+      "gergely2",
+      "csibra2"
+     ],
+     "warn": "講演資料の読み取りは資料の筆者の解釈です。Fonagy との関係は臨床・精神分析寄りの接点です。"
+    },
+    "2011": {
+     "h": "Jean Nicod 賞",
+     "t": "Csibra とともに Jean Nicod 賞を受ける。",
+     "src": [
+      "gergely2",
+      "csibra2"
+     ]
+    },
+    "2016": {
+     "h": "Heyes の『Born pupils?』",
+     "t": "Cecilia Heyes が、natural pedagogy を批判する論文を書く。",
+     "src": [
+      "gergely2",
+      "csibra2"
+     ],
+     "warn": "批判の中身は資料に書かれていません。"
+    }
+   }
+  },
+  "acerbi": {
+   "born": 1977,
+   "bornEst": true,
+   "bornNote": "生年・出身は資料にない。修士(2002)を取る年齢からの概算",
+   "start": 2002,
+   "end": 2025,
+   "jp": {
+    "Siena": "シエナ(伊)",
+    "Rome": "ローマ(伊、ISTC-CNR)",
+    "Leipzig": "ライプツィヒ(独)",
+    "Stockholm": "ストックホルム(瑞)",
+    "Bologna": "ボローニャ(伊)",
+    "Bristol": "ブリストル(英)",
+    "Eindhoven": "エイントホーフェン(蘭)",
+    "London (Brunel)": "ロンドン(Brunel 大学)",
+    "Trento": "トレント(伊)"
+   },
+   "branches": [
+    {
+     "year": 2007,
+     "q": "ローマの ISTC-CNR で研究助手をしながら、人類学の博士論文を書き上げた。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "イタリアにとどまる"
+      },
+      {
+       "id": "leipzig",
+       "t": "ライプツィヒの MPI 進化人類学研究所でポスドクをする"
+      }
+     ],
+     "actual": "leipzig",
+     "real": "2007〜2008年にライプツィヒの MPI 進化人類学研究所でポスドク。その後、ストックホルム大学の文化進化研究センターへ。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    },
+    {
+     "year": 2019,
+     "q": "エイントホーフェンで4年間働いてきた。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "オランダにとどまる"
+      },
+      {
+       "id": "brunel",
+       "t": "Brunel 大学ロンドンの講師になる"
+      }
+     ],
+     "actual": "brunel",
+     "real": "2019〜2023年は Brunel 大学ロンドンの講師。2023年からトレント大学。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "2002": {
+     "h": "シエナで哲学、そして人類学へ",
+     "t": "シエナ大学で哲学の修士号を cum laude で取る。続いて同大学の人類学の博士課程(民族人類学研究法)に進む。検索結果の断片には、奨学金なしで博士課程を修了した、という趣旨の文がある。",
+     "src": [
+      "acerbi3"
+     ],
+     "warn": "生年・出身は資料にありません(年齢の表示は概算)。博士課程の入学年も資料にありません。"
+    },
+    "2004": {
+     "h": "人工生命のシミュレーションで社会学習を",
+     "t": "ローマの ISTC-CNR の研究助手になる(2004〜2007)。人工生命とロボティクスのシミュレーションで、社会学習をモデル化する。本人は、人類学の博士課程で研究を始め、シミュレーションで社会学習をモデル化し、その後に文化進化論を知った、と語っている(要約)。Domenico Parisi との共著(JASSS 2006 など)もある。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ],
+     "warn": "語りは WebFetch の要約で、原文照合はしていません。Parisi がシエナの公式な指導教員かは不明です。"
+    },
+    "2007": {
+     "h": "博士号、そしてライプツィヒへ",
+     "t": "博士論文『La natura della cultura. Modelli simulativi dell'apprendimento sociale』(『文化の本性 — 社会学習のシミュレーション・モデル』)でシエナの人類学の博士号を取る。ライプツィヒの MPI 進化人類学研究所でポスドクを始める。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ],
+     "warn": "論文の PDF は取得できず、謝辞は未読です。『文化の本性』の訳は私の仮訳です。ライプツィヒでの受入れ研究者は資料にありません。"
+    },
+    "2008": {
+     "h": "文化進化研究センターへ",
+     "t": "ストックホルム大学の文化進化研究センターと、ボローニャ大学でポスドクをする(〜2012)。センターは Magnus Enquist が2007年に設立した。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ]
+    },
+    "2012": {
+     "h": "流行の周期の論理",
+     "t": "Stefano Ghirlanda、Magnus Enquist らと『The logic of fashion cycles』を出す。ほかにも複数の共著がある。",
+     "src": [
+      "acerbi3"
+     ]
+    },
+    "2013": {
+     "h": "Bristol の Newton Fellow",
+     "t": "Bristol 大学の考古学・人類学部の Newton Research Fellow になる(2013〜2014)。題目は『Cultural Evolution Online』。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ],
+     "warn": "Bristol での受入れ研究者は資料にありません。"
+    },
+    "2015": {
+     "h": "エイントホーフェンへ、そして『文化的ダーウィン主義者』",
+     "t": "エイントホーフェン工科大学に移る(2015〜2019)。Alex Mesoudi と、『If we are all cultural Darwinians what's the fuss about?』を Biology & Philosophy に出す。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ]
+    },
+    "2016": {
+     "h": "Tennie との論文",
+     "t": "Claudio Tennie と、Journal of Comparative Psychology の論文を共著で出す。",
+     "src": [
+      "acerbi3"
+     ],
+     "warn": "論文の題は資料にありません。"
+    },
+    "2019": {
+     "h": "Brunel 大学ロンドンへ",
+     "t": "Brunel 大学ロンドンの講師になる(2019〜2023)。文化的魅力理論(Paris School で発展した)に触発された研究、と本人のサイトにある。文化を『コピーされるもの』より『個人の認知を通じて再構成されるもの』と見る立場で、選択主義的な文化進化モデルとの違いも述べている。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ],
+     "warn": "Sperber や Boyer ら Paris School の名前が、本人の文章から直接確認できたわけではありません。確認できたのは枠組みの名前までです。"
+    },
+    "2020": {
+     "h": "『デジタル時代の文化進化』",
+     "t": "『Cultural Evolution in the Digital Age』(OUP、2020)を出す。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ]
+    },
+    "2022": {
+     "h": "個体ベースモデルの本",
+     "t": "Mesoudi らと、『Individual-based models of cultural evolution』(2022)を共著で出す。",
+     "src": [
+      "acerbi3"
+     ]
+    },
+    "2023": {
+     "h": "トレント大学へ",
+     "t": "トレント大学の社会学・社会調査学部の助教になる(2025年から准教授)。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ]
+    },
+    "2025": {
+     "h": "『Tecnopanico』",
+     "t": "イタリア語の著書『Tecnopanico』(Il Mulino、2025)を出す。英訳『Technopanic』は2026年5月に刊行された。",
+     "src": [
+      "acerbi0",
+      "acerbi3"
+     ]
+    }
+   }
+  },
+  "bandura": {
+   "born": 1925,
+   "start": 1925,
+   "end": 2021,
+   "jp": {
+    "Mundare": "マンデア(カナダ・アルバータ州)",
+    "Vancouver": "バンクーバー(カナダ、UBC)",
+    "Iowa City": "アイオワシティ(米・アイオワ州)",
+    "Wichita": "ウィチタ(米・カンザス州)",
+    "Stanford": "スタンフォード(米・カリフォルニア州)"
+   },
+   "branches": [
+    {
+     "year": 1953,
+     "q": "Wichita Guidance Center でのポスドクが終わる。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "カンザスで臨床の仕事を続ける"
+      },
+      {
+       "id": "stanford",
+       "t": "Stanford の臨時講師になる"
+      }
+     ],
+     "actual": "stanford",
+     "real": "1953年に Stanford に着任した。最初は1年間の臨時講師で、その後 Robert Sears から助教授の職を提示されたと Pajares は書く。2010年に退職するまで在籍した。",
+     "src": [
+      "bandura0"
+     ],
+     "c": "確認",
+     "note": "『カンザスで続ける』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1925": {
+     "h": "1925年、アルバータの農村に生まれる",
+     "t": "12月4日、アルバータ州 Mundare に生まれる。ポーランド人の父とウクライナ人の母のもとで、移民の農村で育つ。",
+     "src": [
+      "bandura0",
+      "bandura1"
+     ],
+     "warn": "きょうだい数は、Stanford の訃報が7人、Pajares などが6人と食い違います。"
+    },
+    "1946": {
+     "h": "UBC で、偶然の心理学",
+     "t": "UBC に入る。通学の相乗りの時間に合わせて取れる授業を探し、入門心理学に出会ったとされる。",
+     "src": [
+      "bandura0",
+      "bandura1"
+     ],
+     "warn": "入学の年は資料にありません(1949年の卒業から置きました)。偶然の出会いの話は、Pajares と百科事典の伝記に出ます。"
+    },
+    "1949": {
+     "h": "UBC を卒業、Iowa へ",
+     "t": "UBC で学士(BA)を取り、Iowa 大学の大学院に進む。Iowa の心理学科は Kenneth Spence らが率い、Hull と Spence の学習理論が理論的な基盤だった。ただし教科書的な記述では、Bandura は Hull の学習理論自体には強く惹かれなかったとされる(Dollard と Miller の概念には感銘を受けた)。",
+     "src": [
+      "bandura0",
+      "bandura1"
+     ],
+     "warn": "トルコ語系の百科事典サイトは、Spence と Kurt Lewin に学んだと書きますが、Lewin は入学前に Iowa を離れていたはずだ、と資料の筆者は疑っています(裏付けは未取得)。"
+    },
+    "1951": {
+     "h": "Iowa で修士号",
+     "t": "Iowa で修士号(MA)を取る。",
+     "src": [
+      "bandura0",
+      "bandura1"
+     ]
+    },
+    "1952": {
+     "h": "博士号、そして Wichita へ",
+     "t": "臨床心理学の博士号を取る。論文は『A study of some of the psychological processes associated with the Rorschach white space response』で、後の社会学習の研究とは主題が離れている。Iowa で、看護学校の講師 Virginia Varns と出会い、この年に結婚。カンザス州の Wichita Guidance Center(所長は Joseph Brewer)でポスドク。指導教員は、Wikipedia、Pajares、EBSCO が Arthur Benton で一致する。",
+     "src": [
+      "bandura0",
+      "bandura1"
+     ],
+     "warn": "Benton は神経心理学者で、社会学習とは分野が違います。名目上の指導だった可能性は推測で、資料では確認していません。学位論文の謝辞(PDF は Iowa のリポジトリにある)は未読です。"
+    },
+    "1953": {
+     "h": "Stanford へ",
+     "t": "Stanford 大学に着任する。最初は1年間の臨時講師だったが、Robert Sears から助教授の職を提示された、と Pajares は書く。Sears の研究に影響され、社会学習と攻撃性のフィールド研究を始めた。",
+     "src": [
+      "bandura0"
+     ],
+     "warn": "Sears から助教授の提示があった年は資料にありません。"
+    },
+    "1959": {
+     "h": "『Adolescent Aggression』",
+     "t": "最初の博士課程の学生 Richard Walters と、『Adolescent Aggression』(1959)を共著で出す。Miller と Dollard のモデリングと模倣の概念に感銘を受けたが、条件づけで説明する点には賛同しなかった。",
+     "src": [
+      "bandura0"
+     ],
+     "warn": "Miller と Dollard への評価は Pajares の伝記の要約です。"
+    },
+    "1961": {
+     "h": "Bobo doll 実験",
+     "t": "Dorothea Ross、Sheila Ross と Bobo doll 実験を行う。『観察学習は強化なしでも成立する』という結論は、後の模倣・社会学習研究の出発点として位置づけられている。のちに、メキシコの Miguel Sabido が実験の原理を使って連続テレビドラマを作り、Bandura は Population Media Center とも協力した。",
+     "src": [
+      "bandura0",
+      "bandura1"
+     ],
+     "warn": "『古典として扱われている』という位置づけは資料の筆者の理解です。Sabido と Population Media Center の年は資料にありません。Boyd、Richerson、Henrich らとの直接の接点は、今回の検索範囲では確認できていません。"
+    },
+    "2010": {
+     "h": "Stanford を退職",
+     "t": "2010年に退職するまで Stanford に在籍した。",
+     "src": [
+      "bandura0",
+      "bandura1"
+     ],
+     "warn": "Stanford の口述史(共同研究者の話があるとの記述)は、資料の筆者が本文を読んでいません。"
+    },
+    "2021": {
+     "h": "2021年、亡くなる",
+     "t": "7月26日、自宅で亡くなる(Stanford の訃報)。",
+     "src": [
+      "bandura1",
+      "bandura3"
+     ],
+     "warn": "自宅の所在地は資料にありません。"
+    }
+   }
+  },
+  "ihara": {
+   "born": 1974,
+   "bornEst": true,
+   "bornNote": "生年は資料にない。1992年の入学からの資料の筆者の推測(1970年代前半の生まれ)を、1974年として置いた",
+   "start": 1992,
+   "end": 2024,
+   "jp": {
+    "Tokyo": "東京",
+    "Kyoto": "京都(日文研)",
+    "Stanford": "スタンフォード(米・カリフォルニア州)"
+   },
+   "branches": [
+    {
+     "year": 2001,
+     "q": "東京大学の大学院で、配偶戦略の進化の理論研究により博士号を取った。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "東京に残る"
+      },
+      {
+       "id": "stanford",
+       "t": "Stanford の Feldman 研でポスドクをする"
+      }
+     ],
+     "actual": "stanford",
+     "real": "2001年8月〜2004年3月に Stanford の Feldman Lab でポスドク。ここで文化進化の理論に入ったと見られる。",
+     "src": [
+      "ihara0",
+      "ihara2"
+     ],
+     "c": "確認",
+     "note": "『東京に残る』は演出の選択肢。"
+    },
+    {
+     "year": 2004,
+     "q": "Stanford でのポスドクが終わる。次は?",
+     "opts": [
+      {
+       "id": "stay",
+       "t": "アメリカにとどまる"
+      },
+      {
+       "id": "todai",
+       "t": "東京大学 理学系研究科の講師になる"
+      }
+     ],
+     "actual": "todai",
+     "real": "2004年3月に東京大学 理学系研究科の講師になり、2021年5月から准教授。",
+     "src": [
+      "ihara0"
+     ],
+     "c": "確認",
+     "note": "『とどまる』は演出の選択肢。"
+    }
+   ],
+   "stories": {
+    "1992": {
+     "h": "東大の理科2類へ",
+     "t": "東京大学の教養学部(理科2類)に入学する。1994年に理学部生物学科に進む。",
+     "src": [
+      "ihara0"
+     ],
+     "warn": "生年・出身・学部進学時の動機は資料にありません(年齢の表示は概算)。"
+    },
+    "1996": {
+     "h": "生態人類学研究室へ",
+     "t": "東京大学大学院 理学系研究科 生物科学専攻の生態人類学研究室に入る(〜2001)。配偶システム・配偶者選択の理論研究に取り組む。",
+     "src": [
+      "ihara0"
+     ],
+     "warn": "指導教員名は researchmap に記載がなく、確認できていません。『生態人類学研究室』の当時の主宰者も未確認です。青木健一(KAKEN では理学部の助教授1989年度〜、教授1997年度〜)が指導教員だった可能性は高いが、共著関係からの推測にすぎません。"
+    },
+    "1999": {
+     "h": "男性の選り好みの性淘汰",
+     "t": "青木健一と『Ihara & Aoki (1999)』を出す。男性による選り好みの性淘汰を、一夫一妻と一夫多妻の人類集団で扱った論文。",
+     "src": [
+      "ihara2"
+     ]
+    },
+    "2000": {
+     "h": "日文研のシンポジウム",
+     "t": "11月、日文研で開かれた国際シンポジウム『Human Mate Choice and Prehistoric Marital Networks』で、MHC と配偶者選択についての論文を発表する(報告書に収録)。Ihara、Aoki ら5名による HLA と配偶者選択の論文(2000年)もある。",
+     "src": [
+      "ihara2"
+     ],
+     "warn": "後者の所属表記は WebFetch の要約によります。"
+    },
+    "2001": {
+     "h": "博士号、そして Stanford へ",
+     "t": "論文『A theoretical study on evolution of mating strategy』(配偶戦略の進化に関する理論的研究)で、東京大学の博士(理学)を取る。8月から Stanford の Feldman Lab でポスドクになる。",
+     "src": [
+      "ihara0",
+      "ihara2"
+     ],
+     "warn": "博士論文の全文・謝辞は未読です(国立国会図書館の書誌のみ)。修士と博士の区切りも確認していません。"
+    },
+    "2004": {
+     "h": "少子化と文化的ニッチ構築、東大の講師に",
+     "t": "Feldman と『Cultural niche construction and the evolution of small family size』を出す。少子化を、文化的ニッチ構築のモデルで扱った論文。3月、東京大学 理学系研究科の講師になる。",
+     "src": [
+      "ihara0",
+      "ihara2"
+     ]
+    },
+    "2005": {
+     "h": "Kendal との少子化の研究",
+     "t": "Stanford で、Jeremy Kendal と、少子化を教育の選好と社会的伝達で扱う Morrison Institute のワーキングペーパーを書く(Kendal & Ihara 2005)。のち2023年に Denton, Kendal, Ihara & Feldman として刊行された。",
+     "src": [
+      "ihara2",
+      "jkendal2"
+     ],
+     "warn": "Stanford 時代の同僚だった、と資料にあります。"
+    },
+    "2017": {
+     "h": "言語の創発と、文化進化の考古学",
+     "t": "新学術領域『言語の創発過程の人類学的研究』(2017〜2021年度)の研究代表者になる。『文化進化の考古学』(中尾央、松木武彦、三中信宏、井原泰雄、田村光平、2017年)も出す。研究室では、琉球列島の民謡や日本語アクセントの文化進化も扱う。",
+     "src": [
+      "ihara0",
+      "ihara2"
+     ]
+    },
+    "2018": {
+     "h": "進化心理学の本",
+     "t": "『進化心理学を学びたいあなたへ』(2018年)の分担執筆をする。",
+     "src": [
+      "ihara2"
+     ]
+    },
+    "2020": {
+     "h": "島への移住と、Feldman の基調講演",
+     "t": "人口シミュレーションで、偶然の漂流による島への進出を検討する(国立科学博物館・民博との共同研究)。日本文化進化学会(CES2020)で、Feldman の基調講演の司会を務める。",
+     "src": [
+      "ihara2"
+     ],
+     "warn": "2020年取材のインタビュー記事(リクルートMS)は、経歴は『博士課程修了』とあるだけで、影響を受けた人物への言及はありませんでした(要約)。見出しの『意図共有と階層性』から Tomasello を参照している可能性は推測で、本文に名前は確認されていません。"
+    },
+    "2021": {
+     "h": "准教授に",
+     "t": "5月、東京大学 理学系研究科の准教授になる。",
+     "src": [
+      "ihara0"
+     ]
+    },
+    "2023": {
+     "h": "Kendal・Feldman との論文",
+     "t": "Denton, Kendal, Ihara & Feldman (2023) を出す。Stanford 時代の Kendal との少子化の研究が、論文になった。",
+     "src": [
+      "ihara2",
+      "jkendal2"
+     ]
+    },
+    "2024": {
+     "h": "狩猟採集民と農耕民のモデル",
+     "t": "常微分方程式のモデルに、最適食餌幅モデルと社会学習モデルを導入する研究(2024年開始の科研費課題)。ホモ属の認知進化も研究紹介にテーマとして挙がるが、特定の認知科学者との共同研究は、資料から言えない。",
+     "src": [
+      "ihara2"
+     ]
+    }
+   }
   }
  },
  "venues": [
@@ -21902,20 +26214,6 @@
    "radius": 800,
    "src": [
     "monash_loc"
-   ],
-   "c": "確認"
-  },
-  {
-   "id": "latrobe",
-   "name": "La Trobe大学(Bundoora)",
-   "en": "La Trobe University",
-   "kind": "university",
-   "city": "Melbourne",
-   "lat": -37.7218,
-   "lon": 145.0479,
-   "radius": 800,
-   "src": [
-    "latrobe_loc"
    ],
    "c": "確認"
   },
@@ -23444,6 +27742,222 @@
    "radius": 1000,
    "src": [],
    "c": "推測"
+  },
+  {
+   "id": "srilanka",
+   "name": "スリランカ",
+   "en": "Sri Lanka",
+   "kind": "city",
+   "city": "Sri Lanka",
+   "lat": 7.87,
+   "lon": 80.77,
+   "radius": 50000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "brisbane_uq",
+   "name": "クイーンズランド大学",
+   "en": "University of Queensland",
+   "kind": "university",
+   "city": "Brisbane",
+   "lat": -27.4975,
+   "lon": 153.0137,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "latrobe",
+   "name": "La Trobe 大学",
+   "en": "La Trobe University",
+   "kind": "university",
+   "city": "Melbourne",
+   "lat": -37.721,
+   "lon": 145.048,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "wesleyan",
+   "name": "Wesleyan 大学",
+   "en": "Wesleyan University",
+   "kind": "university",
+   "city": "Middletown",
+   "lat": 41.556,
+   "lon": -72.659,
+   "radius": 800,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "jhu",
+   "name": "ジョンズ・ホプキンズ大学",
+   "en": "Johns Hopkins University",
+   "kind": "university",
+   "city": "Baltimore",
+   "lat": 39.3299,
+   "lon": -76.6205,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "ucmerced",
+   "name": "UC Merced",
+   "en": "UC Merced",
+   "kind": "university",
+   "city": "Merced",
+   "lat": 37.366,
+   "lon": -120.424,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "york_uni",
+   "name": "ヨーク大学",
+   "en": "University of York",
+   "kind": "university",
+   "city": "York",
+   "lat": 53.946,
+   "lon": -1.053,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "siena_uni",
+   "name": "シエナ大学",
+   "en": "University of Siena",
+   "kind": "university",
+   "city": "Siena",
+   "lat": 43.3188,
+   "lon": 11.3308,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "cnr_rome",
+   "name": "ISTC-CNR(ローマ)",
+   "en": "ISTC-CNR",
+   "kind": "university",
+   "city": "Rome",
+   "lat": 41.9028,
+   "lon": 12.51,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "stockholm_uni",
+   "name": "ストックホルム大学",
+   "en": "Stockholm University",
+   "kind": "university",
+   "city": "Stockholm",
+   "lat": 59.365,
+   "lon": 18.058,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "bologna_uni",
+   "name": "ボローニャ大学",
+   "en": "University of Bologna",
+   "kind": "university",
+   "city": "Bologna",
+   "lat": 44.496,
+   "lon": 11.352,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "trento_uni",
+   "name": "トレント大学",
+   "en": "University of Trento",
+   "kind": "university",
+   "city": "Trento",
+   "lat": 46.067,
+   "lon": 11.121,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "maiduguri",
+   "name": "マイドゥグリ(ナイジェリア)",
+   "en": "Maiduguri",
+   "kind": "city",
+   "city": "Maiduguri",
+   "lat": 11.8333,
+   "lon": 13.15,
+   "radius": 3000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "umass",
+   "name": "UMass Amherst",
+   "en": "UMass Amherst",
+   "kind": "university",
+   "city": "Amherst",
+   "lat": 42.3868,
+   "lon": -72.53,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "mundare",
+   "name": "マンデア(カナダ・アルバータ州)",
+   "en": "Mundare",
+   "kind": "city",
+   "city": "Mundare",
+   "lat": 53.5833,
+   "lon": -112.3333,
+   "radius": 2000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "iowa",
+   "name": "アイオワ大学",
+   "en": "University of Iowa",
+   "kind": "university",
+   "city": "Iowa City",
+   "lat": 41.6611,
+   "lon": -91.536,
+   "radius": 1000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "wichita",
+   "name": "ウィチタ",
+   "en": "Wichita",
+   "kind": "city",
+   "city": "Wichita",
+   "lat": 37.6872,
+   "lon": -97.3301,
+   "radius": 2000,
+   "src": [],
+   "c": "推測"
+  },
+  {
+   "id": "rochester",
+   "name": "ロチェスター(米・ニューヨーク州)",
+   "en": "Rochester",
+   "kind": "city",
+   "city": "Rochester",
+   "lat": 43.128,
+   "lon": -77.629,
+   "radius": 2000,
+   "src": [],
+   "c": "推測"
   }
  ],
  "images": [
@@ -24395,7 +28909,14 @@
     "hamilton",
     "price",
     "maynardsmith",
-    "dawkins"
+    "dawkins",
+    "mesoudi",
+    "muthukrishna",
+    "smaldino",
+    "jkendal",
+    "bowles",
+    "acerbi",
+    "ihara"
    ]
   },
   {
@@ -24416,7 +28937,8 @@
     "call",
     "rodriguez",
     "vandenbos",
-    "westenberg"
+    "westenberg",
+    "nielsen"
    ]
   },
   {
@@ -24442,7 +28964,10 @@
     "hawkins",
     "shenhav",
     "toyokawa",
-    "haseyama"
+    "haseyama",
+    "csibra",
+    "gergely",
+    "bandura"
    ]
   }
  ],

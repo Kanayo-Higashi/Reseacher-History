@@ -20,7 +20,7 @@ const fakeAll = s => {
 };
 const chain = () => new Proxy(function () {}, { get: (t, k) => (k === "addTo" || k === "on" || k === "setView" || k === "setStyle" ? () => chain() : chain()), apply: () => chain() });
 globalThis.window = globalThis;
-globalThis.document = { getElementById: () => null, querySelector: q, querySelectorAll: fakeAll, body: { classList: { contains: () => false, toggle() {} } } };
+globalThis.document = { getElementById: () => null, querySelector: q, querySelectorAll: fakeAll, body: { classList: { contains: () => false, toggle() {}, add() {}, remove() {} } } };
 globalThis.L = { map: () => chain(), geoJSON: () => chain(), layerGroup: () => chain(), marker: () => chain(), circleMarker: () => chain(), polyline: () => chain(), divIcon: () => ({}) };
 globalThis.setTimeout = f => 0; globalThis.setInterval = () => 0; globalThis.clearInterval = () => {};
 globalThis.console = { log() {}, error() {} };

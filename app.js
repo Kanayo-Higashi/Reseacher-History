@@ -124,6 +124,7 @@
   // ---------- panels ----------
   function renderYear(now, groups, evs) {
     let h = `<h2>${state.year}年</h2>`;
+    if (window.matchMedia && matchMedia("(max-width:700px)").matches) h += newsHtml(state.year, true);   // スマホでは地図の上に重ねず、ここに出す
     if (!now.length) h += `<p>この年に表示できる人がいません(未確認の空白、または出生前)。</p>`;
     now.forEach(n => {
       h += `<div class="card click" data-p="${n.p.id}"><div class="t"><span class="dot" style="background:${n.p.color}"></span> ${esc(n.p.name)} ${badge(n.s.c)}</div>
@@ -224,7 +225,11 @@
   };
   $("#legend").innerHTML = fieldRows().map(f => `<section class="frow"><h2 class="flabel">${esc(f.name)} <span class="fcount">${f.ids.length}</span></h2><div class="fchips">${f.ids.map(id => chipHtml(P[id])).join("")}</div></section>`).join("");
   const nbtn = $("#newsbtn"); if (nbtn) nbtn.onclick = () => { state.news = !state.news; nbtn.textContent = state.news ? "📰 ニュース: ON" : "📰 ニュース: OFF"; render(); };
+  // スマホ: 研究者の一覧は折りたたみ(押すと開く)。人を選ぶと閉じて、ボタンに名前が出る
+  const lbtn = $("#legendbtn");
+  if (lbtn) lbtn.onclick = () => { document.body.classList.toggle("legend-open"); };
   function syncChips() {
+    if (lbtn) { lbtn.textContent = state.sel && P[state.sel] ? `👥 ${label(P[state.sel])}(選びなおす)` : `👥 研究者を選ぶ(${D.persons.length}人)`; if (state.sel) document.body.classList.remove("legend-open"); }
     const gb = $("#gamebtn"); if (gb) gb.textContent = state.sel && D.game && D.game[state.sel] ? `▶ ${label(P[state.sel])} の人生を追う` : "▶ この人の人生を追う";
     const hint = document.querySelector(".hint"); if (hint && state.sel) hint.textContent = ""; document.querySelectorAll(".chip").forEach(c => c.classList.toggle("sel", c.dataset.id === state.sel)); }
   document.querySelectorAll(".chip").forEach(c => c.onclick = () => { state.game = null; state.sel = state.sel === c.dataset.id ? null : c.dataset.id; render(); });

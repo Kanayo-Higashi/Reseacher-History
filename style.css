@@ -212,3 +212,36 @@ body.game header{gap:14px}
 .follow:hover{background:#ffe27a}
 
 .hint:empty{display:none}
+
+/* ===== スマホ(幅700px以下) ===== */
+#legendbtn{display:none}
+@media(max-width:700px){
+  body{height:100vh;height:100dvh}
+  header{padding:8px 12px;gap:8px}
+  h1{font-size:15px}h1 small{display:none}
+  #legendbtn{display:block;order:3;flex:1 1 100%;text-align:left;border:1px solid #bbb;background:#fff;border-radius:10px;padding:9px 12px;font-size:14px;font-weight:600}
+  #legend{display:none;order:4;max-height:50vh;grid-template-columns:1fr}
+  body.legend-open #legend{display:grid}
+  #gamebtn{order:5;flex:1 1 auto;text-align:center;font-size:15px;padding:9px 14px}
+  #newsbtn{order:5}
+  .hint{order:6;flex:1 1 100%}
+  main{flex-direction:column;overflow:hidden}
+  #mapwrap{flex:none;height:36vh;min-height:190px}
+  #news{display:none}
+  #panel{flex:1 1 auto;width:auto;height:auto;min-height:0;padding:10px 12px;border-left:0;border-top:1px solid #ddd}
+  footer{font-size:10.5px;padding:3px 10px}
+  /* ゲーム中: 地図 → 本文 → 人物カードの順に縦に並べ、全体をスクロール */
+  body.game header{padding:6px 10px}
+  body.game #backbtn{font-size:14px;padding:6px 14px}
+  body.game #legendbtn{display:none}
+  body.game header h1{display:none}
+  body.game main{display:flex;flex-direction:column;overflow-y:auto;justify-content:flex-start}
+  body.game #mapwrap{position:relative;left:auto;top:auto;order:1;flex:none;width:auto;height:190px;min-height:0;margin:8px 10px;border-radius:10px}
+  body.game #panel{order:2;flex:none;overflow:visible;height:auto;margin:0;padding:6px 10px 0;font-size:15px}
+  body.game #gside{order:3;position:static;width:auto;margin:8px 10px 12px;max-height:none}
+  body.game .hero{padding:12px 14px}
+  body.game .bigyear{font-size:28px}
+  body.game .headline{font-size:20px}
+  body.game .story{font-size:15.5px;line-height:1.85}
+  .gnav .btn{padding:11px 8px;font-size:14px}
+}

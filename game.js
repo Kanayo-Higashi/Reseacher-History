@@ -151,7 +151,10 @@
     $("#panel").scrollTop = 0;
     document.querySelectorAll("[data-sw]").forEach(b => b.onclick = () => startGame(b.dataset.sw));
     document.querySelectorAll("[data-y]").forEach(li => li.onclick = () => { const t = +li.dataset.y; g.y = t; A.state.year = t; A.render(); fly(); });
-    const cur = document.getElementById && document.getElementById("gs-" + y); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest" });
+    const cur = document.getElementById && document.getElementById("gs-" + y), gsd = $("#gside");
+    // 左の列が独立してスクロールする(PC)ときだけ、現在の場面が見える位置へ。スマホでは画面全体が動いてしまうのでしない
+    if (cur && gsd && window.getComputedStyle && getComputedStyle(gsd).position === "fixed") gsd.scrollTop = Math.max(0, cur.offsetTop - 160);
+    const mn = document.querySelector("main"); if (mn) mn.scrollTop = 0;
     $("#gprev").onclick = () => go(-1);
     $("#gnext").onclick = () => go(1);
     document.querySelectorAll("[data-opt]").forEach(b => b.onclick = () => { g.chosen[br.year] = b.dataset.opt; window.__renderGame(); });
