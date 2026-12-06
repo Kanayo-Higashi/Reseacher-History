@@ -8,6 +8,13 @@
   // ---------- map ----------
   const map = L.map("map", { minZoom: 0, maxZoom: 9, attributionControl: false, zoomSnap: 0.5 }).setView([35, -20], 2);
   L.geoJSON(window.WORLD, { style: { color: "#b9c2c9", weight: 0.7, fillColor: "#f4f1ea", fillOpacity: 1 }, interactive: false }).addTo(map);
+  // 端末によっては地図の入れ物の大きさが、読み込みのあとで決まる(アドレスバー、回転、折りたたみの開閉)。
+  // 大きさが変わるたびに Leaflet へ知らせないと、地図が真っ白(見えない)になる。
+  const fixSize = () => { try { map.invalidateSize(); } catch (e) {} };
+  const mapEl = document.getElementById && document.getElementById("map");
+  if (window.ResizeObserver && mapEl) new ResizeObserver(fixSize).observe(mapEl);
+  if (window.addEventListener) { window.addEventListener("load", fixSize); window.addEventListener("pageshow", fixSize); window.addEventListener("orientationchange", () => setTimeout(fixSize, 300)); }
+  setTimeout(fixSize, 400); setTimeout(fixSize, 1500);
   const layer = L.layerGroup().addTo(map);
   const newsLayer = L.layerGroup().addTo(map);
 
@@ -124,7 +131,7 @@
   // ---------- panels ----------
   function renderYear(now, groups, evs) {
     let h = `<h2>${state.year}年</h2>`;
-    if (window.matchMedia && matchMedia("(max-width:700px)").matches) h += newsHtml(state.year, true);   // スマホでは地図の上に重ねず、ここに出す
+    if (window.matchMedia && matchMedia("(max-width:700px),(max-height:520px)").matches) h += newsHtml(state.year, true);   // スマホでは地図の上に重ねず、ここに出す
     if (!now.length) h += `<p>この年に表示できる人がいません(未確認の空白、または出生前)。</p>`;
     now.forEach(n => {
       h += `<div class="card click" data-p="${n.p.id}"><div class="t"><span class="dot" style="background:${n.p.color}"></span> ${esc(n.p.name)} ${badge(n.s.c)}</div>
